@@ -1591,9 +1591,8 @@ Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Li
 
 Licensed firm
 
-1531 E 36th St, Brooklyn, NY  
+1531 E 36th St, Brooklyn, NY 11234  
 
-🌐 [whacamold.com](https://www.whacamold.com/)  
 Google rating 5.0 (78 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

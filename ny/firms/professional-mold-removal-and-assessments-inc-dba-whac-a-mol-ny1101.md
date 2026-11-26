@@ -9,9 +9,7 @@ canonical: https://moldroster.com/ny/firms/professional-mold-removal-and-assessm
 * Mold remediation
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
-* Address: 1531 E 36th St, Brooklyn, NY
-* Phone: (347) 698-3865
-* Website: https://www.whacamold.com/
+* Address: 1531 E 36th St, Brooklyn, NY 11234
 * Google rating: 5.0 from 78 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUSH-SHMO (exp. 2028-04-30)
 
