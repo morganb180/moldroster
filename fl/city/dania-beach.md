@@ -88,7 +88,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 584 more DBPR-licensed listings are elsewhere in Broward County.
 
-[See all 589 Broward County listings →](https://moldroster.com/fl/county/broward/)
+[See all 588 Broward County listings →](https://moldroster.com/fl/county/broward/)
 
 ## Which other Broward County cities have licensed mold pros?
 

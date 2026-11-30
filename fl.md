@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in Florida"
-description: "Find DBPR-licensed mold assessors and remediators in Florida: 4161 listings by county and city, with licence numbers, expiry dates and source links."
+description: "Find DBPR-licensed mold assessors and remediators in Florida: 4160 listings by county and city, with licence numbers, expiry dates and source links."
 canonical: https://moldroster.com/fl/
 ---
 
@@ -48,7 +48,7 @@ Summary of Florida Statutes Chapter 468, Part XVI (Mold-Related Services). See t
 43 listings](https://moldroster.com/fl/city/west-palm-beach/)[**Sarasota**  
 42 listings](https://moldroster.com/fl/city/sarasota/)[**Kissimmee**  
 42 listings](https://moldroster.com/fl/city/kissimmee/)[**Pompano Beach**  
-41 listings](https://moldroster.com/fl/city/pompano-beach/)[**Pembroke Pines**  
+40 listings](https://moldroster.com/fl/city/pompano-beach/)[**Pembroke Pines**  
 41 listings](https://moldroster.com/fl/city/pembroke-pines/)[**Hialeah**  
 40 listings](https://moldroster.com/fl/city/hialeah/)[**Port St Lucie**  
 40 listings](https://moldroster.com/fl/city/port-st-lucie/)[**Clearwater**  
@@ -62,7 +62,7 @@ Summary of Florida Statutes Chapter 468, Part XVI (Mold-Related Services). See t
 * [Baker](https://moldroster.com/fl/county/baker/) (4)
 * [Bay](https://moldroster.com/fl/county/bay/) (45)
 * [Brevard](https://moldroster.com/fl/county/brevard/) (93)
-* [Broward](https://moldroster.com/fl/county/broward/) (589)
+* [Broward](https://moldroster.com/fl/county/broward/) (588)
 * [Charlotte](https://moldroster.com/fl/county/charlotte/) (42)
 * [Citrus](https://moldroster.com/fl/county/citrus/) (17)
 * [Clay](https://moldroster.com/fl/county/clay/) (26)
@@ -150,7 +150,7 @@ A national cost guide puts typical remediation at $1,223-$3,758 (average about $
 * **[Alachua County](https://moldroster.com/fl/county/alachua/):** [Alachua](https://moldroster.com/fl/city/alachua/) (4) · [Gainesville](https://moldroster.com/fl/city/gainesville/) (19) · [High Springs](https://moldroster.com/fl/city/high-springs/) (4) · [Newberry](https://moldroster.com/fl/city/newberry/) (4)
 * **[Bay County](https://moldroster.com/fl/county/bay/):** [Lynn Haven](https://moldroster.com/fl/city/lynn-haven/) (9) · [Panama City](https://moldroster.com/fl/city/panama-city/) (22) · [Panama City Beach](https://moldroster.com/fl/city/panama-city-beach/) (8)
 * **[Brevard County](https://moldroster.com/fl/county/brevard/):** [Cocoa](https://moldroster.com/fl/city/cocoa/) (13) · [Indian Harbour Beach](https://moldroster.com/fl/city/indian-harbour-beach/) (4) · [Melbourne](https://moldroster.com/fl/city/melbourne/) (22) · [Merritt Island](https://moldroster.com/fl/city/merritt-island/) (8) · [Palm Bay](https://moldroster.com/fl/city/palm-bay/) (12) · [Rockledge](https://moldroster.com/fl/city/rockledge/) (7) · [Satellite Beach](https://moldroster.com/fl/city/satellite-beach/) (8) · [Titusville](https://moldroster.com/fl/city/titusville/) (5)
-* **[Broward County](https://moldroster.com/fl/county/broward/):** [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Coral Springs](https://moldroster.com/fl/city/coral-springs/) (59) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Davie](https://moldroster.com/fl/city/davie/) (46) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Fort Lauderdale](https://moldroster.com/fl/city/fort-lauderdale/) (60) · [Ft. Lauderdale](https://moldroster.com/fl/city/ft-lauderdale/) (6) · [Hollywood](https://moldroster.com/fl/city/hollywood/) (58) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Miramar](https://moldroster.com/fl/city/miramar/) (34) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Pembroke Pines](https://moldroster.com/fl/city/pembroke-pines/) (41) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Pompano](https://moldroster.com/fl/city/pompano/) (4) · [Pompano Beach](https://moldroster.com/fl/city/pompano-beach/) (41) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24)
+* **[Broward County](https://moldroster.com/fl/county/broward/):** [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Coral Springs](https://moldroster.com/fl/city/coral-springs/) (59) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Davie](https://moldroster.com/fl/city/davie/) (46) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Fort Lauderdale](https://moldroster.com/fl/city/fort-lauderdale/) (60) · [Ft. Lauderdale](https://moldroster.com/fl/city/ft-lauderdale/) (6) · [Hollywood](https://moldroster.com/fl/city/hollywood/) (58) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Miramar](https://moldroster.com/fl/city/miramar/) (34) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Pembroke Pines](https://moldroster.com/fl/city/pembroke-pines/) (41) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Pompano](https://moldroster.com/fl/city/pompano/) (4) · [Pompano Beach](https://moldroster.com/fl/city/pompano-beach/) (40) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24)
 * **[Charlotte County](https://moldroster.com/fl/county/charlotte/):** [Port Charlotte](https://moldroster.com/fl/city/port-charlotte/) (19) · [Punta Gorda](https://moldroster.com/fl/city/punta-gorda/) (18) · [Rotonda West](https://moldroster.com/fl/city/rotonda-west/) (5)
 * **[Citrus County](https://moldroster.com/fl/county/citrus/):** [Crystal River](https://moldroster.com/fl/city/crystal-river/) (4)
 * **[Clay County](https://moldroster.com/fl/county/clay/):** [Green Cove Springs](https://moldroster.com/fl/city/green-cove-springs/) (7) · [Middleburg](https://moldroster.com/fl/city/middleburg/) (5) · [Orange Park](https://moldroster.com/fl/city/orange-park/) (7)

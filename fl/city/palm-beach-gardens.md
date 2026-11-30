@@ -298,4 +298,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which counties are near Palm Beach Gardens?
 
-Palm Beach Gardens is in [Palm Beach County](https://moldroster.com/fl/county/palm-beach/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (589) · [Hendry County](https://moldroster.com/fl/county/hendry/) (5) · [Martin County](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee County](https://moldroster.com/fl/county/okeechobee/) (7).
+Palm Beach Gardens is in [Palm Beach County](https://moldroster.com/fl/county/palm-beach/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (588) · [Hendry County](https://moldroster.com/fl/county/hendry/) (5) · [Martin County](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee County](https://moldroster.com/fl/county/okeechobee/) (7).

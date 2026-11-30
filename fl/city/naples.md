@@ -928,4 +928,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which counties are near Naples?
 
-Naples is in [Collier County](https://moldroster.com/fl/county/collier/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (589) · [Hendry County](https://moldroster.com/fl/county/hendry/) (5) · [Lee County](https://moldroster.com/fl/county/lee/) (189) · [Miami-Dade County](https://moldroster.com/fl/county/miami-dade/) (546) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12).
+Naples is in [Collier County](https://moldroster.com/fl/county/collier/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (588) · [Hendry County](https://moldroster.com/fl/county/hendry/) (5) · [Lee County](https://moldroster.com/fl/county/lee/) (189) · [Miami-Dade County](https://moldroster.com/fl/county/miami-dade/) (546) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12).

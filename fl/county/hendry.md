@@ -84,7 +84,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ## Which counties border Hendry County, FL?
 
-[Broward](https://moldroster.com/fl/county/broward/) (589) · [Charlotte](https://moldroster.com/fl/county/charlotte/) (42) · [Collier](https://moldroster.com/fl/county/collier/) (77) · Glades (0) · [Lee](https://moldroster.com/fl/county/lee/) (189) · [Martin](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee](https://moldroster.com/fl/county/okeechobee/) (7) · [Palm Beach](https://moldroster.com/fl/county/palm-beach/) (370)
+[Broward](https://moldroster.com/fl/county/broward/) (588) · [Charlotte](https://moldroster.com/fl/county/charlotte/) (42) · [Collier](https://moldroster.com/fl/county/collier/) (77) · Glades (0) · [Lee](https://moldroster.com/fl/county/lee/) (189) · [Martin](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee](https://moldroster.com/fl/county/okeechobee/) (7) · [Palm Beach](https://moldroster.com/fl/county/palm-beach/) (370)
 
 Adjacency from the U.S. Census Bureau county adjacency file.
 

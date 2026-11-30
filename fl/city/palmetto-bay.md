@@ -131,4 +131,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which counties are near Palmetto Bay?
 
-Palmetto Bay is in [Miami-Dade County](https://moldroster.com/fl/county/miami-dade/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (589) · [Collier County](https://moldroster.com/fl/county/collier/) (77) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12).
+Palmetto Bay is in [Miami-Dade County](https://moldroster.com/fl/county/miami-dade/). Neighboring counties: [Broward County](https://moldroster.com/fl/county/broward/) (588) · [Collier County](https://moldroster.com/fl/county/collier/) (77) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12).

@@ -21,7 +21,7 @@ We counted every licensed mold assessor and remediator in the official records f
 ## Key findings
 
 * **Texas:** 2,192 listings with an in-state address of record, about 7.0 per 100,000 residents. Harris County has the most (445); the top 5 counties hold 50% of the state's listings.
-* **Florida:** 3,849 listings with an in-state address of record, about 16.5 per 100,000 residents. Broward County has the most (589); the top 5 counties hold 50% of the state's listings.
+* **Florida:** 3,849 listings with an in-state address of record, about 16.5 per 100,000 residents. Broward County has the most (588); the top 5 counties hold 50% of the state's listings.
 * **New York:** 1,382 listings with an in-state address of record, about 7.0 per 100,000 residents. Suffolk County has the most (185); the top 5 counties hold 52% of the state's listings.
 * **152 of 254 Texas counties** have no licensed mold pro listing with an address there (1,887,224 residents in those counties). Pros often travel, so this doesn't mean no one serves them.
 * **10 of 67 Florida counties** have no licensed mold pro listing with an address there (159,111 residents in those counties). Pros often travel, so this doesn't mean no one serves them.
@@ -88,12 +88,12 @@ Harris County leads with 445 listings. Among counties with at least 100,000 resi
 
 ## Which Florida counties have the most licensed mold pros?
 
-Broward County leads with 589 listings. Among counties with at least 100,000 residents, Broward County has the most per resident (28.9 per 100,000).
+Broward County leads with 588 listings. Among counties with at least 100,000 residents, Broward County has the most per resident (28.9 per 100,000).
 
 ### Most listings
 
 | County | Listings | Per 100,000 | Population (2024) |
-| Broward | 589 | 28.9 | 2,037,472 |
+| Broward | 588 | 28.9 | 2,037,472 |
 | Miami-Dade | 546 | 19.2 | 2,838,461 |
 | Palm Beach | 370 | 23.4 | 1,582,055 |
 | Hillsborough | 235 | 14.9 | 1,581,426 |
@@ -107,7 +107,7 @@ Broward County leads with 589 listings. Among counties with at least 100,000 res
 ### Most listings per 100,000 residents (counties of 100,000+)
 
 | County | Listings | Per 100,000 | Population (2024) |
-| Broward | 589 | 28.9 | 2,037,472 |
+| Broward | 588 | 28.9 | 2,037,472 |
 | Palm Beach | 370 | 23.4 | 1,582,055 |
 | Martin | 38 | 22.9 | 165,666 |
 | Bay | 45 | 22.5 | 199,718 |

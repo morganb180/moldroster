@@ -991,7 +991,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ## Which counties border Collier County, FL?
 
-[Broward](https://moldroster.com/fl/county/broward/) (589) · [Hendry](https://moldroster.com/fl/county/hendry/) (5) · [Lee](https://moldroster.com/fl/county/lee/) (189) · [Miami-Dade](https://moldroster.com/fl/county/miami-dade/) (546) · [Monroe](https://moldroster.com/fl/county/monroe/) (12)
+[Broward](https://moldroster.com/fl/county/broward/) (588) · [Hendry](https://moldroster.com/fl/county/hendry/) (5) · [Lee](https://moldroster.com/fl/county/lee/) (189) · [Miami-Dade](https://moldroster.com/fl/county/miami-dade/) (546) · [Monroe](https://moldroster.com/fl/county/monroe/) (12)
 
 Adjacency from the U.S. Census Bureau county adjacency file.
 

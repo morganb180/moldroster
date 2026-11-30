@@ -37,7 +37,7 @@
   },
   "attribution": "Listing data from Mold Roster (https://moldroster.com/), built from public licence records. Not an endorsement.",
   "counts": {
-    "firms": 8203,
+    "firms": 8202,
     "counties": 211,
     "cities": 319,
     "states": 4
@@ -75,7 +75,7 @@
     },
     {
       "slug": "fl",
-      "count": 4161,
+      "count": 4160,
       "page": "https://moldroster.com/fl/",
       "feed": "https://moldroster.com/api/state/fl.json"
     },
@@ -135,8 +135,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/county/broward/",
       "feed": "https://moldroster.com/api/county/fl-broward.json",
-      "count": 589,
-      "local_count": 589
+      "count": 588,
+      "local_count": 588
     },
     {
       "slug": "fl-charlotte",
@@ -3188,8 +3188,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/pompano-beach/",
       "feed": "https://moldroster.com/api/city/fl-pompano-beach.json",
-      "count": 41,
-      "local_count": 41
+      "count": 40,
+      "local_count": 40
     },
     {
       "slug": "fl-ponte-vedra",

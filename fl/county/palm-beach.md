@@ -4688,7 +4688,7 @@ Show all 116 listings
 
 ## Which counties border Palm Beach County, FL?
 
-[Broward](https://moldroster.com/fl/county/broward/) (589) · Glades (0) · [Hendry](https://moldroster.com/fl/county/hendry/) (5) · [Martin](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee](https://moldroster.com/fl/county/okeechobee/) (7)
+[Broward](https://moldroster.com/fl/county/broward/) (588) · Glades (0) · [Hendry](https://moldroster.com/fl/county/hendry/) (5) · [Martin](https://moldroster.com/fl/county/martin/) (38) · [Okeechobee](https://moldroster.com/fl/county/okeechobee/) (7)
 
 Adjacency from the U.S. Census Bureau county adjacency file.
 

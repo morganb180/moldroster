@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in Pompano Beach, FL"
-description: "41 DBPR-licensed mold assessors and remediators based in Pompano Beach, Florida, plus 548 more in Broward County. Licence numbers and expiry dates."
+description: "40 DBPR-licensed mold assessors and remediators based in Pompano Beach, Florida, plus 548 more in Broward County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/fl/city/pompano-beach/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/city/pompano-beach/
 
 # Licensed mold assessors & remediators in Pompano Beach, FL
 
-**Quick answer:** 41 DBPR-licensed listings give an address in Pompano Beach (26 mold assessment, 35 mold remediation), and 548 more are elsewhere in Broward County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 40 DBPR-licensed listings give an address in Pompano Beach (26 mold assessment, 34 mold remediation), and 548 more are elsewhere in Broward County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the Pompano Beach hiring guide →**](https://moldroster.com/fl/city/pompano-beach/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -520,17 +520,6 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ✔ Licensed by FL DBPR Mold remediation
 
-### Stanley J Chen
-
-Licensed individual
-
-2850 NE 7th Ave, Pompano Beach, FL
-
-Mold Remediator #MRSR978 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0772)
-
-✔ Licensed by FL DBPR Mold remediation
 
 ### William Cipriano Murcia
 
@@ -546,7 +535,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 548 more DBPR-licensed listings are elsewhere in Broward County.
 
-[See all 589 Broward County listings →](https://moldroster.com/fl/county/broward/)
+[See all 588 Broward County listings →](https://moldroster.com/fl/county/broward/)
 
 ## Which other Broward County cities have licensed mold pros?
 

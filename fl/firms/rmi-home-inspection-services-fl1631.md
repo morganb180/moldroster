@@ -21,7 +21,7 @@ Source: https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.c
 
 ## How many licensed mold pros are in Broward County?
 
-In our 2026-10-12 copy of the FL DBPR licence list, 589 listings have an address of record in Broward County: 434 with a mold assessment licence and 439 with a mold remediation licence (284 hold both). 32 are licensed firms and 557 are individual licensees. 60 of them, including Rmi Home Inspection Services, are in Fort Lauderdale.
+In our 2026-10-12 copy of the FL DBPR licence list, 588 listings have an address of record in Broward County: 434 with a mold assessment licence and 439 with a mold remediation licence (284 hold both). 32 are licensed firms and 557 are individual licensees. 60 of them, including Rmi Home Inspection Services, are in Fort Lauderdale.
 
 ## Licensed mold pros in counties near Broward County
 

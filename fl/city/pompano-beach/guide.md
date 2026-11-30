@@ -10,7 +10,7 @@ canonical: https://moldroster.com/fl/city/pompano-beach/guide/
 
 Reviewed by Mold Roster staff · Last updated November 1, 2026
 
-41 DBPR-licensed listings give an address in Pompano Beach: **26** hold an assessment licence and **35** hold a remediation licence. Another 548 are elsewhere in Broward County.
+40 DBPR-licensed listings give an address in Pompano Beach: **26** hold an assessment licence and **34** hold a remediation licence. Another 548 are elsewhere in Broward County.
 
 [Get quotes](https://moldroster.com/quotes/?city=pompano-beach&st=fl) [All Pompano Beach listings](https://moldroster.com/fl/city/pompano-beach/)
 

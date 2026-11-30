@@ -23,4 +23,4 @@ In our 2026-10-12 copy of the FL DBPR licence list, 546 listings have an address
 
 ## Licensed mold pros in counties near Miami-Dade County
 
-[Broward County](https://moldroster.com/fl/county/broward/) (589) · [Collier County](https://moldroster.com/fl/county/collier/) (77) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12)
+[Broward County](https://moldroster.com/fl/county/broward/) (588) · [Collier County](https://moldroster.com/fl/county/collier/) (77) · [Monroe County](https://moldroster.com/fl/county/monroe/) (12)

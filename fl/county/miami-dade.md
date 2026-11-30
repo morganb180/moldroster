@@ -6962,7 +6962,7 @@ Show all 103 listings
 
 ## Which counties border Miami-Dade County, FL?
 
-[Broward](https://moldroster.com/fl/county/broward/) (589) · [Collier](https://moldroster.com/fl/county/collier/) (77) · [Monroe](https://moldroster.com/fl/county/monroe/) (12)
+[Broward](https://moldroster.com/fl/county/broward/) (588) · [Collier](https://moldroster.com/fl/county/collier/) (77) · [Monroe](https://moldroster.com/fl/county/monroe/) (12)
 
 Adjacency from the U.S. Census Bureau county adjacency file.
 

@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in Broward County, FL"
-description: "589 DBPR-licensed mold assessors and remediators in Broward County, Florida, with licence numbers, expiry dates and source links."
+description: "588 DBPR-licensed mold assessors and remediators in Broward County, Florida, with licence numbers, expiry dates and source links."
 canonical: https://moldroster.com/fl/county/broward/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/county/broward/
 
 # Licensed mold assessors & remediators in Broward County, FL
 
-**Quick answer:** 589 DBPR-licensed listings with an address of record in Broward County (434 mold assessment, 439 mold remediation): 32 firms and 557 individual licensees. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 588 DBPR-licensed listings with an address of record in Broward County (434 mold assessment, 438 mold remediation): 32 firms and 556 individual licensees. Licensed pros often travel, so ask whether they cover your address.
 
 [How to get quotes](https://moldroster.com/quotes/?county=broward&st=fl)
 
@@ -7158,17 +7158,6 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ✔ Licensed by FL DBPR Mold remediation
 
-### Stanley J Chen
-
-Licensed individual
-
-2850 NE 7th Ave, Pompano Beach, FL
-
-Mold Remediator #MRSR978 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0772)
-
-✔ Licensed by FL DBPR Mold remediation
 
 ### William Cipriano Murcia
 
@@ -7513,4 +7502,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which Broward County cities have their own page?
 
-[Fort Lauderdale](https://moldroster.com/fl/city/fort-lauderdale/) (60) · [Coral Springs](https://moldroster.com/fl/city/coral-springs/) (59) · [Hollywood](https://moldroster.com/fl/city/hollywood/) (58) · [Davie](https://moldroster.com/fl/city/davie/) (46) · [Pembroke Pines](https://moldroster.com/fl/city/pembroke-pines/) (41) · [Pompano Beach](https://moldroster.com/fl/city/pompano-beach/) (41) · [Miramar](https://moldroster.com/fl/city/miramar/) (34) · [Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Ft. Lauderdale](https://moldroster.com/fl/city/ft-lauderdale/) (6) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Pompano](https://moldroster.com/fl/city/pompano/) (4)
+[Fort Lauderdale](https://moldroster.com/fl/city/fort-lauderdale/) (60) · [Coral Springs](https://moldroster.com/fl/city/coral-springs/) (59) · [Hollywood](https://moldroster.com/fl/city/hollywood/) (58) · [Davie](https://moldroster.com/fl/city/davie/) (46) · [Pembroke Pines](https://moldroster.com/fl/city/pembroke-pines/) (41) · [Pompano Beach](https://moldroster.com/fl/city/pompano-beach/) (40) · [Miramar](https://moldroster.com/fl/city/miramar/) (34) · [Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Ft. Lauderdale](https://moldroster.com/fl/city/ft-lauderdale/) (6) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Pompano](https://moldroster.com/fl/city/pompano/) (4)

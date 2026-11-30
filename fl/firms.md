@@ -3704,7 +3704,6 @@ canonical: https://moldroster.com/fl/firms/
 * [Spencer Zeyer](https://moldroster.com/fl/firms/spencer-zeyer-fl2034/)
 * [Spyros S Vlahos](https://moldroster.com/fl/firms/spyros-s-vlahos-fl0376/)
 * [Stanley Burd Franklin](https://moldroster.com/fl/firms/stanley-burd-franklin-fl1489/)
-* [Stanley J Chen](https://moldroster.com/fl/firms/stanley-j-chen-fl0772/)
 * [Stanley Krupinski](https://moldroster.com/fl/firms/stanley-krupinski-fl3456/)
 * [Stanton Lundy Crabb](https://moldroster.com/fl/firms/stanton-lundy-crabb-fl4024/)
 * [Stefan James Hibbitts](https://moldroster.com/fl/firms/stefan-james-hibbitts-fl2457/)
