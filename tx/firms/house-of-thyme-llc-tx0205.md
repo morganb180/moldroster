@@ -9,8 +9,7 @@ canonical: https://moldroster.com/tx/firms/house-of-thyme-llc-tx0205/
 * Mold assessment
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
-* Address: 3405 Reims Ct, Austin, TX
-* Phone: (737) 408-3733
+* Address: 12600 Hill Country Blvd Ste R130 #4965, Bee Cave, TX
 * Mold Assessment Company #ACO1327 (exp. 2028-09-07)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0205

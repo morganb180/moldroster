@@ -67,7 +67,7 @@ Source: [TDLR list](https://www.tdlr.texas.gov/LicenseSearch/licfile.asp), retri
 
 Licensed firm
 
-3405 Reims Ct, Austin, TX  
+12600 Hill Country Blvd Ste R130 #4965, Bee Cave, TX  
 
 Mold Assessment Company #ACO1327 (exp. 2028-09-07)  
 Source: [TDLR list](https://www.tdlr.texas.gov/LicenseSearch/licfile.asp), retrieved 2026-10-12  
