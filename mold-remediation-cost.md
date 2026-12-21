@@ -17,7 +17,7 @@ National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 
 | Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
 | Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
 
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
+National figures, not local quotes. For a full breakdown of inspection and lab sample fees, see [how much a mold inspection costs](https://moldroster.com/mold-inspection-cost/), or try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
 
 ## Estimate tool
 

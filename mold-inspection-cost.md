@@ -1,6 +1,6 @@
 ---
-title: "Mold inspection cost: what testing and assessment cost | Mold Roster"
-description: "National mold inspection and testing prices from HomeAdvisor, what lab samples cost, when testing is worth paying for, and the clearance check after remediation."
+title: "Mold Inspection Cost (2026): Average Prices & Testing Fees | Mold Roster"
+description: "A mold inspection averages $689 nationally ($303–$1,075 typical, HomeAdvisor). See 2026 inspection prices by home size, air and swab lab test costs, and when testing is worth paying for."
 canonical: https://moldroster.com/mold-inspection-cost/
 ---
 
@@ -8,76 +8,125 @@ canonical: https://moldroster.com/mold-inspection-cost/
 
 # How much does a mold inspection cost?
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Reviewed by Mold Roster staff · Last updated December 21, 2026
 
-**Quick answer:** HomeAdvisor's national figures put a mold inspection at $303–$1,075, with an average of about $689. Lab samples are usually extra: about $200–$300 for a swab sample and $250–$350 for an air sample. These are national figures, not local quotes.
+**Quick answer:** A professional mold inspection costs **$303–$1,075** nationally, with an average of about **$689** (overall range $150–$2,992), according to HomeAdvisor. Homes under 4,000 square feet average **$300–$400**, while larger homes typically run **$700–$1,000**. Lab samples are usually billed separately: about **$200–$300** for a surface swab and **$250–$350** for an air sample. These are national averages, not local quotes.
 
-## What does a mold inspection cost?
+## Mold inspection cost by home size and scope
 
-HomeAdvisor reports $303–$1,075 for a mold inspection, about $689 on average, with an overall range of $150–$2,992.
+HomeAdvisor reports a typical national range of $303–$1,075 for a mold inspection, about $689 on average, with an overall range of $150–$2,992 depending on home size and testing scope.
 
-* Homes under 4,000 square feet: about $300–$400 (HomeAdvisor).
-* Larger homes: about $700–$1,000 (HomeAdvisor).
-* On-site testing: about $250–$500 (HomeAdvisor).
-* A standard inspection takes about 2 hours and can take up to 6 (HomeAdvisor).
+| Inspection scope | Typical national price (HomeAdvisor) |
+|---|---|
+| Homes under 4,000 sq ft | $300–$400 |
+| Larger homes (4,000+ sq ft) | $700–$1,000 |
+| National typical range (average) | $303–$1,075 (about $689 avg) |
+| Overall reported range | $150–$2,992 |
+| On-site testing | $250–$500 |
+| Typical inspection duration | About 2 hours (up to 6 hours for larger or complex homes) |
 
-Source: [HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/). For removal prices see the [remediation cost guide and estimate tool](https://moldroster.com/mold-remediation-cost/).
+Source: [HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/). For removal prices and a combined budget worksheet, see the [mold remediation cost guide and estimate tool](https://moldroster.com/mold-remediation-cost/).
 
 ## How much do mold lab tests cost?
 
-HomeAdvisor lists swab samples at about $200–$300, air samples at about $250–$350, carpet samples at about $50 and HVAC samples at about $50–$75.
+Lab sampling is usually priced on top of the visual inspection. HomeAdvisor lists surface swab samples at $200–$300, air samples at $250–$350, carpet samples at about $50, and HVAC samples at $50–$75.
 
 | Sample type | Typical price (HomeAdvisor) |
+|---|---|
 | Swab (surface) | $200–$300 |
 | Air | $250–$350 |
 | Carpet | about $50 |
 | HVAC | $50–$75 |
 
-## Do I need to pay for mold testing?
+Before agreeing to lab work, ask the assessor in writing how many samples are included, what each additional sample costs, and whether an outdoor control sample is billed separately.
 
-Often not. EPA says that if you can see mold, sampling usually isn't needed, and there are no EPA or federal limits to compare a result against.
+## What affects the cost of a mold inspection?
 
-* EPA: when mold growth is visible, sampling is usually unnecessary ([EPA](https://www.epa.gov/mold/mold-testing-or-sampling)).
-* CDC does not recommend mold testing, and there are no set standards for an acceptable amount of mold in a home ([CDC](https://www.cdc.gov/mold-health/about/index.html)).
-* Texas: TDLR's consumer sheet says sampling is not necessary in many cases, and there is no national or state 'safe' level ([TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf)).
-* Testing can still help to find hidden mold when you smell it but can't see it, or to check that a cleanup worked.
+Home size, the number of lab samples, and whether you need a written remediation protocol are the main drivers of a mold inspection quote.
 
-See [mold testing vs inspection](https://moldroster.com/mold-testing-vs-inspection/).
+* **Square footage and layout:** Larger homes take longer to inspect (up to 6 hours per HomeAdvisor) and have more plumbing runs, attics, basements, or crawlspaces to check for moisture.
+* **Lab sampling add-ons:** Visual and moisture inspections cost less than visits that add multiple air or surface lab samples.
+* **Written remediation protocol:** In states that license mold work—such as Texas and New York—a licensed assessor writes the formal remediation plan or protocol that the cleanup contractor must follow.
+* **Follow-up clearance visit:** If remediation is required, budgeting for a separate post-remediation assessment adds a second visit.
+
+## Do you need to pay for mold testing or a DIY kit?
+
+Often not. EPA says that if you can see mold, sampling is usually unnecessary, and there are no EPA or federal limits to compare a result against.
+
+* **EPA:** When mold growth is visible, sampling is usually unnecessary ([EPA](https://www.epa.gov/mold/mold-testing-or-sampling)).
+* **CDC:** Does not recommend routine mold testing, notes good sampling can be expensive, and states there are no set standards for an acceptable amount of mold in a home ([CDC](https://www.cdc.gov/mold-health/about/index.html)).
+* **Texas TDLR:** Its consumer sheet says sampling is not necessary in many cases and there is no national or state "safe" level ([TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf)).
+* **When an inspection still helps:** Finding hidden moisture when you smell a musty odor but cannot see mold, documenting damage after a leak or flood, checking a property during a home purchase, or confirming that remediation passed clearance.
+
+See [mold testing vs. a mold inspection](https://moldroster.com/mold-testing-vs-inspection/).
+
+## Why "free mold inspections" can cost more
+
+Free mold inspections are typically sales estimates from remediation contractors, not independent assessments. In Texas, Florida, and New York, state law separates the assessor from the remediator to prevent conflict of interest.
+
+* **Texas:** Under 16 TAC Chapter 78, the same licensee may not perform both the assessment and the remediation on the same project ([TDLR](https://www.tdlr.texas.gov/mld/laws-rules.htm)).
+* **Florida:** Under Florida Statutes § 468.8419, a licensed mold assessor generally may not remediate a property it assessed ([DBPR](https://www2.myfloridalicense.com/mold-related-services/)).
+* **New York:** Under Labor Law Article 32, the licensed assessor and the licensed remediator on a project must be independent of each other ([NYS DOL](https://dol.ny.gov/mold-program)).
+
+See [mold assessment vs. remediation](https://moldroster.com/mold-assessment-vs-remediation/).
 
 ## What does the clearance check after remediation cost?
 
-No source we use publishes a separate price for it. Budget for a second assessment visit and ask for the price in writing up front.
+No national source we use publishes a separate average price for a post-remediation clearance check. Budget for a second assessment visit and get the fee in writing before work starts.
 
-* In Texas, a licensed assessor does a post-remediation assessment and the job needs a passed clearance report ([TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf)).
-* In New York, the post-remediation assessment ends in a passed clearance report or a final status report (Labor Law § 947, [Article 32](https://www.nysenate.gov/legislation/laws/LAB/A32)).
-* Our [estimate tool](https://moldroster.com/mold-remediation-cost/) can add a clearance visit at the same price range as an inspection (an assumption, not a quoted price).
+* **Texas:** A licensed assessor performs a post-remediation assessment and the job requires a passed clearance report ([TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf)).
+* **New York:** The post-remediation assessment ends in a passed clearance report or a final status report (Labor Law § 947, [Article 32](https://www.nysenate.gov/legislation/laws/LAB/A32)).
+* **Budgeting:** Our [remediation cost estimate tool](https://moldroster.com/mold-remediation-cost/) lets you add a clearance visit using the same national range as an initial inspection (an assumption for planning, not a quoted price). See [mold remediation protocol and clearance tests](https://moldroster.com/mold-remediation-protocol/).
 
-## Who can do a mold inspection?
+## Who can legally do a mold inspection?
 
-Mold assessment is licensed work in Texas, Florida, New York and Washington, DC, with exemptions that vary by state. Hire a licensed assessor who is independent of the remediation company.
+Mold assessment is state-licensed work in Texas, Florida, New York, and Washington, DC, with area thresholds and exemptions that vary by jurisdiction. Hire a licensed assessor who is independent of the remediation company.
 
-* Texas: TDLR-licensed mold assessment consultant or company.
-* Florida: DBPR-licensed mold assessor.
-* New York: NYS DOL-licensed mold assessment contractor.
-* Washington, DC: DOEE-licensed mold assessor.
+* **[Texas](https://moldroster.com/tx/):** TDLR-licensed mold assessment consultant or company (generally required for 25 contiguous sq ft or more).
+* **[Florida](https://moldroster.com/fl/):** DBPR-licensed mold assessor (generally required for pay on areas over 10 sq ft; licences are issued to individuals).
+* **[New York](https://moldroster.com/ny/):** NYS DOL-licensed mold assessment contractor (required for areas over 10 sq ft).
+* **[Washington, DC](https://moldroster.com/dc/):** DOEE-licensed mold assessor (required for 10 sq ft or more of indoor mold).
 
-See the [licensing rules by state](https://moldroster.com/mold-licensing-by-state/), or [get free quotes](https://moldroster.com/quotes/) from licensed pros in Texas, New York or DC.
+See [mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/), or [get free quotes](https://moldroster.com/quotes/)—we connect you with up to 3 nearby licensed firms in Texas, New York, or Washington, DC, and they contact you directly.
 
 ## Frequently asked questions
 
-**Is a mold inspection worth it?**
+### How much does a mold inspection cost on average?
 
-It can be when you smell mold but can't find it, after a leak or flood, before buying a home, or to confirm a cleanup worked. If mold is visible, EPA says sampling is usually unnecessary; fix the moisture and remove the mold.
+HomeAdvisor's national figures put a professional mold inspection at $303–$1,075, with an average of about $689 and an overall range of $150–$2,992. Homes under 4,000 square feet average about $300–$400, while larger homes run about $700–$1,000. Lab samples are usually billed separately.
 
-**Does a home inspection include mold?**
+### How much does mold air testing cost?
 
-Not necessarily. In New York, the NYS Department of Labor says home inspectors need a Mold Assessor licence if their reports assess mold.
+HomeAdvisor lists mold air samples at about $250–$350, surface swab samples at about $200–$300, carpet samples at about $50, and HVAC samples at about $50–$75. Ask whether your assessor includes lab fees and an outdoor baseline sample in the quoted price.
 
-**Why do mold test results come without a 'safe' number?**
+### Are free mold inspections really free?
 
-There are no EPA or federal limits for mold in indoor air, and CDC says there are no set standards for an acceptable quantity of mold in a home.
+A free mold inspection is usually a sales estimate offered by a remediation contractor. In Texas, Florida, and New York, state law prohibits the same licensee from performing both the mold assessment and the remediation on the same project. Hiring an independent licensed assessor avoids that conflict of interest.
 
-Plain-language summary, not legal or medical advice. Laws and guidance change; confirm details with the agency named.
+### Is a mold inspection worth it?
+
+It can be when you smell mold but cannot find it, after a leak or flood, before buying a home, or to verify that a cleanup passed clearance. If mold is already visible, EPA says sampling is usually unnecessary: fix the moisture problem and remove the mold.
+
+### Does a standard home inspection include mold?
+
+Not necessarily. Standard general home inspections may note visible moisture or suspected growth, but a formal mold assessment is separate. In New York, the NYS Department of Labor states that home inspectors need a Mold Assessor licence if their reports assess mold.
+
+### Does homeowners insurance cover a mold inspection?
+
+Usually only when the mold results from a sudden, covered peril such as a burst pipe—not from a slow or continuous leak. Check your policy's water damage and mold sections before paying out of pocket, and see our mold insurance claims guide for state rules.
+
+### Why do mold test results come without a 'safe' number?
+
+There are no EPA or federal limits for mold in indoor air, and CDC says there are no set standards for an acceptable quantity of mold in a home. Texas TDLR's consumer sheet likewise notes there is no national or state 'safe' level.
+
+## Related guides
+
+* [Mold inspection & remediation cost + estimate tool](https://moldroster.com/mold-remediation-cost/)
+* [Mold testing vs. a mold inspection: which do you need?](https://moldroster.com/mold-testing-vs-inspection/)
+* [Mold assessment vs. remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+* [What is a mold remediation protocol and clearance test?](https://moldroster.com/mold-remediation-protocol/)
+* [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
+* [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
 
 ## Sources
 
@@ -85,5 +134,12 @@ Plain-language summary, not legal or medical advice. Laws and guidance change; c
 * EPA, [Mold Testing or Sampling](https://www.epa.gov/mold/mold-testing-or-sampling) (updated Jan 14, 2026)
 * CDC, [Mold](https://www.cdc.gov/mold-health/about/index.html) (Sep 26, 2024)
 * TDLR, [Consumer Mold Information Sheet (PDF)](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf) (Jun 15, 2023)
+* TDLR, [Laws and Rules: Mold Assessors and Remediators](https://www.tdlr.texas.gov/mld/laws-rules.htm) (16 TAC Chapter 78)
+* Florida DBPR, [Mold-Related Services](https://www2.myfloridalicense.com/mold-related-services/) (Florida Statutes Chapter 468, Part XVI)
 * New York State Senate, [Labor Law Article 32, Licensing of Mold Inspection, Assessment and Remediation Specialists (§§ 930–948)](https://www.nysenate.gov/legislation/laws/LAB/A32)
 * New York State Department of Labor, [Mold Program](https://dol.ny.gov/mold-program)
+* DC Department of Energy & Environment, [Mold Information for Tenants](https://doee.dc.gov/service/mold-information-tenants)
+
+Plain-language summary, not legal or medical advice. Laws and guidance change; confirm details with the agency named.
+
+Want licensed mold assessors to contact you? We connect you with up to 3 nearby licensed firms in Texas, New York, or Washington, DC. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)

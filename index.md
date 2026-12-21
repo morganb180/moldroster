@@ -46,9 +46,12 @@ No state mold licence
 
 ## Learn before you hire
 
-* [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+* [How much does a mold inspection cost?](https://moldroster.com/mold-inspection-cost/)
 * [Mold inspection & remediation cost + estimate tool](https://moldroster.com/mold-remediation-cost/)
+* [Mold testing vs. a mold inspection](https://moldroster.com/mold-testing-vs-inspection/)
+* [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
 * [Mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/)
 * [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+* [All mold guides](https://moldroster.com/guides/)
 
 [How to get quotes](https://moldroster.com/quotes/)
