@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/turnstone-eh-s-inc-tx0065/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1322 Space Park Dr Suite A155, Houston, TX
-* Phone: (281) 470-0708
-* Website: https://www.turnstoneehs.net/
 * Google rating: 3.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1100 (exp. 2028-10-02)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/langan-engineering-and-environmental-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Coppell, TX (Dallas County)
 * Address: 2999 Olympus Blvd Suite 165, Coppell, TX
-* Phone: (973) 560-4900
-* Website: http://www.langan.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1262 (exp. 2028-10-06)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gza-geoenvironmental-inc-ny0664/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 104 W 29th St 10 Fl, New York, NY
-* Phone: (973) 774-3311
-* Website: http://www.gza.com/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IB9U-SHMO (exp. 2027-10-31)
 

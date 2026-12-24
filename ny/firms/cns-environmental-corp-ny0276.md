@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cns-environmental-corp-ny0276/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plainview, NY (Nassau County)
 * Address: 208 Newtown Rd, Plainview, NY
-* Phone: (516) 932-3228
-* Email: info@cnsenviro.com
-* Website: http://www.cnsenviro.com/
 * Google rating: 4.9 from 697 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64ZSD-SHMO (exp. 2027-02-28)
 

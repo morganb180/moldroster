@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ap-limitless-environmental-services-l
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 1970 Walton Ave Apt 4A, Bronx, NY
-* Phone: (646) 937-3124
-* Website: http://aplimitless.com/
 * Google rating: 5.0 from 39 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-64BYU-SHMO (exp. 2026-12-31)
 

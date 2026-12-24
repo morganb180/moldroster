@@ -50,7 +50,6 @@ Licensed firm
 
 2 Budd Ln, Suite 1, East Greenbush, NY  
 
-🌐 [angstromenvironmental.com](http://angstromenvironmental.com/)  
 Google rating 4.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -90,7 +89,6 @@ Licensed firm
 
 159 LeLoup Rd, Melrose, NY  
 
-🌐 [capitalregionhomeinspection.com](https://www.capitalregionhomeinspection.com/schedule-an-inspection)  
 Google rating 4.9 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -106,7 +104,6 @@ Licensed firm
 
 856 Knickerbocker Rd, Schaghticoke, NY  
 
-🌐 [baldeagle.biz](http://www.baldeagle.biz/)  
 Google rating 5.0 (94 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -134,7 +131,6 @@ Licensed firm
 
 46 Northern Dr, Troy, NY  
 
-🌐 [maxwellhomeinspections.com](https://www.maxwellhomeinspections.com/contact-home-inspector)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -165,7 +161,6 @@ Licensed firm
 
 110 8th St, Troy, NY  
 
-🌐 [rpi.edu](http://www.rpi.edu/)  
 Google rating 4.5 (381 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -305,7 +300,6 @@ Licensed firm
 
 30 Brunswick Rd, Troy, NY  
 
-🌐 [earthsafellc.com](https://www.earthsafellc.com/)  
 Google rating 4.2 (33 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

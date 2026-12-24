@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/five-star-environmental-inc-ny0713/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Arverne, NY (Queens County)
 * Address: 7600 Shore Front Pkwy, 10N, Arverne, NY
-* Phone: (718) 551-5989
-* Email: info@fivestarenv.com
-* Website: http://www.fivestarenv.com/
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UXMR-SHMO (exp. 2027-09-30)
 

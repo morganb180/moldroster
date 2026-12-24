@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/restorations-services-inc-dba-dry-fas
 * Licensed by NYS DOL (New York State Department of Labor)
 * Middle Island, NY (Suffolk County)
 * Address: 1533 Rocky Point Rd, Middle Island, NY
-* Phone: (631) 981-8585
-* Email: dryfast911@gmail.com
-* Website: https://www.dryfast911.com/
 * Google rating: 5.0 from 93 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67RTS-SHMO (exp. 2027-10-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/breathe-clean-llc-ny0333/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Massapequa, NY (Nassau County)
 * Address: 35 E Grove St, Massapequa, NY
-* Phone: (631) 704-2774
 * Mold Assessment Contractor License (SH125) #26-69OQR-SHMO (exp. 2028-07-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0333

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/american-fire-restoration-llc-ny0113/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glendale, NY (Queens County)
 * Address: 71-02 80th St, Glendale, NY
-* Phone: (718) 383-7006
-* Email: info@amfirerestoration.com
-* Website: http://www.amfirerestoration.com/
 * Google rating: 4.6 from 32 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IXJ1-SHMO (exp. 2027-11-30)
 

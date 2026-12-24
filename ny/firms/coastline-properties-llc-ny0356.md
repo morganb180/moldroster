@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/coastline-properties-llc-ny0356/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Shirley, NY (Suffolk County)
 * Address: 45 Ramsey Rd Unit 2, Shirley, NY
-* Phone: (631) 255-2882
 * Mold Assessment Contractor License (SH125) #25-65BEX-SHMO (exp. 2027-03-31)
 * Mold Remediation Contractor License (SH126) #25-67UGC-SHMO (exp. 2027-12-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/serveco-911-llc-dba-armor-environment
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 965 Midland Ave, Yonkers, NY
-* Phone: (914) 595-0652
-* Website: https://armorenviro.com/
 * Mold Remediation Contractor License (SH126) #25-6UOD1-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

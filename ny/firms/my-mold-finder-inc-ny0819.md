@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/my-mold-finder-inc-ny0819/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Carmel, NY (Putnam County)
 * Address: 59 Concord Rd, Carmel, NY
-* Phone: (914) 772-4451
-* Website: https://www.mymoldfinder.com/
 * Google rating: 5.0 from 24 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63BCQ-SHMO (exp. 2028-10-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-delaware-vertex-companies-ny1269/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Weymouth, MA (Norfolk County)
 * Address: 400 Libbey Pkwy, Weymouth, MA
-* Phone: (781) 952-6000
-* Email: info@vertexeng.com
-* Website: http://vertexeng.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TK8T-SHMO (exp. 2027-04-30)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/goldberg-preservation-services-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Corning, NY (Steuben County)
 * Address: 182 Florentia East, Corning, NY
-* Phone: (607) 368-3903
 * Mold Assessment Contractor License (SH125) #26-66RIR-SHMO (exp. 2028-02-29)
 * Mold Remediation Contractor License (SH126) #26-66RIF-SHMO (exp. 2028-02-29)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mcr-property-services-llc-dba-all-cou
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 2171 Monroe Ave Suite 2, Rochester, NY
-* Phone: (585) 773-4001
-* Email: info@achiwny.com
-* Website: http://www.achiwny.com/
 * Google rating: 5.0 from 1358 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AFZ6-SHMO (exp. 2028-06-30)
 

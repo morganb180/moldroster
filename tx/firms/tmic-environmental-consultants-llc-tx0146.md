@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/tmic-environmental-consultants-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1431 Wirt Rd, Houston, TX
-* Phone: (832) 373-1670
-* Email: tmicecbooks@gmail.com
-* Website: http://tmicec.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1268 (exp. 2027-01-22)
 

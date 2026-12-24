@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/alamo-environmental-tx0215/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 2900 Nacogdoches Rd, San Antonio, TX
-* Phone: (210) 404-1220
-* Email: info@alamo1.com
-* Website: https://www.alamo1.com/contact.html
 * Google rating: 3.6 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0138 (exp. 2027-03-04)
 

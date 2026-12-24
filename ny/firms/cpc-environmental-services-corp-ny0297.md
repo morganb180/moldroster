@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/cpc-environmental-services-corp-ny029
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newark, NJ (Essex County)
 * Address: 142 N 13th St, Newark, NJ
-* Phone: (973) 688-8056
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IGGI-SHMO (exp. 2027-12-31)
 

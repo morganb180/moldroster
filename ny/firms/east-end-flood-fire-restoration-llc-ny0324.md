@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/east-end-flood-fire-restoration-llc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Hampton, NY (Suffolk County)
 * Address: 3 Railroad Ave, East Hampton, NY
-* Phone: (631) 620-2578
-* Website: https://eastendfloodfire.com/
 * Google rating: 5.0 from 39 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-67SOP-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-673XL-SHMO (exp. 2028-01-31)

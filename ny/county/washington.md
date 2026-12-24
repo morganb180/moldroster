@@ -51,7 +51,6 @@ Licensed firm
 
 1043 Hw 22 Cambridge, NY 12816, Cambridge, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-north-rensselaer-south-washington-counties)  
 Google rating 4.7 (61 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -67,7 +66,6 @@ Licensed firm
 
 22 Academy St, Cambridge, NY  
 
-🌐 [vandyksolutions.com](http://www.vandyksolutions.com/)  
 Google rating 5.0 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

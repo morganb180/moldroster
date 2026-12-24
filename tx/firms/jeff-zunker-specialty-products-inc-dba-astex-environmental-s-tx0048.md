@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/jeff-zunker-specialty-products-inc-db
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 139 Braniff 139 Braniff Dr, San Antonio, TX
-* Phone: (210) 828-2900
-* Email: astex@astexinc.com
-* Website: http://www.astexinc.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1060 (exp. 2028-04-20)
 

@@ -52,7 +52,6 @@ Licensed firm
 
 202 Twin Oaks Dr Suite 110, Syracuse, NY  
 
-🌐 [cralinc.com](http://cralinc.com/)  
 Google rating 4.7 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -82,7 +81,6 @@ Licensed firm
 
 1111 W High Ter, Syracuse, NY  
 
-🌐 [entechassociates.com](https://www.entechassociates.com/contact.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-69J86-SHMO (exp. 2028-06-30)  
@@ -97,7 +95,6 @@ Licensed firm
 
 6443 Ridings Rd, Suite 134, Syracuse, NY  
 
-🌐 [energyandenvironment.net](https://energyandenvironment.net/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6SDTH-SHMO (exp. 2027-12-31)  
@@ -114,7 +111,6 @@ Licensed firm
 
 6710 Commerce Blvd, Syracuse, NY  
 
-🌐 [stanleysteemer.com](https://www.stanleysteemer.com/locations/NY/Syracuse/890)  
 Google rating 4.9 (2,130 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -130,7 +126,6 @@ Licensed firm
 
 7035 Van Buren Rd, Syracuse, NY  
 
-🌐 [firewater-restoration.com](http://firewater-restoration.com/)  
 Google rating 4.9 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -146,7 +141,6 @@ Licensed firm
 
 2320 Milton Ave, Syracuse, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-sw-onondaga-county)  
 Google rating 4.5 (78 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -174,7 +168,6 @@ Licensed firm
 
 605 W Genesee St Suite 605, Syracuse, NY  
 
-🌐 [mjtenv.com](https://www.mjtenv.com/services)  
 Google rating 5.0 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -202,7 +195,6 @@ Licensed firm
 
 115 Ainsley Dr, Syracuse, NY  
 
-🌐 [stalwartdg.com](https://www.stalwartdg.com/contact/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -230,7 +222,6 @@ Licensed firm
 
 1 Lepage Pl Suite 100, Syracuse, NY  
 
-🌐 [trsny.com](https://trsny.com/)  
 Google rating 4.7 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

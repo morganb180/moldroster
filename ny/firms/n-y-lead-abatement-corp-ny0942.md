@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/n-y-lead-abatement-corp-ny0942/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1384 Carroll St Suite 2B, Brooklyn, NY
-* Phone: (718) 221-2323
-* Email: newyorklead@aol.com
-* Website: https://nylead.com/
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AXHB-SHMO (exp. 2028-06-30)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/martan-properties-llc-ny0864/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 122 76th St, Brooklyn, NY
-* Phone: (718) 857-7920
 * Mold Remediation Contractor License (SH126) #25-64QZX-SHMO (exp. 2027-01-31)
 * Mold Assessment Contractor License (SH125) #24-64FR6-SHMO (exp. 2026-12-31)
 

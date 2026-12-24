@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/east-end-environmental-corp-ny0506/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Kings Park, NY (Suffolk County)
 * Address: 143 Rumford Rd, Kings Park, NY
-* Phone: (631) 650-7727
-* Email: info@eastendenvironmental.com
-* Website: https://eastendenvironmental.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64Q4J-SHMO (exp. 2027-01-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/aac-contracting-llc-ny0144/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 175 Humboldt St Suite 200, Rochester, NY
-* Phone: (585) 527-8000
-* Website: http://www.aac-contracting.com/
 * Google rating: 4.3 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67LTT-SHMO (exp. 2027-12-31)
 

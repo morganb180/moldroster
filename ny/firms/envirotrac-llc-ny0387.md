@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/envirotrac-llc-ny0387/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yaphank, NY (Suffolk County)
 * Address: 5 Old Dock Rd, Yaphank, NY
-* Phone: (631) 924-3001
-* Email: info@envirotrac.com
-* Website: https://envirotrac.com/
 * Google rating: 4.8 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z58I-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #25-6UJHK-SHMO (exp. 2027-08-31)

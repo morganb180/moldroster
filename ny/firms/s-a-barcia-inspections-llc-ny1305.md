@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/s-a-barcia-inspections-llc-ny1305/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hackensack, NJ (Bergen County)
 * Address: 341 Park St, Hackensack, NJ
-* Phone: (201) 487-0158
-* Website: http://barciaenvironmental.net/
 * Google rating: 5.0 from 21 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZZVI-SHMO (exp. 2028-04-30)
 

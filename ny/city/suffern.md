@@ -42,7 +42,6 @@ Licensed firm
 
 64 Orange Ave, Suffern, NY  
 
-🌐 [betterenergysolutionsinc.com](http://www.betterenergysolutionsinc.com/)  
 Google rating 4.6 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -73,7 +72,6 @@ Licensed firm
 
 51 Wayne Ave, Suffern, NY  
 
-🌐 [perfectrestoration24.com](http://www.perfectrestoration24.com/)  
 Google rating 5.0 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

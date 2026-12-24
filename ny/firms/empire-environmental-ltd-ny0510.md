@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/empire-environmental-ltd-ny0510/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Montville, NJ (Morris County)
 * Address: 150 River Rd, Montville, NJ
-* Phone: (973) 334-5641
-* Website: http://empireenvironmentalltd.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LAT4-SHMO (exp. 2027-12-31)
 

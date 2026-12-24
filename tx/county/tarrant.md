@@ -26,7 +26,6 @@ Licensed firm
 
 330 Loch'n Green Trail, Arlington, TX  
 
-🌐 [aflab.com](http://aflab.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -42,7 +41,6 @@ Licensed firm
 
 1218 W Arkansas Ln Suite D, Arlington, TX  
 
-🌐 [dtechit.net](http://www.dtechit.net/)  
 Google rating 4.9 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +56,6 @@ Licensed firm
 
 835 E Lamar Blvd Suite 274, Arlington, TX  
 
-🌐 [primerapsg.com](http://primerapsg.com)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0201 (exp. 2028-08-13)  
@@ -121,7 +118,6 @@ Licensed firm
 
 1801 Handley Ederville Rd, Fort Worth, TX  
 
-🌐 [terracon.com](http://www.terracon.com/)  
 Google rating 4.3 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -137,7 +133,6 @@ Licensed firm
 
 2364 Hwy 287 N Suite 121, Mansfield, TX  
 
-🌐 [waterfiremoldremediation.com](https://waterfiremoldremediation.com/)  
 Google rating 5.0 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -165,7 +160,6 @@ Licensed firm
 
 6709 Meadow Crest Dr, North Richland Hills, TX  
 
-🌐 [texinspec.com](https://texinspec.com/)  
 Google rating 4.8 (1,210 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -804,7 +798,6 @@ Licensed firm
 
 2901 Galleria Dr, Arlington, TX  
 
-🌐 [americanwaterdamage.com](https://americanwaterdamage.com/dfw)  
 Google rating 4.4 (1,376 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -847,7 +840,6 @@ Licensed firm
 
 3101 Pleasant Valley Ln Suite D, Arlington, TX  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/arlington?cid=LSTL_RBW000202)  
 Google rating 4.5 (43 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -863,7 +855,6 @@ Licensed firm
 
 PO Box 173307, Arlington, TX  
 
-🌐 [firstrestore.com](https://firstrestore.com/)  
 Google rating 3.8 (46 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -963,7 +954,6 @@ Licensed firm
 
 1630 W Euless Blvd, Euless, TX  
 
-🌐 [servicemasterrestore.com](http://www.servicemasterrestore.com/servicemaster-advanced-restorations)  
 Google rating 4.6 (85 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -979,7 +969,6 @@ Licensed firm
 
 12750 S Pipeline Rd, Euless, TX  
 
-🌐 [dalworthrestoration.com](http://www.dalworthrestoration.com/)  
 Google rating 4.7 (351 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1043,7 +1032,6 @@ Licensed firm
 
 10101 Hicks Field Rd Suite 111, Fort Worth, TX  
 
-🌐 [servpronorthfortworth.com](https://www.servpronorthfortworth.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1496 (exp. 2027-12-13)  
@@ -1106,7 +1094,6 @@ Licensed firm
 
 5304 Sun Valley Dr, Fort Worth, TX  
 
-🌐 [sasser247.com](https://sasser247.com/)  
 Google rating 4.5 (54 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1254,7 +1241,6 @@ Licensed firm
 
 6413 Midway Rd Suite B, Haltom City, TX  
 
-🌐 [3wrestoration.com](http://www.3wrestoration.com/)  
 Google rating 4.5 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1270,7 +1256,6 @@ Licensed firm
 
 5960 Lower Birdville Rd C3, Haltom City, TX  
 
-🌐 [jdrrestoration.com](https://jdrrestoration.com/)  
 Google rating 4.9 (292 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1298,7 +1283,6 @@ Licensed firm
 
 2653 Blue Mound Rd W Suite 101B, Haslet, TX  
 
-🌐 [thedryguy.com](https://www.thedryguy.com/)  
 Google rating 5.0 (134 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1350,7 +1334,6 @@ Licensed firm
 
 801 S 4th Ave, Mansfield, TX  
 
-🌐 [rapidrestorationtx.net](https://www.rapidrestorationtx.net/)  
 Google rating 5.0 (240 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1366,7 +1349,6 @@ Licensed firm
 
 1507 Mallard Cir, Mansfield, TX  
 
-🌐 [totaldisastersolutions.com](https://totaldisastersolutions.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1735 (exp. 2027-10-27)  
@@ -1381,7 +1363,6 @@ Licensed firm
 
 4028 Daley Ave, North Richland Hills, TX  
 
-🌐 [go1priority.com](https://go1priority.com/fort-worth-headquarters/)  
 Google rating 4.2 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1397,7 +1378,6 @@ Licensed firm
 
 5750 Rufe Snow Dr Suite 100, North Richland Hills, TX  
 
-🌐 [coyoterestoration.com](https://coyoterestoration.com/)  
 Google rating 4.7 (62 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1425,7 +1405,6 @@ Licensed firm
 
 515 W Southlake Blvd Suite 150, Southlake, TX  
 
-🌐 [adhdr.com](http://adhdr.com/)  
 Google rating 4.7 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/nsc-abatement-services-inc-ny0988/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mount Vernon, NY (Westchester County)
 * Address: 122 E Third St, Mount Vernon, NY
-* Phone: (914) 668-4111
-* Email: nscabatementservices@gmail.com
-* Website: http://nscabatementservices.com/
 * Google rating: 3.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A139-SHMO (exp. 2028-06-30)
 

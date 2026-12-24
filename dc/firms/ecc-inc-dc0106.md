@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/ecc-inc-dc0106/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (540) 446-6441
-* Email: dustyn.reeser@eccfirst.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0106 (goes to ECC, Inc. and up to 2 other nearby licensed pros)
 

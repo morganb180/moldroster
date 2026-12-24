@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/rush-dry-inc-tx0597/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 160 Business Pkwy, Richardson, TX
-* Phone: (214) 556-8540
-* Website: http://www.rushdry.com/
 * Google rating: 4.8 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1771 (exp. 2028-03-08)
 

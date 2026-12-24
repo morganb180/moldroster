@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/langan-engineering-environmental-surv
 * Licensed by NYS DOL (New York State Department of Labor)
 * Parsippany, NJ (Morris County)
 * Address: 300 Kimball Dr 4th Floor, Parsippany, NJ
-* Phone: (973) 560-4900
-* Website: http://www.langan.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZUHC-SHMO (exp. 2028-04-30)
 

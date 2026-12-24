@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/dual-restoration-llc-ny0436/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 5308 13th Ave Suite 615, Brooklyn, NY
-* Phone: (855) 671-3825
-* Email: office@dualrestoration.com
-* Website: https://www.dualrestoration.com/
 * Google rating: 4.9 from 92 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AFCZ-SHMO (exp. 2028-09-30)
 

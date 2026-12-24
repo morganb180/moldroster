@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/a-veterans-environmental-tech-service
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 359-4540
-* Email: j.powell@veteransets.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0142 (goes to A Veterans Environmental Tech Services, Inc. and up to 2 other nearby licensed pros)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ny-fire-water-mold-corp-ny0990/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Nanuet, NY (Rockland County)
 * Address: 75 S Pascack Rd, Nanuet, NY
-* Phone: (914) 365-0283
-* Email: nyfirewater@gmail.com
-* Website: http://www.nyfirewatermold.com/
 * Google rating: 5.0 from 71 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVK-SHMO (exp. 2028-06-30)
 

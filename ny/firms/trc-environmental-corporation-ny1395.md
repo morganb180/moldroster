@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/trc-environmental-corporation-ny1395/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 1407 Broadway Suite 3301, New York, NY
-* Phone: (212) 221-7822
-* Email: trcpoweracademy@trccompanies.com
-* Website: https://www.trccompanies.com/offices/new-york-ny-10018/
 * Google rating: 3.7 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63PAI-SHMO (exp. 2026-11-30)
 

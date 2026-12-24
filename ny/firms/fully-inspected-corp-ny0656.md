@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/fully-inspected-corp-ny0656/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Franklin Square, NY (Nassau County)
 * Address: 4 New Hyde Park Rd, Franklin Square, NY
-* Phone: (516) 587-0000
-* Website: https://fullyinspected.com/
 * Google rating: 5.0 from 92 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67FFQ-SHMO (exp. 2027-11-30)
 

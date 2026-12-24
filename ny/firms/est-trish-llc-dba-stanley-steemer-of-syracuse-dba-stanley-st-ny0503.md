@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/est-trish-llc-dba-stanley-steemer-of-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 6710 Commerce Blvd, Syracuse, NY
-* Phone: (315) 877-1250
-* Website: https://www.stanleysteemer.com/locations/NY/Syracuse/890
 * Google rating: 4.9 from 2130 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I5BT-SHMO (exp. 2028-03-31)
 

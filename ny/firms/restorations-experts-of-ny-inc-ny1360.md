@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/restorations-experts-of-ny-inc-ny1360
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 205 RonKonKoma Ave, Ronkonkoma, NY
-* Phone: (631) 588-1110
-* Email: info@restorationexperts.com
-* Website: https://restorationexperts.com/
 * Google rating: 4.7 from 86 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LHRQ-SHMO (exp. 2027-12-31)
 

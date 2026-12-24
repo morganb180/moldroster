@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/l-j-home-improvement-solutions-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2665 Homecrest Ave #5A, Brooklyn, NY
-* Phone: (917) 335-4240
 * Mold Remediation Contractor License (SH126) #24-64JEV-SHMO (exp. 2027-02-28)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0773

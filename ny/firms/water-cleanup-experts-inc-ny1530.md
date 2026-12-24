@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/water-cleanup-experts-inc-ny1530/
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Tonawanda, NY (Niagara County)
 * Address: 3445 Niagara Falls Blvd, North Tonawanda, NY
-* Phone: (716) 694-2424
-* Email: service@watercleanupexperts.com
-* Website: https://watercleanupexperts.com/
 * Google rating: 5.0 from 153 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-67HX4-SHMO (exp. 2028-01-31)
 

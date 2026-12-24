@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/aar-incorporated-tx0212/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 6640 Signat Signat Dr, Houston, TX
-* Phone: (713) 466-6800
-* Email: mail@aarinc.net
-* Website: http://www.aarinc.net/
 * Google rating: 3.9 from 26 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0124 (exp. 2028-01-19)
 

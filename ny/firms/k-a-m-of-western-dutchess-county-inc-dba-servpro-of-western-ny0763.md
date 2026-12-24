@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/k-a-m-of-western-dutchess-county-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Highland, NY (Ulster County)
 * Address: 10 Lumen Ln, Highland, NY
-* Phone: (845) 831-3600
-* Website: https://www.servpro.com/locations/ny/servpro-of-kingston-new-paltz
 * Google rating: 4.6 from 76 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z58U-SHMO (exp. 2028-04-30)
 

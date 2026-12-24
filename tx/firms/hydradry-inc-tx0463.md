@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/hydradry-inc-tx0463/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Apopka, FL
 * Address: 203 W 1st St, Apopka, FL
-* Phone: (407) 290-0567
-* Email: info@hydradry.com
-* Website: https://hydradry.com/
 * Google rating: 4.7 from 230 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1621 (exp. 2028-03-03)
 

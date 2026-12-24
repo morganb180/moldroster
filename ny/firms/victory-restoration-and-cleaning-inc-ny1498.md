@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/victory-restoration-and-cleaning-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glen Head, NY (Nassau County)
 * Address: 61 Glen Head Rd, Glen Head, NY
-* Phone: (516) 723-9463
-* Email: victoryrestorationinc@gmail.com
-* Website: http://www.victoryrestorationandcleaning.com/
 * Google rating: 3.9 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IPFT-SHMO (exp. 2027-10-31)
 

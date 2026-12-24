@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/grayson-estates-enterprises-llc-dba-g
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton Park, NY (Saratoga County)
 * Address: 17 Oakwood Blvd, Clifton Park, NY
-* Phone: (518) 265-0536
-* Email: graysestates2013@gmail.com
-* Website: http://graysenvironmental.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I38I-SHMO (exp. 2028-03-31)
 

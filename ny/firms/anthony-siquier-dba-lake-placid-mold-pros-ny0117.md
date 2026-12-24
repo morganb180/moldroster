@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/anthony-siquier-dba-lake-placid-mold-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jay, NY (Essex County)
 * Address: 41 Danielle Rd, Jay, NY
-* Phone: (518) 727-6470
-* Email: tony@anthonysplumbingadk.com
-* Website: https://www.anthonysplumbingadk.com/
 * Google rating: 4.8 from 114 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UJH8-SHMO (exp. 2027-08-31)
 

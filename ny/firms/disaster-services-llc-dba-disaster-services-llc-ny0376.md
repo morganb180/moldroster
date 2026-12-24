@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/disaster-services-llc-dba-disaster-se
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hartford, NY (Oneida County)
 * Address: 20 Jordan Rd, New Hartford, NY
-* Phone: (315) 797-1128
-* Email: disasterservices@roadrunner.com
-* Website: http://disasterservices.us/
 * Google rating: 4.9 from 38 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZELJ-SHMO (exp. 2028-03-31)
 

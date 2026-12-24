@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/t-rajapaksha-dc0096/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 256-1584
-* Email: trajapakshaiei@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0096 (goes to T. Rajapaksha and up to 2 other nearby licensed pros)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/a-frame-building-consultants-llc-dc00
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (202) 427-3419
-* Email: jmunson@aframebc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0069 (goes to A-Frame Building Consultants, LLC and up to 2 other nearby licensed pros)
 

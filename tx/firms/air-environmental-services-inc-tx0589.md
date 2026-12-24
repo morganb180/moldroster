@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/air-environmental-services-inc-tx0589
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Baton Rouge, LA (Out of State/unknown County)
 * Address: 11862 Cloverland Ct, Baton Rouge, LA
-* Phone: (225) 753-0014
-* Email: info@airenvironmental.net
-* Website: https://www.airenvironmental.net/
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1763 (exp. 2028-02-12)
 

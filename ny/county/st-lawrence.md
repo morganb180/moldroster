@@ -24,7 +24,6 @@ Licensed firm
 
 6431 US Hwy 11, Canton, NY  
 
-🌐 [atlantictesting.com](https://www.atlantictesting.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -44,7 +43,6 @@ Licensed firm
 
 PO Box 224, Canton, NY  
 
-🌐 [kmhremediation.com](https://kmhremediation.com/)  
 Google rating 4.9 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -60,7 +58,6 @@ Licensed firm
 
 273 S Grasse River Rd, Massena, NY  
 
-🌐 [jedaenvironmental.com](https://jedaenvironmental.com/)  
 Google rating 3.4 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

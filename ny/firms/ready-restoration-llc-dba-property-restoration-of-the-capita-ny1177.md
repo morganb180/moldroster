@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ready-restoration-llc-dba-property-re
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 2 Caroline St, Albany, NY
-* Phone: (518) 461-9906
-* Email: admin@prcapreg.com
-* Website: https://prcapreg.com/
 * Google rating: 5.0 from 92 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65FGD-SHMO (exp. 2027-03-31)
 

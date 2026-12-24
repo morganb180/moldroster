@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/magna-dry-cleaning-restoration-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mount Vernon, NY (Westchester County)
 * Address: 501 N McQuesten Pkwy, Mt Vernon NY 1055, Mount Vernon, NY
-* Phone: (914) 668-1565
-* Website: https://www.magnadrycleaningandrestoration.com/
 * Google rating: 4.9 from 94 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZQJR-SHMO (exp. 2028-04-30)
 

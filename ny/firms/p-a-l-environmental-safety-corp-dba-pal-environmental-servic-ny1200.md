@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/p-a-l-environmental-safety-corp-dba-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 11-02 Queens Plaza South, Long Island City, NY
-* Phone: (718) 349-0900
-* Website: http://palcorp.com/
 * Google rating: 4.3 from 41 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z19V-SHMO (exp. 2028-01-31)
 

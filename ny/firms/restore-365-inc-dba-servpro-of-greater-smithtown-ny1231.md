@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/restore-365-inc-dba-servpro-of-greate
 * Licensed by NYS DOL (New York State Department of Labor)
 * Nesconset, NY (Suffolk County)
 * Address: 106 Lake Ave S Unit 3, Nesconset, NY
-* Phone: (631) 265-9200
-* Website: https://www.servpro.com/locations/ny/servpro-of-greater-smithtown
 * Google rating: 4.9 from 114 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64TZB-SHMO (exp. 2027-01-31)
 

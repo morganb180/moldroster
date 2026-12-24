@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/drc-fort-worth-llc-tx0387/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 10101 Hicks Field Rd Suite 111, Fort Worth, TX
-* Phone: (817) 232-3333
-* Website: https://www.servpronorthfortworth.com/
 * Mold Remediation Company #RCO1496 (exp. 2027-12-13)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

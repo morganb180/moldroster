@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-environmental-inc-ny0106/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Walnut Creek, CA (Contra Costa County)
 * Address: 2500 Camino Diablo, Walnut Creek, CA
-* Phone: (925) 746-6000
 * Mold Assessment Contractor License (SH125) #25-6IZLP-SHMO (exp. 2027-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

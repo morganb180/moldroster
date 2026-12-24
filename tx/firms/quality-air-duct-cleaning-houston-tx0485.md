@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/quality-air-duct-cleaning-houston-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 550 Post Oak Blvd Suite #414, Houston, TX
-* Phone: (832) 918-2555
-* Website: https://qualityairductcleaninghouston.com/
 * Google rating: 5.0 from 255 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1653 (exp. 2028-09-09)
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ox-pond-industries-inc-dc0038/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 723-3445
-* Email: fwmiv@oxpond.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0038 (goes to Ox Pond Industries, Inc. and up to 2 other nearby licensed pros)
 

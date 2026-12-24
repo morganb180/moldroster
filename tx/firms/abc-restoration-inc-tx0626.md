@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/abc-restoration-inc-tx0626/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1106 Carby Rd, Houston, TX
-* Phone: (281) 999-1696
-* Website: https://www.abcrestoration.com/
 * Google rating: 4.7 from 130 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1800 (exp. 2028-06-03)
 

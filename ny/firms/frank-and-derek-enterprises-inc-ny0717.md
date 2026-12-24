@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/frank-and-derek-enterprises-inc-ny071
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glens Falls, NY (Warren County)
 * Address: 213 Maple St, Glens Falls, NY
-* Phone: (518) 793-7044
 * Mold Remediation Contractor License (SH126) #26-679BP-SHMO (exp. 2028-02-29)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0717

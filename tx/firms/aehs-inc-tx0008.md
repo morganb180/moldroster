@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/aehs-inc-tx0008/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 4402 Centergate St, San Antonio, TX
-* Phone: (210) 656-9300
-* Website: http://www.aehs-sa.com/
 * Google rating: 4.6 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0121 (exp. 2026-12-31)
 

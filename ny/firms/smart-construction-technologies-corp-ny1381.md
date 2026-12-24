@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/smart-construction-technologies-corp-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 109 Winham Ave, Staten Island, NY
-* Phone: (347) 272-6671
-* Email: construction@sctech.uno
-* Website: https://sctech.uno/
 * Mold Remediation Contractor License (SH126) #25-67GZS-SHMO (exp. 2027-11-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/microtech-contracting-corp-ny0981/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Islip Terrace, NY (Suffolk County)
 * Address: 160 Irish Ln, Islip Terrace, NY
-* Phone: (631) 243-5559
-* Email: info@microtechenvironmentalservices.com
-* Website: http://www.microtechenvironmentalservices.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63JOK-SHMO (exp. 2028-09-30)
 

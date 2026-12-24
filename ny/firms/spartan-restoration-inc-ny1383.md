@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/spartan-restoration-inc-ny1383/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 161 Keyland Ct, Bohemia, NY
-* Phone: (631) 245-4004
-* Email: info@spartanrestoration.com
-* Website: https://spartanrestoration.com/
 * Google rating: 4.9 from 134 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AOBJ-SHMO (exp. 2028-09-30)
 

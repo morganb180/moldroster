@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/amiantos-llc-ny0049/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 1235 30th Dr, Astoria, NY
-* Phone: (718) 545-0870
-* Email: info@amiantosenvironmental.com
-* Website: http://www.amiantosenvironmental.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZUU9-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/sun-environmental-corp-ny1453/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Liverpool, NY (Onondaga County)
 * Address: 4655 Crossroads Park Dr, Liverpool, NY
-* Phone: (315) 218-6995
-* Website: https://sunenvironmentalcorp.com/contact/liverpool-ny/
 * Google rating: 3.9 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63O59-SHMO (exp. 2026-12-31)
 

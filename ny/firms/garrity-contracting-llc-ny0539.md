@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/garrity-contracting-llc-ny0539/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 40 E 94st St, 15C, New York, NY
-* Phone: (212) 722-3468
 * Mold Remediation Contractor License (SH126) #24-64BY3-SHMO (exp. 2026-12-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0539 (goes to Garrity Contracting LLC and up to 2 other nearby licensed pros)

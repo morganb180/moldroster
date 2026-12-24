@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/stern-environmental-group-llc-dba-ste
 * Licensed by NYS DOL (New York State Department of Labor)
 * Secaucus, NJ (Hudson County)
 * Address: 30 Seaview Dr, Secaucus, NJ
-* Phone: (201) 319-9620
-* Email: info@sternenvironmental.com
-* Website: https://www.sternenvironmental.com/
 * Google rating: 5.0 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6L73S-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6TQY1-SHMO (exp. 2027-12-31)

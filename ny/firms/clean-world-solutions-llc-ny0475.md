@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/clean-world-solutions-llc-ny0475/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Freehold, NJ (Monmouth County)
 * Address: 86 Broadway, Freehold, NJ
-* Phone: (732) 904-0239
-* Website: https://www.cleanworld.online/about-us
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TPSH-SHMO (exp. 2027-03-31)
 

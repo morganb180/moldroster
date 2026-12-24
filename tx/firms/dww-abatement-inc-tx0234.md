@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/dww-abatement-inc-tx0234/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 709 N Glenville Dr Suite 200, Richardson, TX
-* Phone: (214) 774-9599
-* Website: http://www.dwwabatement.com/
 * Google rating: 4.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0233 (exp. 2028-03-19)
 

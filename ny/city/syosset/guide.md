@@ -45,7 +45,6 @@ Licensed firm
 
 6800 Jericho Tunrpike Suite 120W, Syosset, NY  
 
-🌐 [futureenvironmentdesigns.com](https://futureenvironmentdesigns.com/)  
 Google rating 5.0 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -87,7 +86,6 @@ Licensed firm
 
 160 Eileen Way, Syosset, NY  
 
-🌐 [totalresto.com](https://www.totalresto.com/)  
 Google rating 4.8 (109 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

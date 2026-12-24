@@ -38,7 +38,6 @@ Licensed firm
 
 7727COUNTY Rd 40, Bolivar, NY  
 
-🌐 [saveheat.org](http://saveheat.org/contact-us.html)  
 Google rating 2.7 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

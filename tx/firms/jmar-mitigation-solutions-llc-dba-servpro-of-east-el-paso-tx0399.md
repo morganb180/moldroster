@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/jmar-mitigation-solutions-llc-dba-ser
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 6596 Montana Ave Suite E, El Paso, TX
-* Phone: (915) 249-6957
-* Website: https://www.servpro.com/locations/tx/servpro-of-east-el-paso
 * Google rating: 5.0 from 94 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1519 (exp. 2028-05-03)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/hygienic-cleaning-restoration-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hampton Bays, NY (Suffolk County)
 * Address: PO Box 534, Hampton Bays, NY
-* Phone: (631) 676-1990
-* Website: https://www.hygienicrestoration247.com/
 * Google rating: 5.0 from 122 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6ZSFQ-SHMO (exp. 2027-07-31)
 

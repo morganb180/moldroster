@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/breathe-easy-solutions-remediation-co
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 151 Sweetfield Cir, Yonkers, NY
-* Phone: (914) 310-1663
-* Email: breatheeasy125@gmail.com
-* Website: http://breatheeasysolutions.net/
 * Google rating: 5.0 from 37 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6uKUR-shmo (exp. 2028-04-30)
 

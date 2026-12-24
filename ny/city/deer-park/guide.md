@@ -68,7 +68,6 @@ Licensed firm
 
 40 Brook Ave Unit A, Deer Park, NY  
 
-🌐 [servicemasterrestore.com](https://www.servicemasterrestore.com/servicemaster-restoration-by-clean-sweep/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 80 E Jefryn Blvd, Deer Park, NY  
 
-🌐 [sunshineenv.com](http://sunshineenv.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rock-solid-biotechnologies-llc-ny1428
 * Licensed by NYS DOL (New York State Department of Labor)
 * Marcy, NY (Oneida County)
 * Address: 6630 Irish Rd, Marcy, NY
-* Phone: (315) 404-3368
-* Email: rocksolidhomeinspectionsllc@gmail.com
-* Website: https://rocksolidhomeinspections.net/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LYU8-SHMO (exp. 2027-09-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/exit-mold-llc-ny0522/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lynbrook, NY (Nassau County)
 * Address: 1 Irwin Ct, Lynbrook, NY
-* Phone: (516) 512-7877
-* Email: info@exitmoldny.com
-* Website: https://exitmoldny.com/
 * Google rating: 4.9 from 256 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AXHR-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-6AX56-SHMO (exp. 2028-06-30)

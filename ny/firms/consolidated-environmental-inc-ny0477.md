@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/consolidated-environmental-inc-ny0477
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rahway, NJ (Union County)
 * Address: 149 Regina Ave Unit A, Rahway, NJ
-* Phone: (973) 244-0424
-* Email: info@conenv.com
-* Website: https://www.conenv.com/
 * Google rating: 5.0 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZLQD-SHMO (exp. 2028-04-30)
 

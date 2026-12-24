@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/cumorah-inc-dba-provident-group-tx003
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Denton, TX
 * Address: PO Box 886, Denton, TX
-* Phone: (940) 898-0861
-* Website: http://theprovidentgroup.com/
 * Google rating: 4.9 from 24 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1000 (exp. 2027-05-28)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/fire-reconstruction-inc-tx0355/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 14639 Fallbrook Dr Suite 100, Cypress, TX
-* Phone: (281) 859-3999
-* Website: https://firereconstructioninc.com/
 * Google rating: 4.8 from 286 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1436 (exp. 2028-10-22)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/p-w-grosser-consulting-engineer-hydro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 630 Johnson Ave Suite 7, Bohemia, NY
-* Phone: (631) 589-6353
-* Email: pwgc.info@pwgrosser.com
-* Website: http://pwgrosser.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-69V9C-SHMO (exp. 2028-07-31)
 

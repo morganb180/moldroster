@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/perfection-personified-corp-ny1089/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bellerose, NY (Queens County)
 * Address: 88-50 239th St 1st Floor, Bellerose, NY
-* Phone: (718) 813-0682
 * Mold Remediation Contractor License (SH126) #26-63CVU-SHMO (exp. 2028-08-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1089

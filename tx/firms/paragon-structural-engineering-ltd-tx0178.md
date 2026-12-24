@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/paragon-structural-engineering-ltd-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Plano, TX (Collin County)
 * Address: 6275 W Plano Pkwy Suite 140, Plano, TX
-* Phone: (469) 892-7520
-* Email: info@pseglobal.com
-* Website: https://pseglobal.com/
 * Google rating: 4.6 from 48 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1300 (exp. 2027-12-07)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/assured-property-solutions-llc-ny0183
 * Licensed by NYS DOL (New York State Department of Labor)
 * Crompond, NY (Westchester County)
 * Address: 58 Mcgregor Ln, Crompond, NY
-* Phone: (914) 314-4248
-* Email: info@assuredpropertysolutions.org
-* Website: https://assuredpropertysolutions.org/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6H8RF-SHMO (exp. 2027-07-31)
 * Mold Assessment Contractor License (SH125) #26-6ANFB-SHMO (exp. 2028-05-31)

@@ -28,7 +28,6 @@ Licensed firm
 
 402 Cedar St, Abilene, TX  
 
-🌐 [e-ht.com](http://e-ht.com/)  
 Google rating 3.4 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -46,7 +45,6 @@ Licensed firm
 
 305 S Pioneer Dr, Abilene, TX  
 
-🌐 [servicemasterrestore.com](https://servicemasterrestore.com/hi-tech-cleaning-and-restoration-abilene)  
 Google rating 4.8 (112 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -62,7 +60,6 @@ Licensed firm
 
 2241 S 41st St Suite A, Abilene, TX  
 
-🌐 [aircarerestoration.com](https://aircarerestoration.com/)  
 Google rating 5.0 (22 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -78,7 +75,6 @@ Licensed firm
 
 5948 US Hwy 277 S, Abilene, TX  
 
-🌐 [amlenvironmental.com](https://amlenvironmental.com/)  
 Google rating 4.6 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

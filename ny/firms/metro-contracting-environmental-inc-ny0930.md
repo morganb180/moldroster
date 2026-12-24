@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/metro-contracting-environmental-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Niagara Falls, NY
 * Address: 2939 Lockport Rd, Niagara Falls, NY
-* Phone: (716) 285-9280
-* Website: http://www.metroenvironmental.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6IPGH-SHMO (exp. 2028-01-31)
 

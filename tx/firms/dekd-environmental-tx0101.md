@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/dekd-environmental-tx0101/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: PO Box 33185, San Antonio, TX
-* Phone: (210) 370-7655
-* Website: https://210dekdenterprises.com/
 * Google rating: 5.0 from 8 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1191 (exp. 2027-09-09)
 

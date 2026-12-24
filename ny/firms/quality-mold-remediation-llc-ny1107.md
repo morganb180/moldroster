@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/quality-mold-remediation-llc-ny1107/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 65 Mcalpin St, Albany, NY
-* Phone: (838) 877-0110
-* Website: https://qualitymoldremediation.com/
 * Google rating: 5.0 from 88 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LL1I-SHMO (exp. 2027-10-31)
 

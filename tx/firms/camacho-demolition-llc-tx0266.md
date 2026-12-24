@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/camacho-demolition-llc-tx0266/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Corpus Christi, TX (Nueces County)
 * Address: 5113 Agnes St, Corpus Christi, TX
-* Phone: (361) 289-1095
-* Website: https://camachodemo.com/home
 * Google rating: 4.0 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1166 (exp. 2027-02-15)
 

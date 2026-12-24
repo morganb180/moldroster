@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/oneida-sales-service-inc-ny1011/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lackawanna, NY (Erie County)
 * Address: 155 Commerce Dr, Lackawanna, NY
-* Phone: (716) 822-8205
-* Email: info@oneidagroup.com
-* Website: http://www.oneidagroup.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ANVK-SHMO (exp. 2028-05-31)
 

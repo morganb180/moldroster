@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/bald-eagle-inspection-services-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schaghticoke, NY (Rensselaer County)
 * Address: 856 Knickerbocker Rd, Schaghticoke, NY
-* Phone: (518) 488-2538
-* Website: http://www.baldeagle.biz/
 * Google rating: 5.0 from 94 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZA5V-SHMO (exp. 2028-06-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/sessler-environmental-services-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Macedon, NY (Wayne County)
 * Address: 1330 Research Forest, Macedon, NY
-* Phone: (585) 617-5710
-* Website: http://www.sesslerenv.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63HU8-SHMO (exp. 2026-12-31)
 

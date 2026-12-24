@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-path-environmental-inc-dba-gpe-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten island, NY (Richmond County)
 * Address: 26 Ramblewood Ave, Staten island, NY
-* Phone: (347) 276-2339
-* Email: info@gpe.nyc
-* Website: http://www.gpe.nyc/
 * Mold Assessment Contractor License (SH125) #26-6ST1P-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

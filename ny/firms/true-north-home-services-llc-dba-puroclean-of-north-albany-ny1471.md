@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/true-north-home-services-llc-dba-puro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Round Lake, NY (Saratoga County)
 * Address: 30 Wood Rd Unit 3, Round Lake, NY
-* Phone: (518) 830-0070
-* Email: northalbany@puroclean.com
-* Website: https://www.puroclean.com/north-albany-ny
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-693YZ-SHMO (exp. 2028-08-31)
 

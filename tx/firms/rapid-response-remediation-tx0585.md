@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/rapid-response-remediation-tx0585/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1330 Sherwood Forest, Houston, TX
-* Phone: (713) 489-8089
-* Email: hussam@rapidresponse-remediation.com
-* Website: https://rapidresponse-remediation.com/
 * Google rating: 4.9 from 166 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1759 (exp. 2028-02-03)
 

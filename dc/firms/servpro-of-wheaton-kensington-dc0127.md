@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/servpro-of-wheaton-kensington-dc0127/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (571) 243-8040
-* Email: servpro10083@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0127 (goes to Servpro of Wheaton/Kensington and up to 2 other nearby licensed pros)
 

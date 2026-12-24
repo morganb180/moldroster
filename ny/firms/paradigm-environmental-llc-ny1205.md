@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/paradigm-environmental-llc-ny1205/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 3 Neptune Rd, Suite A-18e, Poughkeepsie, NY
-* Phone: (845) 462-1466
-* Email: info@paradigmenv.com
-* Website: http://www.paradigmenv.com/
 * Google rating: 4.9 from 72 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LSZD-SHMO (exp. 2027-11-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/iac-indoor-aircare-professionals-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 140 Gary Way, Ronkonkoma, NY
-* Phone: (631) 451-7500
-* Email: info@iacpros.com
-* Website: http://iacpros.com/
 * Google rating: 5.0 from 309 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZCYO-SHMO (exp. 2028-02-29)
 

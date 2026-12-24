@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/jet-environmental-testing-ny0889/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Islip, NY (Suffolk County)
 * Address: 258 Grant Ave, Islip, NY
-* Phone: (516) 695-6008
-* Email: jetenv98@gmail.com
-* Website: http://jet-env.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SYN9-SHMO (exp. 2028-03-31)
 

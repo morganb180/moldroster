@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/avante-contracting-corp-ny0122/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mamaroneck, NY (Westchester County)
 * Address: 180 E Prospect Ave Suite 2A, Mamaroneck, NY
-* Phone: (914) 698-0700
 * Mold Remediation Contractor License (SH126) #25-6UNQF-SHMO (exp. 2027-04-30)
 * Mold Assessment Contractor License (SH125) #25-6TJBF-SHMO (exp. 2027-02-28)
 

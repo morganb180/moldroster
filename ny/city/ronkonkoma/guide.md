@@ -69,7 +69,6 @@ Licensed firm
 
 2150 Smithtown Ave Suite 3, Ronkonkoma, NY  
 
-🌐 [enviroscienceconsultants.com](https://enviroscienceconsultants.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -86,7 +85,6 @@ Licensed firm
 
 2099 9th Ave, Ronkonkoma, NY  
 
-🌐 [branchservicesinc.com](https://www.branchservicesinc.com/)  
 Google rating 4.6 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -102,7 +100,6 @@ Licensed firm
 
 845 Marconi Ave, Ronkonkoma, NY  
 
-🌐 [acerestorationservice.com](https://acerestorationservice.com/)  
 Google rating 4.8 (87 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

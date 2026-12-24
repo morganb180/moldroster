@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/mecx-inc-tx0056/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 9079 Knight Rd, Houston, TX
-* Phone: (713) 585-7000
-* Email: info@mecx.net
-* Website: https://www.mecx.net/
 * Mold Assessment Company #ACO1080 (exp. 2028-03-08)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

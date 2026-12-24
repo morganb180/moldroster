@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/royal-plus-inc-dc0141/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 800-7992
-* Email: tkoshi@royalplus.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0141 (goes to Royal Plus Inc and up to 2 other nearby licensed pros)
 

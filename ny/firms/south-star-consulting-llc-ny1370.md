@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/south-star-consulting-llc-ny1370/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Babylon, NY (Suffolk County)
 * Address: 28 Lucinda Dr, Babylon, NY
-* Phone: (631) 241-9430
 * Mold Remediation Contractor License (SH126) #25-64KP9-SHMO (exp. 2027-01-31)
 * Mold Assessment Contractor License (SH125) #25-64QSB-SHMO (exp. 2027-01-31)
 

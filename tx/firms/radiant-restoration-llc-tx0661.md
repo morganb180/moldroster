@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/radiant-restoration-llc-tx0661/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * New Braunfels, TX (Comal County)
 * Address: 5130 S Ih 35, New Braunfels, TX
-* Phone: (830) 620-7663
-* Website: https://radroof.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1835 (exp. 2028-10-05)
 

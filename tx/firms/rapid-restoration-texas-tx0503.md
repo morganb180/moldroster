@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/rapid-restoration-texas-tx0503/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mansfield, TX (Tarrant County)
 * Address: 801 S 4th Ave, Mansfield, TX
-* Phone: (817) 694-2805
-* Email: info@rapidrestorationtx.net
-* Website: https://www.rapidrestorationtx.net/
 * Google rating: 5.0 from 240 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1675 (exp. 2027-02-02)
 

@@ -58,7 +58,6 @@ Licensed firm
 
 7756 Northcross Dr Suite 211, Austin, TX  
 
-🌐 [baereng.com](https://baereng.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -86,7 +85,6 @@ Licensed firm
 
 9601 Dessau Rd Suite 104, Austin, TX  
 
-🌐 [allnationrestoration.com](https://www.allnationrestoration.com/)  
 Google rating 4.9 (325 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/cross-island-field-services-inc-ny029
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmont, NY (Nassau County)
 * Address: 1389 Hempstead Tpke, Elmont, NY
-* Phone: (516) 488-2454
-* Website: http://crossislandfs.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AXN1-SHMO (exp. 2028-09-30)
 * Mold Remediation Contractor License (SH126) #24-637SI-SHMO (exp. 2026-12-31)

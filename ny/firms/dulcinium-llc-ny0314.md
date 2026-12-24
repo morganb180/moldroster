@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/dulcinium-llc-ny0314/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 3397 E Tremont Ave, Bronx, NY
-* Phone: (718) 753-6322
 * Mold Assessment Contractor License (SH125) #24-63XQ8-SHMO (exp. 2026-10-31)
 * Mold Remediation Contractor License (SH126) #24-63XQG-SHMO (exp. 2026-10-31)
 

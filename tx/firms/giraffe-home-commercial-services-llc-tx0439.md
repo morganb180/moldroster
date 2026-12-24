@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/giraffe-home-commercial-services-llc-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Liberty Hill, TX (Williamson County)
 * Address: PO Box 1131, Liberty Hill, TX
-* Phone: (512) 718-3553
 * Mold Remediation Company #RCO1583 (exp. 2027-08-16)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0439

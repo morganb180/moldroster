@@ -26,7 +26,6 @@ Licensed firm
 
 1319 Friends Lake Rd, Chestertown, NY  
 
-🌐 [jgibbprospec.com](https://jgibbprospec.com/)  
 Google rating 4.1 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -66,7 +65,6 @@ Licensed firm
 
 18 Blackberry Ln, Queensbury, NY  
 
-🌐 [cvenv.com](https://cvenv.com/)  
 Google rating 4.8 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -122,7 +120,6 @@ Licensed firm
 
 153 Broad St, Glens Falls, NY  
 
-🌐 [natureswaypestcontrol.com](https://www.natureswaypestcontrol.com/)  
 Google rating 4.8 (1,801 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -138,7 +135,6 @@ Licensed firm
 
 188 Dix Ave, Glens Falls, NY  
 
-🌐 [northcountryjanitorial.com](http://www.northcountryjanitorial.com/)  
 Google rating 3.4 (40 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

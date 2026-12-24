@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/yu-associates-inc-dba-yu-associates-e
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmwood Park, NJ (Bergen County)
 * Address: 611 River Dr, Elmwood Park, NJ
-* Phone: (201) 791-0075
-* Email: info@yu-associates.com
-* Website: https://www.yu-associates.com/
 * Google rating: 4.2 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6L9U8-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hydro-environmental-technologies-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Acton, MA (Middlesex County)
 * Address: 54 Nonset Path, Acton, MA
-* Phone: (978) 263-4044
-* Email: corporate@hetiservices.com
-* Website: https://hetiservices.com/
 * Mold Assessment Contractor License (SH125) #26-6SKXH-SHMO (exp. 2028-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

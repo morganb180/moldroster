@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/owl-restoration-llc-tx0204/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mansfield, TX (Tarrant County)
 * Address: 2364 Hwy 287 N Suite 121, Mansfield, TX
-* Phone: (817) 717-4668
-* Website: https://waterfiremoldremediation.com/
 * Google rating: 5.0 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1326 (exp. 2028-09-07)
 

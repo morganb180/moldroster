@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/abc-construction-contracting-inc-ny02
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 36-16 19th Ave, Astoria, NY
-* Phone: (718) 729-2501
-* Email: info@abccci.com
-* Website: http://www.abccci.com/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SKCE-SHMO (exp. 2028-01-31)
 

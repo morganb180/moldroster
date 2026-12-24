@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/kmac-construction-services-inc-tx0323
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 9819 Ball St, San Antonio, TX
-* Phone: (210) 599-6528
-* Website: http://www.kmacsa.com/
 * Google rating: 4.1 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1354 (exp. 2028-09-16)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/insight-environmental-inc-ny0690/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Patchogue, NY (Suffolk County)
 * Address: 74 E Main St, Suite #1, Patchogue, NY
-* Phone: (631) 654-2780
-* Website: http://www.insightenvironmental.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LL13-SHMO (exp. 2027-12-31)
 

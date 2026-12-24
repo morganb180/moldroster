@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/hp-environmental-inc-dc0056/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (571) 306-8665
-* Email: jbostic@hpenviron.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0056 (goes to HP Environmental, Inc. and up to 2 other nearby licensed pros)
 

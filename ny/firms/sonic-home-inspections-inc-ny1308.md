@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/sonic-home-inspections-inc-ny1308/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Amawalk, NY (Westchester County)
 * Address: 12 Watergate Dr, Amawalk, NY
-* Phone: (914) 255-6510
 * Mold Assessment Contractor License (SH125) #25-6TCU4-SHMO (exp. 2027-03-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1308

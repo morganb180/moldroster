@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/ecs-southwest-llp-tx0111/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1000 N Post Oak Rd Suite 240, Houston, TX
-* Phone: (832) 993-6476
-* Website: http://www.ecslimited.com/
 * Google rating: 3.9 from 8 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1212 (exp. 2028-06-05)
 

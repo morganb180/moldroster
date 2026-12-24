@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gforce-restoration-llc-ny0602/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Round Lake, NY (Saratoga County)
 * Address: 24 Wood Rd Unit 5, Round Lake, NY
-* Phone: (518) 229-2997
-* Website: https://gforcerestore.com/
 * Google rating: 5.0 from 68 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6446G-SHMO (exp. 2027-02-28)
 

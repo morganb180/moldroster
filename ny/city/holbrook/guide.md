@@ -53,7 +53,6 @@ Licensed firm
 
 142 Ave B, Holbrook, NY  
 
-🌐 [truequalityhomeinspections.com](http://www.truequalityhomeinspections.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ASUE-SHMO (exp. 2028-03-31)  
@@ -68,7 +67,6 @@ Licensed firm
 
 4835 Vets Memorial Hwy, Unit B, Holbrook, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/long-island?cid=LSTL_RBW000202)  
 Google rating 4.9 (67 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -96,7 +94,6 @@ Licensed firm
 
 5008 Veterans Memorial Hwy, Holbrook, NY  
 
-🌐 [elite2therescue.com](http://www.elite2therescue.com/)  
 Google rating 4.9 (243 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

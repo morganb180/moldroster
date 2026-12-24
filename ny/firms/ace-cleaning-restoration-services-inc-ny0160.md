@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ace-cleaning-restoration-services-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 845 Marconi Ave, Ronkonkoma, NY
-* Phone: (631) 395-3400
-* Website: https://acerestorationservice.com/
 * Google rating: 4.8 from 87 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZVQF-SHMO (exp. 2028-01-31)
 

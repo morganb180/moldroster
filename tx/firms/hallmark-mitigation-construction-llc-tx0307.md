@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/hallmark-mitigation-construction-llc-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * New Caney, TX (Montgomery County)
 * Address: 18929 Phillip Way, New Caney, TX
-* Phone: (504) 722-9529
-* Email: thallmark@hallmark-mc.com
-* Website: http://www.hallmark-mc.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1311 (exp. 2027-11-02)
 

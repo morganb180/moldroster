@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/capital-restoration-management-group-
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 672-2402
-* Email: MARLONBUST@GMAIL.COM
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0145 (goes to CAPITAL RESTORATION MANAGEMENT GROUP LLC and up to 2 other nearby licensed pros)
 

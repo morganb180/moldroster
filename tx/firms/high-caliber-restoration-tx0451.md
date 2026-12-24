@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/high-caliber-restoration-tx0451/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Venus, TX (Johnson County)
 * Address: 2404 Ellis St Suite 4, Venus, TX
-* Phone: (817) 779-4649
-* Email: info@hcrestores.com
-* Website: http://hcrestores.com/
 * Google rating: 4.9 from 39 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1602 (exp. 2027-11-14)
 

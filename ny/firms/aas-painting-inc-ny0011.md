@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/aas-painting-inc-ny0011/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ossining, NY (Westchester County)
 * Address: 42 Cedar Ln Apt C4, Ossining, NY
-* Phone: (718) 450-4663
 * Mold Assessment Contractor License (SH125) #25-6HTYA-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #25-6HTRU-SHMO (exp. 2027-08-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/lake-side-contracting-co-inc-dba-lake
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 1979 Harlem Rd, Buffalo, NY
-* Phone: (716) 681-6260
-* Website: http://lakesidecontracting.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63NAL-SHMO (exp. 2028-08-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/kiss-construction-inc-ny0839/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Maspeth, NY (Queens County)
 * Address: 59-11 56th St, Maspeth, NY
-* Phone: (718) 366-2090
 * Google rating: 4.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LUQP-SHMO (exp. 2027-10-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-men-environmental-pro-llc-ny0936
 * Licensed by NYS DOL (New York State Department of Labor)
 * Penfield, NY (Monroe County)
 * Address: 1745 Penfield Rd, Penfield, NY
-* Phone: (585) 503-0457
-* Email: moldmenenv@gmail.com
-* Website: https://moldmenenv.com/
 * Google rating: 5.0 from 145 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64K59-SHMO (exp. 2027-01-31)
 

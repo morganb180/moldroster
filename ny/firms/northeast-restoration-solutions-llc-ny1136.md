@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/northeast-restoration-solutions-llc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Massapequa, NY (Nassau County)
 * Address: 5680 Merrick Rd, Massapequa, NY
-* Phone: (631) 290-8025
-* Website: http://www.northeastrestorationny.com/
 * Google rating: 5.0 from 34 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63ON9-SHMO (exp. 2026-10-31)
 * Mold Assessment Contractor License (SH125) #24-63ODB-SHMO (exp. 2026-10-31)

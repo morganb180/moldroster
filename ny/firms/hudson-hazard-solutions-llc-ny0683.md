@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/hudson-hazard-solutions-llc-ny0683/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 83 Rumsey Rd, Yonkers, NY
-* Phone: (917) 891-1874
 * Mold Remediation Contractor License (SH126) #26-9YD4C-SHMO (exp. 2028-09-30)
 * Mold Assessment Contractor License (SH125) #26-9YDZU-SHMO (exp. 2028-09-30)
 

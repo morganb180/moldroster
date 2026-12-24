@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/commercial-restoration-company-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Greenwood Village, CO (Out of State/unknown County)
 * Address: 7100 E Belleview Ave Suite 301, Greenwood Village, CO
-* Phone: (855) 584-7887
-* Website: http://commercialrestoration.com/
 * Google rating: 4.5 from 42 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1464 (exp. 2028-05-03)
 

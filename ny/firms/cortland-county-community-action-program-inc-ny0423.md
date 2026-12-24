@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/cortland-county-community-action-prog
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cortland, NY
 * Address: 32 N Main St, Cortland, NY
-* Phone: (607) 753-6781
 * Mold Assessment Contractor License (SH125) #26-69OQN-SHMO (exp. 2028-07-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0423

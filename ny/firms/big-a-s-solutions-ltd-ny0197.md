@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/big-a-s-solutions-ltd-ny0197/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rockville Centre, NY (Nassau County)
 * Address: 250 Merrick Rd #1050, Rockville Centre, NY
-* Phone: (516) 500-7003
-* Website: http://www.bigasolutionsnyc.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUIK-SHMO (exp. 2028-04-30)
 

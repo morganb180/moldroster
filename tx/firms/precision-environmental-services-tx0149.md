@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/precision-environmental-services-tx01
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Argyle, TX (Denton County)
 * Address: 516 Forest Trl, Argyle, TX
-* Phone: (940) 597-2673
-* Website: https://precisionenviro.net/locations/precision-environmental-service-flower-mound-tx/
 * Google rating: 3.9 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1271 (exp. 2027-03-04)
 

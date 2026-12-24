@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/restoration-services-of-medford-llc-d
 * Licensed by NYS DOL (New York State Department of Labor)
 * Medford, NY (Suffolk County)
 * Address: 3090 Route 112, Medford, NY
-* Phone: (631) 476-7500
-* Website: https://www.servpro.com/locations/ny/servpro-of-medford
 * Google rating: 4.8 from 54 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SRNA-SHMO (exp. 2028-02-29)
 

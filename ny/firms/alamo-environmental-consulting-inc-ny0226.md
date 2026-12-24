@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/alamo-environmental-consulting-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 214 Grasmere Dr, Staten Island, NY
-* Phone: (718) 880-5545
-* Email: info@alamonys.com
-* Website: https://alamonys.com/contact.html
 * Mold Assessment Contractor License (SH125) #24-6TJMU-SHMO (exp. 2027-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

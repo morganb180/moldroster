@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/skillful-improvements-inc-tx0453/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mesquite, TX (Dallas County)
 * Address: 2143 Gus Thomasson Rd Bldg 1, Mesquite, TX
-* Phone: (972) 279-0119
-* Email: office@goskillful.com
-* Website: http://goskillful.com/
 * Google rating: 3.8 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1606 (exp. 2027-12-04)
 

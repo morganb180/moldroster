@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kleenup-restoration-inc-ny0954/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mount Vernon, NY (Westchester County)
 * Address: 40W Sandford Blvd, Mount Vernon, NY
-* Phone: (914) 668-1740
-* Email: kleenup1@aol.com
-* Website: https://kleenuprestoration.com/contact/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A13U-SHMO (exp. 2028-05-31)
 

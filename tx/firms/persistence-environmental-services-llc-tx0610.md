@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/persistence-environmental-services-ll
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Crandall, TX (Kaufman County)
 * Address: PO Box 12, Crandall, TX
-* Phone: (469) 881-3033
-* Email: estimator@persistencees.com
-* Website: https://www.persistencees.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1784 (exp. 2028-04-07)
 

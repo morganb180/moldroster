@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/manhattan-lead-llc-ny0800/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1375 Coney Island Ave Suite 201, Brooklyn, NY
-* Phone: (212) 226-1614
-* Email: info@manhattanlead.com
-* Website: https://manhattanlead.com/
 * Google rating: 5.0 from 136 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-638ZH-SHMO (exp. 2028-07-31)
 * Mold Remediation Contractor License (SH126) #26-638Z7-SHMO (exp. 2028-07-31)

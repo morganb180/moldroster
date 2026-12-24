@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/progea-inc-tx0016/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 1910 Pacific Ave, Suite 6060, Dallas, TX
-* Phone: (214) 217-4330
-* Email: contact@progeaglobal.com
-* Website: http://www.progeaglobal.com/
 * Google rating: 4.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0135 (exp. 2028-03-15)
 

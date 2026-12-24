@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ambient-environmental-inc-ny0046/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 828 Washington Ave, Albany, NY
-* Phone: (518) 482-0704
-* Email: joellav@ambient-env.com
-* Website: http://www.ambient-env.com/
 * Google rating: 4.3 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z16T-SHMO (exp. 2028-03-31)
 

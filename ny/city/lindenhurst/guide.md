@@ -45,7 +45,6 @@ Licensed firm
 
 215 W Hoffman Ave, Lindenhurst, NY  
 
-🌐 [frontlinerestore.com](https://frontlinerestore.com/)  
 Google rating 5.0 (39 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -85,7 +84,6 @@ Licensed firm
 
 840 Wellwood Ave, Lindenhurst, NY  
 
-🌐 [flagenterprises.net](http://flagenterprises.net/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -101,7 +99,6 @@ Licensed firm
 
 929 Wellwood Ave, Lindenhurst, NY  
 
-🌐 [truerestorations.com](http://www.truerestorations.com/)  
 Google rating 4.9 (158 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

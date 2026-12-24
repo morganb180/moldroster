@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/adam-s-european-contracting-inc-ny003
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 589 Johnson Ave, Brooklyn, NY
-* Phone: (718) 417-9000
 * Mold Remediation Contractor License (SH126) #25-64SKA-SHMO (exp. 2027-02-28)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0032 (goes to Adam's European Contracting Inc and up to 2 other nearby licensed pros)

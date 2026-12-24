@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/mold-pros-of-greater-texas-inc-tx0378
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Naples, FL
 * Address: 3428 Runaway Ln, Naples, FL
-* Phone: (239) 202-0456
 * Mold Remediation Company #RCO1476 (exp. 2027-09-08)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0378

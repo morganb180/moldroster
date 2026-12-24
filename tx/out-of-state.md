@@ -22,7 +22,6 @@ Licensed firm
 
 11628 S Choctaw Dr, Baton Rouge, LA  
 
-🌐 [semsinc.net](https://www.semsinc.net/about/locations/baton-rouge/)  
 Google rating 4.6 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -62,7 +61,6 @@ Licensed firm
 
 865 Waterman Ave, East Providence, RI  
 
-🌐 [heainc.com](http://www.heainc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1285 (exp. 2027-06-18)  
@@ -77,7 +75,6 @@ Licensed firm
 
 398 Libbey Pkwy, East Weymouth, MA  
 
-🌐 [vertexeng.com](http://vertexeng.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -119,7 +116,6 @@ Licensed firm
 
 7145 S Buffalo Dr # C105, Las Vegas, NV  
 
-🌐 [risknomicsllc.com](https://risknomicsllc.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -159,7 +155,6 @@ Licensed firm
 
 11001 Hampshire Ave S, Minneapolis, MN  
 
-🌐 [braunintertec.com](https://braunintertec.com/)  
 Google rating 3.7 (39 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -187,7 +182,6 @@ Licensed firm
 
 1 Penn Plz 4th Floor, New York, NY  
 
-🌐 [wsp.com](https://www.wsp.com/)  
 Google rating 4.6 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -203,7 +197,6 @@ Licensed firm
 
 5120 Northshore Dr, North Little Rock, AR  
 
-🌐 [onterris.com](https://www.onterris.com/who-we-are/cteh-is-now-onterris)  
 Google rating 3.7 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -231,7 +224,6 @@ Licensed firm
 
 3361 Sublette Ave, Saint Louis, MO  
 
-🌐 [awamoldinspections.com](https://awamoldinspections.com/service-areas/missouri/st-louis/)  
 Google rating 5.0 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -259,7 +251,6 @@ Licensed firm
 
 348 Aero Dr, Shreveport, LA  
 
-🌐 [srpenvironmental.com](http://srpenvironmental.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -275,7 +266,6 @@ Licensed firm
 
 19 Chatham Rd, Summit, NJ  
 
-🌐 [jsheld.com](https://jsheld.com/)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -315,7 +305,6 @@ Licensed firm
 
 5405 Cypress Center Dr Suite 110 Attn Alexis Perez, Tampa, FL  
 
-🌐 [gleassociates.com](http://www.gleassociates.com/)  
 Google rating 3.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -343,7 +332,6 @@ Licensed firm
 
 1600 Route 22 E Suite 107, Union, NJ  
 
-🌐 [hillmannconsulting.com](http://www.hillmannconsulting.com/)  
 Google rating 4.6 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1161,7 +1149,6 @@ Licensed firm
 
 203 W 1st St, Apopka, FL  
 
-🌐 [hydradry.com](https://hydradry.com/)  
 Google rating 4.7 (230 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1177,7 +1164,6 @@ Licensed firm
 
 11862 Cloverland Ct, Baton Rouge, LA  
 
-🌐 [airenvironmental.net](https://www.airenvironmental.net/)  
 Google rating 4.2 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1193,7 +1179,6 @@ Licensed firm
 
 16248 Perkins Rd, Baton Rouge, LA  
 
-🌐 [guaranteerestoration.com](https://www.guaranteerestoration.com/)  
 Google rating 4.6 (182 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1221,7 +1206,6 @@ Licensed firm
 
 185 Oakland Ave, Birmingham, MI  
 
-🌐 [belfor.com](https://www.belfor.com/us/en/locations/)  
 Google rating 3.4 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1237,7 +1221,6 @@ Licensed firm
 
 5513 Eastcliff Industrial Loop, Birmingham, AL  
 
-🌐 [lecbiz.com](http://www.lecbiz.com/)  
 Google rating 4.6 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1277,7 +1260,6 @@ Licensed firm
 
 1123 Beaver St, Bristol, PA  
 
-🌐 [beigroup.com](http://www.beigroup.com/)  
 Google rating 3.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1305,7 +1287,6 @@ Licensed firm
 
 3750 Centerview Dr, Chantilly, VA  
 
-🌐 [jenkinsenvironmentalservices.com](https://jenkinsenvironmentalservices.com/northern-virginia)  
 Google rating 5.0 (70 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1333,7 +1314,6 @@ Licensed firm
 
 2400 Wisconsin Ave, Downers Grove, IL  
 
-🌐 [servicemasterrestore.com](https://servicemasterrestore.com/servicemaster-dsi-downers-grove)  
 Google rating 4.9 (317 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1349,7 +1329,6 @@ Licensed firm
 
 7100 E Belleview Ave Suite 301, Greenwood Village, CO  
 
-🌐 [commercialrestoration.com](http://commercialrestoration.com/)  
 Google rating 4.5 (42 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1365,7 +1344,6 @@ Licensed firm
 
 1107 Barnett Dr, Lake Worth, FL  
 
-🌐 [alldryus.com](http://www.alldryus.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1351 (exp. 2028-08-06)  
@@ -1416,7 +1394,6 @@ Licensed firm
 
 401 W Admiral Doyle Dr, New Iberia, LA  
 
-🌐 [ampol.net](http://www.ampol.net/)  
 Google rating 4.1 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1444,7 +1421,6 @@ Licensed firm
 
 1711 Barrett Ave, Richmond, CA  
 
-🌐 [reacticrestoration.com](https://reacticrestoration.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1460,7 +1436,6 @@ Licensed firm
 
 8682 S Sandy Pkwy, Sandy, UT  
 
-🌐 [nationalfloodandfire.net](https://www.nationalfloodandfire.net/home-ut)  
 Google rating 4.3 (147 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1500,7 +1475,6 @@ Licensed firm
 
 201 Belt St, Snow Hill, MD  
 
-🌐 [royalplus.com](http://www.royalplus.com/)  
 Google rating 3.8 (67 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1540,7 +1514,6 @@ Licensed firm
 
 4200 E Skelly Dr Sute 800, Tulsa, OK  
 
-🌐 [caseusa.com](http://www.caseusa.com/)  
 Google rating 3.9 (364 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1556,7 +1529,6 @@ Licensed firm
 
 8447 E 35th E 35th North, Wichita, KS  
 
-🌐 [ncricat.com](https://ncricat.com/)  
 Google rating 3.7 (49 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/r1-dallas-operating-llc-tx0470/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Spokane, WA (Out of State/unknown County)
 * Address: 9708 E Montgomery Ave Suite C, Spokane, WA
-* Phone: (817) 756-6462
 * Mold Remediation Company #RCO1634 (exp. 2028-05-22)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0470

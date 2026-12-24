@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/en-tech-associates-inc-ny0500/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 1111 W High Ter, Syracuse, NY
-* Phone: (315) 469-1926
-* Email: tom@entechassociates.com
-* Website: https://www.entechassociates.com/contact.html
 * Mold Assessment Contractor License (SH125) #26-69J86-SHMO (exp. 2028-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

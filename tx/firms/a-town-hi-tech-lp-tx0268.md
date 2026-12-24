@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/a-town-hi-tech-lp-tx0268/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Abilene, TX (Taylor County)
 * Address: 305 S Pioneer Dr, Abilene, TX
-* Phone: (325) 428-7541
-* Website: https://servicemasterrestore.com/hi-tech-cleaning-and-restoration-abilene
 * Google rating: 4.8 from 112 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1189 (exp. 2028-08-18)
 

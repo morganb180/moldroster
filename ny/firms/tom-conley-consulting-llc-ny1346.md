@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/tom-conley-consulting-llc-ny1346/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Smithtown, NY (Suffolk County)
 * Address: 41 Croft Ln, Smithtown, NY
-* Phone: (631) 831-5117
 * Mold Assessment Contractor License (SH125) #24-637FP-SHMO (exp. 2026-12-31)
 * Mold Remediation Contractor License (SH126) #24-637XD-SHMO (exp. 2026-12-31)
 

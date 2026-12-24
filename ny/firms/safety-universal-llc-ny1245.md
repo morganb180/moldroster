@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/safety-universal-llc-ny1245/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 383 Kingston Ave #333, Brooklyn, NY
-* Phone: (718) 676-8090
-* Email: info@safetyuniversalny.com
-* Website: http://safetyuniversalny.com/
 * Mold Assessment Contractor License (SH125) #25-6TJZM-SHMO (exp. 2027-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

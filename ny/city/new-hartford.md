@@ -28,7 +28,6 @@ Licensed firm
 
 1 Ora Ave, New Hartford, NY  
 
-🌐 [bluelinesolutions.net](https://bluelinesolutions.net/)  
 Google rating 4.8 (84 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -72,7 +71,6 @@ Licensed firm
 
 20 Jordan Rd, New Hartford, NY  
 
-🌐 [disasterservices.us](http://disasterservices.us/)  
 Google rating 4.9 (38 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

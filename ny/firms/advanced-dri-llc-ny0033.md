@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/advanced-dri-llc-ny0033/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hampton, NY (Orange County)
 * Address: 2713 Route 17M, New Hampton, NY
-* Phone: (845) 294-8919
-* Email: info@advanceddri.com
-* Website: https://advanceddri.com/areas/new-york
 * Google rating: 4.7 from 229 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UKUZ-SHMO (exp. 2027-06-30)
 

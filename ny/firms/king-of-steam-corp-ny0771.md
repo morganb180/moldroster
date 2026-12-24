@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/king-of-steam-corp-ny0771/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 130 Knickerbocker Ave Unit F, Bohemia, NY
-* Phone: (631) 560-8999
 * Mold Remediation Contractor License (SH126) #25-6TXUY-SHMO (exp. 2027-04-30)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0771 (goes to King of Steam Corp and up to 2 other nearby licensed pros)

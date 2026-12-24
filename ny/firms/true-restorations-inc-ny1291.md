@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/true-restorations-inc-ny1291/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lindenhurst, NY (Suffolk County)
 * Address: 929 Wellwood Ave, Lindenhurst, NY
-* Phone: (631) 757-0212
-* Email: service@truerestorations.com
-* Website: http://www.truerestorations.com/
 * Google rating: 4.9 from 158 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A6CT-SHMO (exp. 2028-08-31)
 

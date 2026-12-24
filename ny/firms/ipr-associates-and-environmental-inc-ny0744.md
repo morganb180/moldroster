@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/ipr-associates-and-environmental-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saint Albans, NY (Queens County)
 * Address: 191-20 115 Rd, Saint Albans, NY
-* Phone: (347) 282-4144
 * Mold Assessment Contractor License (SH125) #25-65O8D-SHMO (exp. 2027-04-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0744

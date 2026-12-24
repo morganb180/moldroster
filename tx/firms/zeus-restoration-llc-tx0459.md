@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/zeus-restoration-llc-tx0459/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Royse City, TX (Rockwall County)
 * Address: 6280 State Hwy 276 Suite F, Royse City, TX
-* Phone: (972) 587-6881
-* Email: info@zeusrestoration.com
-* Website: https://www.zeusrestoration.com/
 * Google rating: 4.8 from 411 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1615 (exp. 2028-01-08)
 

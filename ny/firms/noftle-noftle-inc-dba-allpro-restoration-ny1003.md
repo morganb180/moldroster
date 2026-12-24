@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/noftle-noftle-inc-dba-allpro-restorat
 * Licensed by NYS DOL (New York State Department of Labor)
 * Gansevoort, NY (Saratoga County)
 * Address: 1352 Saratoga Rd, Gansevoort, NY
-* Phone: (518) 793-5311
-* Website: https://www.allprorestorationhelp.com/
 * Google rating: 4.6 from 84 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66XX3-SHMO (exp. 2028-03-31)
 

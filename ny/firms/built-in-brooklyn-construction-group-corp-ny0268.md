@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/built-in-brooklyn-construction-group-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 509B 39th St, Brooklyn, NY
-* Phone: (347) 635-2896
 * Mold Assessment Contractor License (SH125) #25-6U8RR-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #25-6U8RN-SHMO (exp. 2027-07-31)
 

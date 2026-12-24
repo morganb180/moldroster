@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/alpine-environmental-services-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 438 New Karner Rd Alpine Env., Albany, NY
-* Phone: (518) 227-1430
-* Website: http://www.alpineenv.com/
 * Google rating: 4.4 from 30 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6L79F-SHMO (exp. 2028-02-29)
 

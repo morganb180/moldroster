@@ -65,7 +65,6 @@ Licensed firm
 
 1025 Westchester Ave Suite 108, White Plains, NY  
 
-🌐 [nicheanalysisinc.com](http://nicheanalysisinc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -93,7 +92,6 @@ Licensed firm
 
 337 Church St, White Plains, NY  
 
-🌐 [vikingenvironmentalny.com](http://vikingenvironmentalny.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6SDC5-SHMO (exp. 2028-02-29)  
@@ -110,7 +108,6 @@ Licensed firm
 
 7 Intervale St, White Plains, NY  
 
-🌐 [bowermanrestoration.com](https://bowermanrestoration.com/)  
 Google rating 4.9 (271 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -138,7 +135,6 @@ Licensed firm
 
 63 Chatterton Ave #2, White Plains, NY  
 
-🌐 [lifeaircare.com](https://www.lifeaircare.com/)  
 Google rating 4.9 (148 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -154,7 +150,6 @@ Licensed firm
 
 63 Chatterton Ave Apt 2, White Plains, NY  
 
-🌐 [moldaircare.com](http://www.moldaircare.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

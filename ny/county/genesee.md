@@ -24,7 +24,6 @@ Licensed firm
 
 2364 Walker Rd, Alexander, NY  
 
-🌐 [rpiwny.com](http://www.rpiwny.com/)  
 Google rating 5.0 (58 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

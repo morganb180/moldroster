@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/envirotech-mold-lead-corp-ny0642/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New City, NY (Rockland County)
 * Address: 216 Congers Rd #205, New City, NY
-* Phone: (305) 785-8065
-* Email: service@envirotechmold.com
-* Website: https://www.envirotechmold.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-67SU7-SHMO (exp. 2028-01-31)
 

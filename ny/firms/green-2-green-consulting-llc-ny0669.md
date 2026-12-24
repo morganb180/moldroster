@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-2-green-consulting-llc-ny0669/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Alexandria Bay, NY (Jefferson County)
 * Address: 45477 State Rte 12, Suite 1, Alexandria Bay, NY
-* Phone: (315) 788-3900
-* Website: http://www.gymodpc.com/
 * Mold Assessment Contractor License (SH125) #25-6UXS9-SHMO (exp. 2027-07-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

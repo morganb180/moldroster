@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/cap-construction-and-environmental-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 6926 Sunshine Tree Dr, San Antonio, TX
-* Phone: (210) 382-4357
 * Mold Remediation Company #RCO1203 (exp. 2027-06-30)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0271

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bioclean-llc-ny0137/
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Haven, CT (South Central Regional County)
 * Address: 88 Farwell St, West Haven, CT
-* Phone: (203) 283-3912
-* Email: info@biocleanct.com
-* Website: https://www.biocleanct.com/west-haven-ct-mold-removal-remediation
 * Google rating: 4.7 from 75 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AR7C-SHMO (exp. 2028-06-30)
 

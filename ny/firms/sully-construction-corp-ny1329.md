@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sully-construction-corp-ny1329/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 4801 13th Ave #303, Brooklyn, NY
-* Phone: (646) 915-6035
-* Email: info@sullyconstruction.com
-* Website: http://www.sully.construction/
 * Google rating: 5.0 from 82 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZE9C-SHMO (exp. 2028-02-29)
 

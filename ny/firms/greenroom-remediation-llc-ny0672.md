@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/greenroom-remediation-llc-ny0672/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 18 15th St, Brooklyn, NY
-* Phone: (917) 965-3754
-* Email: info@agreenroom.com
-* Website: https://www.agreenroom.com/
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65XPN-SHMO (exp. 2027-04-30)
 * Mold Remediation Contractor License (SH126) #25-6S44B-SHMO (exp. 2027-12-31)

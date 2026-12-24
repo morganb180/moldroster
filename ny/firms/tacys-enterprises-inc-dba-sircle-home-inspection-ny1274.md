@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tacys-enterprises-inc-dba-sircle-home
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ballston Spa, NY (Saratoga County)
 * Address: 320 Saratoga Ave, Ballston Spa, NY
-* Phone: (518) 522-8117
-* Email: spencer@sirclehomeinspections.com
-* Website: http://www.sirclehomeinspections.com/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6uy3b-shmo (exp. 2027-03-31)
 

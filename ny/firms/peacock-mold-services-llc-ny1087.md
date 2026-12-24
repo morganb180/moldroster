@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/peacock-mold-services-llc-ny1087/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Keyport, NJ (Monmouth County)
 * Address: 151 Main St, Keyport, NJ
-* Phone: (718) 704-8321
-* Email: peacockmoldservices72@gmail.com
-* Website: https://peacockmoldservices.com/
 * Google rating: 4.4 from 53 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZUVC-SHMO (exp. 2028-03-31)
 

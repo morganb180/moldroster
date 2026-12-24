@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-mold-specialist-inc-ny1000/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 4904 Ave L, Brooklyn, NY
-* Phone: (800) 497-6650
-* Website: https://newyorkmoldspecialist.com/
 * Google rating: 5.0 from 407 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6anve-shmo (exp. 2028-05-31)
 * Mold Remediation Contractor License (SH126) #26-6anvg-shmo (exp. 2028-05-31)

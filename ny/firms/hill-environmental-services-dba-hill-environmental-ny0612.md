@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/hill-environmental-services-dba-hill-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glen Ridge, NJ (Essex County)
 * Address: 855 Bloomfield Ave Suite 205B, Glen Ridge, NJ
-* Phone: (732) 453-4946
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67QKO-SHMO (exp. 2027-12-31)
 

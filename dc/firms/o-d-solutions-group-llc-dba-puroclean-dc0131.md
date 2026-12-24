@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/o-d-solutions-group-llc-dba-puroclean
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (540) 316-6100
-* Email: dobrien@puroclean.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0131 (goes to O&D Solutions Group LLC dba PuroClean and up to 2 other nearby licensed pros)
 

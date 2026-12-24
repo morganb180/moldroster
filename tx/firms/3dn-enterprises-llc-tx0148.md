@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/3dn-enterprises-llc-tx0148/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Argyle, TX (Denton County)
 * Address: 421 Ben Boyd Rd, Argyle, TX
-* Phone: (817) 673-8499
 * Mold Assessment Company #ACO1270 (exp. 2027-01-30)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0148

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nyc-environmental-experts-llc-ny1125/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Far Rockaway, NY (Queens County)
 * Address: 31-07 Healy Ave #b, Far Rockaway, NY
-* Phone: (646) 528-1122
 * Mold Remediation Contractor License (SH126) #26-69CIP-SHMO (exp. 2028-07-31)
 * Mold Assessment Contractor License (SH125) #26-69C6I-SHMO (exp. 2028-07-31)
 

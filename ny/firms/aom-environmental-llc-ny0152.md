@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/aom-environmental-llc-ny0152/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fredonia, NY (Chautauqua County)
 * Address: 3749 E Main Rd, Fredonia, NY
-* Phone: (716) 898-8143
-* Website: https://aholdofmold.com/
 * Google rating: 5.0 from 43 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LLX1-SHMO (exp. 2027-10-31)
 

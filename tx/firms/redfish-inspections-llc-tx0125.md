@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/redfish-inspections-llc-tx0125/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1018 Hercules Ave, Houston, TX
-* Phone: (713) 568-8184
-* Website: https://redfishinspections.com/houston/houston-home-inspection-lsa/
 * Google rating: 4.9 from 1514 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1237 (exp. 2027-12-04)
 

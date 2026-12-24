@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/regional-environmental-demolition-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Niagara Falls, NY
 * Address: 6281 Wendt Dr, Niagara Falls, NY
-* Phone: (716) 284-3366
-* Email: rico@redwny.com
-* Website: https://redwny.com/
 * Google rating: 4.1 from 9 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LOS6-SHMO (exp. 2027-11-30)
 

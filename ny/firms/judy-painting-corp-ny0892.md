@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/judy-painting-corp-ny0892/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Woodside, NY (Queens County)
 * Address: 2612 Borough Pl, Woodside, NY
-* Phone: (347) 448-6253
-* Email: office@judypaintingcorp.com
-* Website: https://www.judypaintingcorp.com/contact
 * Mold Remediation Contractor License (SH126) #24-635KF-SHMO (exp. 2027-02-28)
 * Mold Assessment Contractor License (SH125) #25-67B4X-SHMO (exp. 2027-10-31)
 

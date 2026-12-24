@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/spear-lancaster-llc-tx0198/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 25906 Nichols Sawmill Rd, Magnolia, TX
-* Phone: (281) 252-0005
-* Email: jerome.spear@jespear.com
-* Website: http://www.jespear.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1320 (exp. 2028-07-28)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/texas-association-of-school-boards-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Pflugerville, TX (Travis County)
 * Address: 19405 Sangremon Way, Pflugerville, TX
-* Phone: (512) 934-7438
 * Mold Assessment Company #ACO0125 (exp. 2028-02-06)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0010

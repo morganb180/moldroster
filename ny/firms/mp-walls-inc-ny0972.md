@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mp-walls-inc-ny0972/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Chester, NY (Orange County)
 * Address: 29 Booth Rd, Chester, NY
-* Phone: (877) 679-9255
-* Email: info@mpwnyc.com
-* Website: http://mpwnyc.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-677UK-SHMO (exp. 2028-01-31)
 

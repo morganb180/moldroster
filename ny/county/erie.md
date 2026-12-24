@@ -38,7 +38,6 @@ Licensed firm
 
 135 Delaware Ave Suite Frnt 103, Buffalo, NY  
 
-🌐 [acpdemolition.com](https://www.acpdemolition.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-66IS5-SHMO (exp. 2028-04-30)  
@@ -54,7 +53,6 @@ Licensed firm
 
 295 Main St, Suite 200, Buffalo, NY  
 
-🌐 [azardzn.com](http://www.azardzn.com/)  
 Google rating 3.3 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -70,7 +68,6 @@ Licensed firm
 
 2312 Wehrle Dr, Buffalo, NY  
 
-🌐 [coreenv.com](https://coreenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6I9ES-SHMO (exp. 2027-12-31)  
@@ -134,7 +131,6 @@ Licensed firm
 
 346 Austin St, Buffalo, NY  
 
-🌐 [unyse.net](https://unyse.net/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -162,7 +158,6 @@ Licensed firm
 
 95 Perry St, Suite 300, Buffalo, NY  
 
-🌐 [watts-ae.com](http://www.watts-ae.com/)  
 Google rating 3.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -190,7 +185,6 @@ Licensed firm
 
 800 Commerce Pkwy, Lancaster, NY  
 
-🌐 [indoorairpro.com](https://indoorairpro.com/)  
 Google rating 4.9 (473 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -207,7 +201,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [msanalytical.com](https://www.msanalytical.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-63XK3-SHMO (exp. 2028-09-30)  
@@ -222,7 +215,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [stohlenvironmental.com](https://www.stohlenvironmental.com/)  
 Google rating 4.9 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -238,7 +230,6 @@ Licensed firm
 
 23 Mechanic St, Springville, NY  
 
-🌐 [encorus.com](https://encorus.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -254,7 +245,6 @@ Licensed firm
 
 72 E Niagara St, Suite 100, Tonawanda, NY  
 
-🌐 [amdenvironmental.com](http://www.amdenvironmental.com/)  
 Google rating 5.0 (46 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -270,7 +260,6 @@ Licensed firm
 
 594 Sheridan Dr, Tonawanda, NY  
 
-🌐 [greengeniewny.com](http://www.greengeniewny.com/)  
 Google rating 4.9 (243 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -299,7 +288,6 @@ Licensed firm
 
 1500 Union Rd, Suite 202, West Seneca, NY  
 
-🌐 [auroraenviro.com](http://www.auroraenviro.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -315,7 +303,6 @@ Licensed firm
 
 34 Meadowdale Ln, West Seneca, NY  
 
-🌐 [prospechomeinspection.com](https://prospechomeinspection.com/)  
 Google rating 5.0 (86 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -348,7 +335,6 @@ Licensed firm
 
 2319 Genesee St, Buffalo, NY  
 
-🌐 [stanleysteemer.com](https://www.stanleysteemer.com/locations/NY/Buffalo/984)  
 Google rating 4.8 (2,588 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -364,7 +350,6 @@ Licensed firm
 
 1979 Harlem Rd, Buffalo, NY  
 
-🌐 [lakesidecontracting.com](http://lakesidecontracting.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -392,7 +377,6 @@ Licensed firm
 
 3371 Harlem Rd Rear, Buffalo, NY  
 
-🌐 [segconstructioninc.com](https://www.segconstructioninc.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -420,7 +404,6 @@ Licensed firm
 
 190 Gruner Rd, Buffalo, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/buffalo?cid=LSTL_RBW000202)  
 Google rating 4.2 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -448,7 +431,6 @@ Licensed firm
 
 3515 Brown St, Collins, NY  
 
-🌐 [wnydisasterrelief.com](https://www.wnydisasterrelief.com/)  
 Google rating 5.0 (297 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -464,7 +446,6 @@ Licensed firm
 
 5033 Transit Rd, Depew, NY  
 
-🌐 [arriccorporation.com](https://www.arriccorporation.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -480,7 +461,6 @@ Licensed firm
 
 97 Evans St, Hamburg, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-the-southtowns)  
 Google rating 4.8 (219 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -508,7 +488,6 @@ Licensed firm
 
 400 Ingham Ave, Lackawanna, NY  
 
-🌐 [ebdinc.com](http://www.ebdinc.com/)  
 Google rating 3.8 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -524,7 +503,6 @@ Licensed firm
 
 155 Commerce Dr, Lackawanna, NY  
 
-🌐 [oneidagroup.com](http://www.oneidagroup.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -552,7 +530,6 @@ Licensed firm
 
 149 Gunnville Rd, Lancaster, NY  
 
-🌐 [fibertechenv.com](http://www.fibertechenv.com/)  
 Google rating 2.6 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -568,7 +545,6 @@ Licensed firm
 
 188 Erie St, Lancaster, NY  
 
-🌐 [windowspecialistinc.com](https://www.windowspecialistinc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -608,7 +584,6 @@ Licensed firm
 
 3689 California Rd, Orchard Park, NY  
 
-🌐 [puroclean.com](https://www.puroclean.com/orchard-park-ny-puroclean-property-damage-restoration)  
 Google rating 4.4 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -624,7 +599,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [stohlenvironmental.com](https://www.stohlenvironmental.com/)  
 Google rating 4.9 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

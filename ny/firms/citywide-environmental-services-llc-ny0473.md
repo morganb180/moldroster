@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/citywide-environmental-services-llc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Whitestone, NY (Queens County)
 * Address: 151-17 6th Rd, Whitestone, NY
-* Phone: (718) 237-2849
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AZKH-SHMO (exp. 2028-07-31)
 

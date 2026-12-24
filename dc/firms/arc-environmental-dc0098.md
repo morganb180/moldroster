@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/arc-environmental-dc0098/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 605-5815
-* Email: blaineownes1@comcast.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0098 (goes to Arc Environmental and up to 2 other nearby licensed pros)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/ss-water-restoraion-tx0488/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Aubrey, TX (Denton County)
 * Address: 1612 Gold Mine Trl, Aubrey, TX
-* Phone: (469) 737-0296
-* Email: sswaterrestoration@gmail.com
-* Website: https://sswaterrestoration.com/services/water-damage-restoration/krugerville-tx/
 * Google rating: 5.0 from 110 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1659 (exp. 2028-09-26)
 

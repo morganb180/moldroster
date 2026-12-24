@@ -42,7 +42,6 @@ Licensed firm
 
 2368 Maryland Ave, Niagara Falls, NY  
 
-🌐 [markcerrone.com](http://www.markcerrone.com/)  
 Google rating 3.6 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +57,6 @@ Licensed firm
 
 2939 Lockport Rd, Niagara Falls, NY  
 
-🌐 [metroenvironmental.com](http://www.metroenvironmental.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -74,7 +72,6 @@ Licensed firm
 
 6281 Wendt Dr, Niagara Falls, NY  
 
-🌐 [redwny.com](https://redwny.com/)  
 Google rating 4.1 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

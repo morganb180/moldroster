@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/plrs-restoration-llc-dba-paul-davis-r
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bellerose, NY (Queens County)
 * Address: 24125 Braddock Ave, Bellerose, NY
-* Phone: (718) 559-6060
-* Website: http://www.pauldavisnynj.com/
 * Google rating: 4.8 from 148 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z8SC-SHMO (exp. 2028-02-29)
 

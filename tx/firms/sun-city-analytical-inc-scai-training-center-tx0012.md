@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/sun-city-analytical-inc-scai-training
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 1409 Montana 1409 Montana Ave, El Paso, TX
-* Phone: (915) 533-8840
-* Email: monicoacuna@gmail.com
-* Website: http://www.suncityanalyticalinc.com/
 * Google rating: 4.1 from 10 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0127 (exp. 2028-01-23)
 

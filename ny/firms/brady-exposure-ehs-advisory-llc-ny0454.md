@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/brady-exposure-ehs-advisory-llc-ny045
 * Licensed by NYS DOL (New York State Department of Labor)
 * Centereach, NY (Suffolk County)
 * Address: 154 Horseblock Rd, Centereach, NY
-* Phone: (631) 487-9729
-* Email: info@bradyexposure.com
-* Website: https://www.bradyexposure.com/
 * Mold Assessment Contractor License (SH125) #26-9YR54-SHMO (exp. 2028-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

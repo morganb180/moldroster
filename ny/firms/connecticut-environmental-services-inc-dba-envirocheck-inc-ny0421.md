@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/connecticut-environmental-services-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 165 Ct St #272, Brooklyn, NY
-* Phone: (866) 244-3254
-* Email: info@envirocheck.com
-* Website: http://www.envirocheck.com/
 * Mold Assessment Contractor License (SH125) #26-6ZNQU-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/shining-sky-inc-ny1307/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2611 W 2nd St Apt 6C, Brooklyn, NY
-* Phone: (929) 257-5818
 * Mold Remediation Contractor License (SH126) #26-64TB9-SHMO (exp. 2028-07-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

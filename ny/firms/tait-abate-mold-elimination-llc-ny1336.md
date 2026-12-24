@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/tait-abate-mold-elimination-llc-ny133
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 20 Canterbury Ct, Staten Island, NY
-* Phone: (718) 612-0366
 * Mold Assessment Contractor License (SH125) #25-6H893-SHMO (exp. 2027-07-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1336

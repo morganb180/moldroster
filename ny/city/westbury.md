@@ -40,7 +40,6 @@ Licensed firm
 
 160 Hicks St, Westbury, NY  
 
-🌐 [allcityrestoration.com](http://allcityrestoration.com/)  
 Google rating 4.7 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -107,7 +106,6 @@ Licensed firm
 
 558 Union Ave, Westbury, NY  
 
-🌐 [usenvironmentalabatement.com](https://www.usenvironmentalabatement.com/contact-us.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6I9CK-SHMO (exp. 2028-02-29)  

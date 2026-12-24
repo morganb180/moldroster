@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-new-crystal-restoration-enterpris
 * Licensed by NYS DOL (New York State Department of Labor)
 * Port Chester, NY (Westchester County)
 * Address: 109 S Regent St, Port Chester, NY
-* Phone: (914) 937-0500
-* Website: http://newcrystalrestoration.com/
 * Google rating: 4.9 from 157 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LU77-SHMO (exp. 2027-10-31)
 

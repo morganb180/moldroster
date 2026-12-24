@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/microbiology-specialists-incorporated
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 8275 El Rio St Suite 110, Houston, TX
-* Phone: (713) 663-6888
-* Email: msi@microbiologyspecialists.com
-* Website: http://www.microbiologyspecialists.com/
 * Google rating: 4.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1117 (exp. 2027-03-16)
 

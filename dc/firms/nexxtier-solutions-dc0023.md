@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/nexxtier-solutions-dc0023/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 538-0625
-* Email: jthomas@nexxtier-solutions.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0023 (goes to Nexxtier Solutions and up to 2 other nearby licensed pros)
 

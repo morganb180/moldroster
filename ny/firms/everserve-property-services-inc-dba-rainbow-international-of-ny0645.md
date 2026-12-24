@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/everserve-property-services-inc-dba-r
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ava, NY (Oneida County)
 * Address: 133 Wakefield Ln, Ava, NY
-* Phone: (315) 564-6000
-* Website: https://rainbowrestores.com/onondaga/?cid=LSTL_RBW000202
 * Google rating: 4.9 from 41 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-678SP-SHMO (exp. 2027-11-30)
 

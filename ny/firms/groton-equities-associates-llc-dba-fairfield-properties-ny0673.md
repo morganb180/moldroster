@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/groton-equities-associates-llc-dba-fa
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melville, NY (Suffolk County)
 * Address: 538 Broad Hollow Rd 3rd Floor, Melville, NY
-* Phone: (631) 499-6660
-* Email: info@fairfieldproperties.com
-* Website: https://fairfieldproperties.com/
 * Google rating: 1.5 from 82 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z3QC-SHMO (exp. 2028-03-31)
 

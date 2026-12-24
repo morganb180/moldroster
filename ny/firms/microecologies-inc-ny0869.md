@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/microecologies-inc-ny0869/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Marlboro, NY (Ulster County)
 * Address: 2 Apple View Ln, Marlboro, NY
-* Phone: (212) 755-3265
-* Website: http://microecologies.com/make-an-appointment/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZITV-SHMO (exp. 2028-03-31)
 

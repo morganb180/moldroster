@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/burke-excavation-demolition-inc-dba-j
 * Licensed by NYS DOL (New York State Department of Labor)
 * Massena, NY (St. Lawrence County)
 * Address: 273 S Grasse River Rd, Massena, NY
-* Phone: (315) 769-3685
-* Email: info@jedaenvironmental.com
-* Website: https://jedaenvironmental.com/
 * Google rating: 3.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LYR7-SHMO (exp. 2027-10-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/basin-restoration-llc-tx0639/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Odessa, TX (Ector County)
 * Address: 4060 Faudree Rd Suite 104A #272, Odessa, TX
-* Phone: (432) 219-6100
 * Mold Remediation Company #RCO1813 (exp. 2028-07-13)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0639

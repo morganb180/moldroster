@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/comprehensive-environmental-assessmen
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (703) 698-8344
-* Email: kemal@ceainc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0051 (goes to Comprehensive Environmental Assessments, Inc. and up to 2 other nearby licensed pros)
 

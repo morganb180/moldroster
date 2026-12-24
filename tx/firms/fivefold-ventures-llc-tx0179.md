@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/fivefold-ventures-llc-tx0179/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 10039 Bissonett St Suite 313, Houston, TX
-* Phone: (346) 829-6369
 * Mold Assessment Company #ACO1301 (exp. 2027-12-17)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0179

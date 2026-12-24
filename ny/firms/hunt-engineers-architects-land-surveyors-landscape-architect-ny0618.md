@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hunt-engineers-architects-land-survey
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 143 Ct St 143 Ct St, Binghamton, NY
-* Phone: (607) 798-8081
-* Email: info@hunt-eas.com
-* Website: https://www.hunt-eas.com/post/shumaker-hunt-eas-acquisition
 * Google rating: 4.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-66ACR-SHMO (exp. 2028-04-30)
 

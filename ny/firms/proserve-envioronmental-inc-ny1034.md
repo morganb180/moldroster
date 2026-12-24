@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/proserve-envioronmental-inc-ny1034/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1 12th St, Brooklyn, NY
-* Phone: (212) 644-0441
 * Mold Remediation Contractor License (SH126) #26-6AHCC-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6AHCG-SHMO (exp. 2028-03-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mid-valley-contractors-inc-ny0810/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Windsor, NY (Orange County)
 * Address: 32 Walnut St, New Windsor, NY
-* Phone: (845) 565-4089
-* Email: office@midvalleycontractors.com
-* Website: https://midvalleycontractors.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-6TJA8-SHMO (exp. 2027-02-28)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/dry-on-time-cleaning-and-restoration-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Union City, NJ (Hudson County)
 * Address: 506 19th St, Union City, NJ
-* Phone: (212) 470-4137
 * Mold Remediation Contractor License (SH126) #25-6L8PZ-SHMO (exp. 2027-12-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0379

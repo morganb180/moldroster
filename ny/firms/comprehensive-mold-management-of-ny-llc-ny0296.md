@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/comprehensive-mold-management-of-ny-l
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 291 Buell Rd, Rochester, NY
-* Phone: (585) 489-3666
-* Email: info@compmold.com
-* Website: http://www.compmold.com/
 * Google rating: 4.9 from 200 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-61VC3-SHMO (exp. 2027-08-31)
 * Mold Assessment Contractor License (SH125) #25-6IG9H-SHMO (exp. 2027-10-31)

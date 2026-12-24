@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/mold-inspections-and-testing-dc0048/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 802-5071
-* Email: gerrypeet8@yahoo.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0048 (goes to Mold Inspections and Testing and up to 2 other nearby licensed pros)
 

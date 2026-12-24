@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/indoor-air-quality-management-llc-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Forney, TX (Kaufman County)
 * Address: 102 E Broad St Unit 2421, Forney, TX
-* Phone: (972) 564-0477
-* Email: info@iaqm.com
-* Website: http://www.iaqm.com/
 * Google rating: 4.6 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1694 (exp. 2027-05-14)
 

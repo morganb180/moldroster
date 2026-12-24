@@ -53,7 +53,6 @@ Licensed firm
 
 89-31 161st St Suite 805, Jamaica, NY  
 
-🌐 [pyramidsoln.com](https://pyramidsoln.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #24-63STG-SHMO (exp. 2026-11-30)  
@@ -119,7 +118,6 @@ Licensed firm
 
 86-15 Ava Pl 4E, Jamaica, NY  
 
-🌐 [skylaundry.com](http://www.skylaundry.com/)  
 Google rating 3.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

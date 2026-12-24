@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/clearvu-environmental-llc-ny0354/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Queensbury, NY (Warren County)
 * Address: 18 Blackberry Ln, Queensbury, NY
-* Phone: (518) 307-0130
-* Email: support@cvenv.com
-* Website: https://cvenv.com/
 * Google rating: 4.8 from 26 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LGBU-SHMO (exp. 2027-10-31)
 

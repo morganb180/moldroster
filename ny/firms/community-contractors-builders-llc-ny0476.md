@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/community-contractors-builders-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cedar Knolls, NJ (Morris County)
 * Address: 4-2 E Frederick Pl, Cedar Knolls, NJ
-* Phone: (973) 433-3071
-* Website: http://www.communitycontractorsandbuilders.com/
 * Mold Remediation Contractor License (SH126) #25-61EA5-SHMO (exp. 2027-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

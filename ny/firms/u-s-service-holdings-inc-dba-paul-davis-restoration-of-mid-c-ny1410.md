@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/u-s-service-holdings-inc-dba-paul-dav
 * Licensed by NYS DOL (New York State Department of Labor)
 * Piscataway, NJ (Middlesex County)
 * Address: 51 Suttons Ln Units 6 And 7, Piscataway, NJ
-* Phone: (908) 633-2333
-* Website: https://midcentralnj.pauldavis.com/
 * Google rating: 4.9 from 34 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65A56-SHMO (exp. 2027-05-31)
 * Mold Assessment Contractor License (SH125) #25-65A59-SHMO (exp. 2027-05-31)

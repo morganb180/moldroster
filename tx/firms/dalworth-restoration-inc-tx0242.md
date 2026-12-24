@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/dalworth-restoration-inc-tx0242/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Euless, TX (Tarrant County)
 * Address: 12750 S Pipeline Rd, Euless, TX
-* Phone: (817) 355-8625
-* Website: http://www.dalworthrestoration.com/
 * Google rating: 4.7 from 351 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1004 (exp. 2027-08-01)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/abatement-unlimited-inc-ny0217/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 4332 Bullard Ave, Bronx, NY
-* Phone: (718) 994-1374
-* Website: http://www.abatementunltd.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LSS7-SHMO (exp. 2027-11-30)
 

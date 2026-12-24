@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/lucas-reigelman-dba-fire-water-pros-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 1 Telegraph St, Binghamton, NY
-* Phone: (607) 232-0317
-* Website: http://firewaterpros.com/
 * Google rating: 5.0 from 109 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63UJY-SHMO (exp. 2026-11-30)
 

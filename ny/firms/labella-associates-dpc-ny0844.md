@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/labella-associates-dpc-ny0844/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 300 State St Suite 201, Rochester, NY
-* Phone: (585) 454-6110
-* Email: info@labellapc.com
-* Website: http://www.labellapc.com/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ATLH-SHMO (exp. 2028-06-30)
 

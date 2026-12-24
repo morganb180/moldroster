@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/force-ready-remediation-llc-dba-frede
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 2248 Broadway #1027, New York, NY
-* Phone: (646) 838-4925
-* Website: https://asbestosremovalfr.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ACIF-SHMO (exp. 2028-06-30)
 

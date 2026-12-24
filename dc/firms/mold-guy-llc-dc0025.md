@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/mold-guy-llc-dc0025/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (703) 832-6765
-* Email: moldguyllc@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0025 (goes to Mold Guy LLC and up to 2 other nearby licensed pros)
 

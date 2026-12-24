@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/foxy-inspections-llc-ny0531/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Harriman, NY (Orange County)
 * Address: 39 Berwynn Rd Apt B8, Harriman, NY
-* Phone: (845) 618-5328
-* Website: https://homeinspectionharriman.com/
 * Google rating: 5.0 from 17 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-66BE4-SHMO (exp. 2028-02-29)
 

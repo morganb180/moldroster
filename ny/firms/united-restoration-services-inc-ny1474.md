@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/united-restoration-services-inc-ny147
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hawthorne, NY (Westchester County)
 * Address: 7 W Cross St #7B, Hawthorne, NY
-* Phone: (800) 959-1188
-* Email: info@unitedrestoration.com
-* Website: http://unitedrestoration.com/
 * Google rating: 5.0 from 41 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IF77-SHMO (exp. 2027-12-31)
 

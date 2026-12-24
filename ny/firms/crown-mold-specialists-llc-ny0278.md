@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/crown-mold-specialists-llc-ny0278/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1830 E 14th St, Brooklyn, NY
-* Phone: (718) 578-1651
 * Mold Remediation Contractor License (SH126) #25-64SBS-SHMO (exp. 2027-02-28)
 * Mold Assessment Contractor License (SH125) #25-64SBG-SHMO (exp. 2027-02-28)
 

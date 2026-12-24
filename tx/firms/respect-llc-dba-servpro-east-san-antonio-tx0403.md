@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/respect-llc-dba-servpro-east-san-anto
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 2730 S Foster Rd, San Antonio, TX
-* Phone: (210) 278-4978
-* Website: https://www.servpro.com/locations/tx/servpro-of-east-san-antonio
 * Google rating: 4.9 from 69 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1527 (exp. 2028-06-21)
 

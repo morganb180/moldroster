@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hydradyne-inc-dba-1800-water-damage-o
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hicksville, NY (Nassau County)
 * Address: 160 Engineers Dr, Hicksville, NY
-* Phone: (516) 412-6000
-* Email: brian.facchin@1800waterdamage.com
-* Website: https://www.1800waterdamage.com/nassau-county/
 * Google rating: 5.0 from 106 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65P96-SHMO (exp. 2027-04-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/lakeshore-environmental-contractors-l
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Birmingham, AL (Out of State/unknown County)
 * Address: 5513 Eastcliff Industrial Loop, Birmingham, AL
-* Phone: (205) 943-5711
-* Email: info@lecbiz.com
-* Website: http://www.lecbiz.com/
 * Google rating: 4.6 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1078 (exp. 2027-12-14)
 

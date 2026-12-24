@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/impact-environmental-services-tx0480/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Garland, TX (Dallas County)
 * Address: 3637 Marquis Dr Suite 109, Garland, TX
-* Phone: (469) 642-6062
-* Website: https://impact-environmental.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1646 (exp. 2028-07-26)
 

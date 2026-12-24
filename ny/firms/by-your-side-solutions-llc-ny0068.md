@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/by-your-side-solutions-llc-ny0068/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Kingston, NY (Ulster County)
 * Address: 985 Morton Blvd, Kingston, NY
-* Phone: (845) 668-4081
 * Mold Assessment Contractor License (SH125) #25-6HCIC-SHMO (exp. 2027-08-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0068 (goes to By Your Side Solutions LLC and up to 2 other nearby licensed pros)

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/sisk-robb-inc-tx0207/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Leander, TX (Williamson County)
 * Address: PO Box 1581, Leander, TX
-* Phone: (512) 260-7171
 * Google rating: 2.8 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0104 (exp. 2028-02-15)
 

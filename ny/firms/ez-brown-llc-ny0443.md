@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ez-brown-llc-ny0443/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saint Albans, NY (Queens County)
 * Address: 197-15 111th Ave, Saint Albans, NY
-* Phone: (646) 355-6788
-* Email: ezekielbrown10@yahoo.com
-* Website: http://www.ezbrownllc.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63UJ4-SHMO (exp. 2026-11-30)
 

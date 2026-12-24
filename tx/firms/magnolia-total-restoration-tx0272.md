@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/magnolia-total-restoration-tx0272/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 615 Superior Rd, Magnolia, TX
-* Phone: (936) 321-7205
-* Email: info@totalrestoration.com
-* Website: http://www.totalrestoration.com/
 * Google rating: 4.7 from 63 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1206 (exp. 2028-08-04)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/apex-technical-servicw-tx0181/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Amarillo, TX (Potter County)
 * Address: 211 S E 17th Ave, Amarillo, TX
-* Phone: (806) 381-8888
-* Website: http://asbestosamarillo.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1303 (exp. 2028-01-07)
 

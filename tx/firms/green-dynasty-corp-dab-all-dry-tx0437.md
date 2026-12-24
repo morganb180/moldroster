@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/green-dynasty-corp-dab-all-dry-tx0437
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * LA Porte, TX (Harris County)
 * Address: 10903 Pecan Dr, LA Porte, TX
-* Phone: (281) 840-3455
-* Email: info@greendynastygroup.com
-* Website: https://www.greendynastygroup.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1578 (exp. 2027-07-13)
 

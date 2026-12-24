@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/protect-the-investment-restoration-ll
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 819-3050
-* Email: ptienviro@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0107 (goes to Protect The Investment Restoration LLC and up to 2 other nearby licensed pros)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/sanitary-air-inc-dba-fresh-air-tx0224
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: PO Box 13722, San Antonio, TX
-* Phone: (210) 349-1500
-* Email: chris@freshairsa.com
-* Website: https://freshairsa.com/
 * Google rating: 4.4 from 31 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0176 (exp. 2027-03-30)
 

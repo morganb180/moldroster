@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/enviroscience-consultants-llc-ny0518/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 2150 Smithtown Ave Suite 3, Ronkonkoma, NY
-* Phone: (631) 580-3191
-* Website: https://enviroscienceconsultants.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZIPR-SHMO (exp. 2028-02-29)
 * Mold Assessment Contractor License (SH125) #26-6ZIDV-SHMO (exp. 2028-02-29)

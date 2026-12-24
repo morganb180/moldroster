@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/efi-global-llc-tx0011/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 2000 S Dairy Ashford Rd Suite 600, Houston, TX
-* Phone: (832) 518-5145
-* Email: marketing@efiglobal.com
-* Website: https://www.efiglobal.com/
 * Google rating: 2.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0126 (exp. 2028-01-05)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/woodys-construction-inc-dba-liberty-r
 * Licensed by NYS DOL (New York State Department of Labor)
 * Highland, NY (Ulster County)
 * Address: 165 Bedell Ave, Highland, NY
-* Phone: (844) 633-4872
-* Website: https://www.liberty-restoration.com/
 * Google rating: 4.9 from 100 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z43A-SHMO (exp. 2028-04-30)
 

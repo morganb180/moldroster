@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rock-solid-home-inspections-llc-ny123
 * Licensed by NYS DOL (New York State Department of Labor)
 * Marcy, NY (Oneida County)
 * Address: 6630 Irish Rd, Marcy, NY
-* Phone: (315) 404-3368
-* Email: rocksolidhomeinspectionsllc@gmail.com
-* Website: https://rocksolidhomeinspections.net/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6URHW-SHMO (exp. 2027-07-31)
 

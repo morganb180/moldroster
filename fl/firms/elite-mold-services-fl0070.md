@@ -10,9 +10,6 @@ canonical: https://moldroster.com/fl/firms/elite-mold-services-fl0070/
 * Licensed by FL DBPR (Florida Department of Business and Professional Regulation)
 * Orlando, FL (Orange County)
 * Address: 4700 Millenia Blvd Suite 175, Orlando, FL
-* Phone: (407) 490-4272
-* Email: mail@moldinspect.org
-* Website: https://moldinspect.org/
 * Google rating: 4.9 from 1044 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

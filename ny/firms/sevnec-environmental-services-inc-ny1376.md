@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/sevnec-environmental-services-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 1029 E 218 St, Bronx, NY
-* Phone: (347) 257-1796
-* Website: http://www.sevnecenvironmental.com/
 * Google rating: 5.0 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HIO4-SHMO (exp. 2027-09-30)
 

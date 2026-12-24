@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/phase-associates-llc-dba-progressive-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Livingston, NJ (Essex County)
 * Address: 651 Old Mt Pleasant Ave, Suite 160, Livingston, NJ
-* Phone: (973) 597-0750
-* Email: info@phaseassociate.com
-* Website: https://phaseassociate.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LKHU-SHMO (exp. 2027-11-30)
 

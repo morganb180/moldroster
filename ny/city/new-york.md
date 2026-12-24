@@ -28,7 +28,6 @@ Licensed firm
 
 104 E 25th St, New York, NY  
 
-🌐 [atcassociates.com](http://www.atcassociates.com/)  
 Google rating 3.9 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -83,7 +82,6 @@ Licensed firm
 
 141 W 36th St 3rd Floor, New York, NY  
 
-🌐 [bsigroup.com](http://www.bsigroup.com/en-US/)  
 Google rating 2.8 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -99,7 +97,6 @@ Licensed firm
 
 237 W 35th St Suite 1004, New York, NY  
 
-🌐 [ctsiweb.com](http://www.ctsiweb.com/)  
 Google rating 4.9 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -115,7 +112,6 @@ Licensed firm
 
 428 E 77th St A, New York, NY  
 
-🌐 [eleziny.com](http://eleziny.com/)  
 Google rating 5.0 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -132,7 +128,6 @@ Licensed firm
 
 17 State St 36th Fl, New York, NY  
 
-🌐 [entech.nyc](http://entech.nyc/)  
 Google rating 4.4 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -160,7 +155,6 @@ Licensed firm
 
 494 8th Ave Suite 1403, New York, NY  
 
-🌐 [ebsllcnyc.com](http://www.ebsllcnyc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6IOS3-SHMO (exp. 2027-10-31)  
@@ -175,7 +169,6 @@ Licensed firm
 
 417 5th Ave 8th Floor, New York, NY  
 
-🌐 [ecc-ny.com](https://www.ecc-ny.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -203,7 +196,6 @@ Licensed firm
 
 155 W 72 St 605, New York, NY  
 
-🌐 [gacenvironmental.net](http://gacenvironmental.net/)  
 Google rating 5.0 (36 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -231,7 +223,6 @@ Licensed firm
 
 104 W 29th St 10 Fl, New York, NY  
 
-🌐 [gza.com](http://www.gza.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -247,7 +238,6 @@ Licensed firm
 
 88 Bleecker St, Suite #4E, New York, NY  
 
-🌐 [habader.net](https://www.habader.net/)  
 Google rating 1.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -263,7 +253,6 @@ Licensed firm
 
 243 W 30th St, Suite 701, New York, NY  
 
-🌐 [jlcenvironmental.com](https://www.jlcenvironmental.com/)  
 Google rating 4.8 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -291,7 +280,6 @@ Licensed firm
 
 108 W 39th St, Suite 507, New York, NY  
 
-🌐 [lgenv.com](http://www.lgenv.com/)  
 Google rating 4.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -307,7 +295,6 @@ Licensed firm
 
 99 Madison Ave Suite 615, New York, NY  
 
-🌐 [maeconsultants.com](http://www.maeconsultants.com/)  
 Google rating 5.0 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -323,7 +310,6 @@ Licensed firm
 
 299 Broadway Suite 1320, New York, NY  
 
-🌐 [maypoleinspections.com](http://www.maypoleinspections.com/)  
 Google rating 4.2 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -363,7 +349,6 @@ Licensed firm
 
 447 Broadway 2nd Floor #810, New York, NY  
 
-🌐 [novaenvironmentalgroup.com](https://novaenvironmentalgroup.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -442,7 +427,6 @@ Licensed firm
 
 350 5th Ave 10th Floor, New York, NY  
 
-🌐 [stvinc.com](http://www.stvinc.com/)  
 Google rating 4.5 (28 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -458,7 +442,6 @@ Licensed firm
 
 31 E 32th St Suite 906, New York, NY  
 
-🌐 [salvusgroup.org](http://www.salvusgroup.org/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-61GAF-SHMO (exp. 2027-08-31)  
@@ -473,7 +456,6 @@ Licensed firm
 
 531 E 20th St, New York, NY  
 
-🌐 [sagepllc.nyc](https://sagepllc.nyc/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -489,7 +471,6 @@ Licensed firm
 
 1407 Broadway Suite 3301, New York, NY  
 
-🌐 [trccompanies.com](https://www.trccompanies.com/offices/new-york-ny-10018/)  
 Google rating 3.7 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -505,7 +486,6 @@ Licensed firm
 
 498 7th Ave 15th Floor, New York, NY  
 
-🌐 [tetratech.com](http://www.tetratech.com/)  
 Google rating 4.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -521,7 +501,6 @@ Licensed firm
 
 158 W 27th St New York, New York, NY  
 
-🌐 [alcenvironmental.com](http://www.alcenvironmental.com/)  
 Google rating 3.9 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -538,7 +517,6 @@ Licensed firm
 
 369 E 62 St, New York, NY  
 
-🌐 [heightsre.com](http://www.heightsre.com/)  
 Google rating 4.4 (165 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -555,7 +533,6 @@ Licensed firm
 
 55 W 38th St, 3rd Fl, New York, NY
 
-🌐 [tea-environmental.com](https://www.tea-environmental.com/)  
 Google rating 1.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -583,7 +560,6 @@ Licensed firm
 
 206 E 81st St 6A, New York, NY  
 
-🌐 [uni-way-tech.com](https://uni-way-tech.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6LER9-SHMO (exp. 2027-11-30)  
@@ -598,7 +574,6 @@ Licensed firm
 
 One Penn Plaza Suite 715, New York, NY  
 
-🌐 [vhb.com](https://www.vhb.com/)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -627,7 +602,6 @@ Licensed firm
 
 One Penn Plaza, 4th Floor, New York, NY  
 
-🌐 [wsp.com](https://www.wsp.com/)  
 Google rating 4.6 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -647,7 +621,6 @@ Licensed firm
 
 506 W 146th St # 1A, New York, NY  
 
-🌐 [24plusconstruction.com](https://24plusconstruction.com/)  
 Google rating 5.0 (18 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -663,7 +636,6 @@ Licensed firm
 
 240 W 52nd St, New York, NY  
 
-🌐 [albaelectric.net](http://www.albaelectric.net/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -691,7 +663,6 @@ Licensed firm
 
 130 W 37th St Floor 1, New York, NY  
 
-🌐 [azark.com](https://azark.com/)  
 Google rating 5.0 (23 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -719,7 +690,6 @@ Licensed firm
 
 2248 Broadway #1027, New York, NY  
 
-🌐 [asbestosremovalfr.com](https://asbestosremovalfr.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -807,7 +777,6 @@ Licensed firm
 
 1652 Park Ave, Suite 4H, New York, NY  
 
-🌐 [mdsgroups.com](http://mdsgroups.com/contact/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6l5hz-shmo (exp. 2027-11-30)  
@@ -906,7 +875,6 @@ Licensed firm
 
 5 Union Square W Suite 1356, New York, NY  
 
-🌐 [restorednow.com](https://www.restorednow.com/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -922,7 +890,6 @@ Licensed firm
 
 120 Broadway Suite 2775, New York, NY  
 
-🌐 [tcgehs.com](https://www.tcgehs.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

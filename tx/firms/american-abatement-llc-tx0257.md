@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/american-abatement-llc-tx0257/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 3725 Pitluk Ave, San Antonio, TX
-* Phone: (210) 408-8131
-* Email: rpowell@americanabatementllc.com
-* Website: https://www.americanabatementllc.com/
 * Google rating: 3.5 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1112 (exp. 2027-03-22)
 

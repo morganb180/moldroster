@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/yellowstone-builders-2-llc-dba-servpr
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 460 Buffalo Rd Suite 70, Rochester, NY
-* Phone: (860) 826-5169
-* Website: https://www.servpro.com/locations/ny/servpro-of-central-monroe-county
 * Google rating: 4.9 from 128 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-61OCF-SHMO (exp. 2027-11-30)
 

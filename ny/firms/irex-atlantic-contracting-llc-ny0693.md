@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/irex-atlantic-contracting-llc-ny0693/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Franklin, MA (Norfolk County)
 * Address: 25 Kenwood Cir Suite 13, Franklin, MA
-* Phone: (717) 399-5163
-* Email: corporateap@irex.com
-* Website: https://www.irex.com/
 * Mold Remediation Contractor License (SH126) #25-6TQYP-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

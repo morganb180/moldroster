@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/homepro-restorations-inc-ny0614/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Amityville, NY (Suffolk County)
 * Address: 599 Albany Ave Unit E, Amityville, NY
-* Phone: (888) 716-0066
-* Website: http://homeprorest.com/
 * Google rating: 5.0 from 103 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-9YJGG-SHMO (exp. 2028-10-31)
 

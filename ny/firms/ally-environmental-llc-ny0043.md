@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ally-environmental-llc-ny0043/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 81 Roosevelt Ave, Staten Island, NY
-* Phone: (212) 203-7523
-* Email: questions@allyenv.com
-* Website: http://www.allyenv.com/
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IDN9-SHMO (exp. 2027-12-31)
 

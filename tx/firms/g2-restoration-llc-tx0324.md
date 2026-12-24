@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/g2-restoration-llc-tx0324/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * McKinney, TX (Collin County)
 * Address: 2241 Redbud Blvd, McKinney, TX
-* Phone: (972) 569-7013
 * Mold Remediation Company #RCO1355 (exp. 2028-09-30)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0324 (goes to G2 Restoration LLC and up to 2 other nearby licensed pros)

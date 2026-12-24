@@ -40,7 +40,6 @@ Licensed firm
 
 516 Forest Trl, Argyle, TX  
 
-🌐 [precisionenviro.net](https://precisionenviro.net/locations/precision-environmental-service-flower-mound-tx/)  
 Google rating 3.9 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

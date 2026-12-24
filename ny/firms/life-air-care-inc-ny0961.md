@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/life-air-care-inc-ny0961/
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 63 Chatterton Ave #2, White Plains, NY
-* Phone: (347) 278-1627
-* Website: https://www.lifeaircare.com/
 * Google rating: 4.9 from 148 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LAXI-SHMO (exp. 2027-12-31)
 

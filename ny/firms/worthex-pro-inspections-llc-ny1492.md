@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/worthex-pro-inspections-llc-ny1492/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 2522 S Rd #1032, Poughkeepsie, NY
-* Phone: (845) 293-5828
-* Email: info@worthexpro.com
-* Website: http://worthexpro.com/
 * Google rating: 5.0 from 201 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AF8B-SHMO (exp. 2028-04-30)
 

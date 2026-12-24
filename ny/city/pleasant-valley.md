@@ -66,7 +66,6 @@ Licensed firm
 
 65 S Ave, Pleasant Valley, NY  
 
-🌐 [chefalocontracting.com](http://chefalocontracting.com/)  
 Google rating 4.6 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

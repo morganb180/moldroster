@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/damab-technologies-and-services-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cambria Heights, NY (Queens County)
 * Address: 114-56 212 St, Cambria Heights, NY
-* Phone: (901) 216-6081
-* Email: damabib@yahoo.com
-* Website: http://www.damabtechnologies.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63FZY-SHMO (exp. 2028-07-31)
 * Mold Remediation Contractor License (SH126) #26-63FS6-SHMO (exp. 2028-07-31)

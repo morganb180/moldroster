@@ -28,7 +28,6 @@ Licensed firm
 
 113 Falls Ct Suite 700, Boerne, TX  
 
-🌐 [broadbentinc.com](http://www.broadbentinc.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +57,6 @@ Licensed firm
 
 215 W Bandera Rd Pmb 114-218, Boerne, TX  
 
-🌐 [restorationsolutionsbyelite.com](https://www.restorationsolutionsbyelite.com/)  
 Google rating 4.9 (134 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

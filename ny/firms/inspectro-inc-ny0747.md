@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/inspectro-inc-ny0747/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Garden City Park, NY (Nassau County)
 * Address: 2417 Jericho Turnpike, Garden City Park, NY
-* Phone: (718) 803-8928
-* Email: admin@inspectro.com
-* Website: http://www.inspectro.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IRXF-SHMO (exp. 2027-12-31)
 

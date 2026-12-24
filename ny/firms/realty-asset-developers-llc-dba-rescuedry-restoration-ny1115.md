@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/realty-asset-developers-llc-dba-rescu
 * Licensed by NYS DOL (New York State Department of Labor)
 * Roslyn Heights, NY (Nassau County)
 * Address: 56 Sherrard St, Roslyn Heights, NY
-* Phone: (833) 615-1515
 * Mold Remediation Contractor License (SH126) #26-6Z1FL-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6Z1F1-SHMO (exp. 2028-03-31)
 

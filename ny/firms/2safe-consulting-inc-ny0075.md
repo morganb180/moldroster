@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/2safe-consulting-inc-ny0075/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Meadow, NY (Nassau County)
 * Address: 1975 Hempstead Turnpike 408, East Meadow, NY
-* Phone: (516) 368-2673
-* Email: info@2safeconsulting.com
-* Website: https://www.2safeconsulting.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AKFB-SHMO (exp. 2028-05-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/eastern-environmental-solutions-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Manorville, NY (Suffolk County)
 * Address: 258 Line Rd, Manorville, NY
-* Phone: (631) 727-2700
-* Email: mail@easternenviro.com
-* Website: https://easternenviro.com/
 * Google rating: 4.6 from 36 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63P6H-SHMO (exp. 2028-08-31)
 

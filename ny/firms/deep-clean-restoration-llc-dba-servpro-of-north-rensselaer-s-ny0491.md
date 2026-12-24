@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/deep-clean-restoration-llc-dba-servpr
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cambridge, NY (Washington County)
 * Address: 1043 Hw 22 Cambridge, NY 12816, Cambridge, NY
-* Phone: (518) 677-3444
-* Website: https://www.servpro.com/locations/ny/servpro-of-north-rensselaer-south-washington-counties
 * Google rating: 4.7 from 61 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZH73-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/american-restoration-services-inc-dba
 * Licensed by NYS DOL (New York State Department of Labor)
 * Medford, NY (Suffolk County)
 * Address: 22 B Industrial Blvd, Medford, NY
-* Phone: (631) 236-9613
-* Website: https://www.servicemasterbyar.com/
 * Google rating: 4.9 from 43 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZVUO-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/risc-llc-dc0115/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (703) 627-6976
-* Email: anishr@riscohs.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0115 (goes to RISC, LLC and up to 2 other nearby licensed pros)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/madison-financial-tx0346/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Anna, TX (Collin County)
 * Address: 279 Highview Ln, Anna, TX
-* Phone: (972) 747-7734
 * Mold Remediation Company #RCO1416 (exp. 2028-04-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0346

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/international-asbestos-removal-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Babylon, NY (Suffolk County)
 * Address: 119 Cooper St, Babylon, NY
-* Phone: (718) 335-0304
-* Website: https://www.iaronline.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63BDT-SHMO (exp. 2028-08-31)
 

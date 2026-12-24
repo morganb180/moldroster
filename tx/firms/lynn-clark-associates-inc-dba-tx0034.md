@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/lynn-clark-associates-inc-dba-tx0034/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: PO Box 29469, Dallas, TX
-* Phone: (972) 241-6680
-* Email: assistant@lcaenvironmental.com
-* Website: http://lcaenvironmental.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0211 (exp. 2028-10-28)
 

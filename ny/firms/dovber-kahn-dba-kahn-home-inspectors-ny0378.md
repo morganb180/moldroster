@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/dovber-kahn-dba-kahn-home-inspectors-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pomona, NY (Rockland County)
 * Address: 8 Deer Run Rd, Pomona, NY
-* Phone: (845) 445-8234
-* Email: dov@kahnhomeinspectors.com
-* Website: https://www.kahnhomeinspectors.com/
 * Google rating: 5.0 from 151 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6SKO1-SHMO (exp. 2027-12-31)
 

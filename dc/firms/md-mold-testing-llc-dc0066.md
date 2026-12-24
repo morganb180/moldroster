@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/md-mold-testing-llc-dc0066/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 717-1454
-* Email: asktheinspector@verizon.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0066 (goes to MD MOLD TESTING, LLC and up to 2 other nearby licensed pros)
 

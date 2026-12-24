@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ruach-home-services-dc0054/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (667) 352-4272
-* Email: ruachhomeservices@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0054 (goes to Ruach Home Services and up to 2 other nearby licensed pros)
 

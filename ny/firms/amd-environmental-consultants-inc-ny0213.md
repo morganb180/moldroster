@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/amd-environmental-consultants-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Tonawanda, NY (Erie County)
 * Address: 72 E Niagara St, Suite 100, Tonawanda, NY
-* Phone: (716) 833-0043
-* Website: http://www.amdenvironmental.com/
 * Google rating: 5.0 from 46 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZOQL-SHMO (exp. 2028-02-29)
 

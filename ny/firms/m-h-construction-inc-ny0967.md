@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/m-h-construction-inc-ny0967/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ozone Park, NY (Queens County)
 * Address: 86-44 103rd Ave, Ozone Park, NY
-* Phone: (718) 207-7624
 * Mold Remediation Contractor License (SH126) #26-69I3T-SHMO (exp. 2028-08-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0967

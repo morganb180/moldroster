@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/gotham-city-general-contracting-corp-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 19-38 38th St, Astoria, NY
-* Phone: (718) 905-0757
-* Email: gothamcitycontracting@gmail.com
-* Website: http://gothamcitygeneralcontracting.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-651B1-SHMO (exp. 2027-05-31)
 

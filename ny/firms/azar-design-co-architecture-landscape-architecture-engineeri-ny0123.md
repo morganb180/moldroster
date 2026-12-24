@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/azar-design-co-architecture-landscape
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 295 Main St, Suite 200, Buffalo, NY
-* Phone: (716) 856-3933
-* Website: http://www.azardzn.com/
 * Google rating: 3.3 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AVO3-SHMO (exp. 2028-05-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/qualtec-environmental-inc-ny1168/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Commack, NY (Suffolk County)
 * Address: 169 Commack Rd, Commack, NY
-* Phone: (516) 326-0209
-* Email: info@qualteckny.com
-* Website: https://qualteckny.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZU89-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-6ZU87-SHMO (exp. 2028-03-31)

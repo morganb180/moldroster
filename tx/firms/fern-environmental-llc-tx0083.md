@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/fern-environmental-llc-tx0083/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1900 W Gray St Unit 131631, Houston, TX
-* Phone: (713) 202-4717
 * Mold Assessment Company #ACO1147 (exp. 2026-12-16)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0083

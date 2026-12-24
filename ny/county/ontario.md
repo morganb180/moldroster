@@ -52,7 +52,6 @@ Licensed firm
 
 195 Phoenix St, Canandaigua, NY  
 
-🌐 [onthespotcleanersinc.com](http://www.onthespotcleanersinc.com/)  
 Google rating 5.0 (1,004 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -68,7 +67,6 @@ Licensed firm
 
 630 Pre-emption Rd, Geneva, NY  
 
-🌐 [massaconstruction.com](https://www.massaconstruction.com/)  
 Google rating 3.7 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +82,6 @@ Licensed firm
 
 4617 Allens Hill Rd, Honeoye, NY  
 
-🌐 [envirosafeinspections.com](https://envirosafeinspections.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +97,6 @@ Licensed firm
 
 61 School St Suite B, Victor, NY  
 
-🌐 [indoorairtechnologies.com](http://www.indoorairtechnologies.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

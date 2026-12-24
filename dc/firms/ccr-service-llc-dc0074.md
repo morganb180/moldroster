@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ccr-service-llc-dc0074/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 500-6275
-* Email: carolina@ccrserviceinc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0074 (goes to CCR Service LLC and up to 2 other nearby licensed pros)
 

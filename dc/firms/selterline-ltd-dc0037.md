@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/selterline-ltd-dc0037/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 581-0865
-* Email: ddesilva@selterline.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0037 (goes to Selterline, Ltd and up to 2 other nearby licensed pros)
 

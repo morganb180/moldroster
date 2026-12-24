@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ehc-dc0031/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (410) 493-8104
-* Email: kamau@ehcimpact.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0031 (goes to EHC and up to 2 other nearby licensed pros)
 

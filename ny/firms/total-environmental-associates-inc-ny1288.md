@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/total-environmental-associates-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 55 W 38th St, 3rd Fl, New York, NY
-* Phone: (212) 686-8818
-* Email: info@tea-environmental.com
-* Website: https://www.tea-environmental.com/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LQD8-SHMO (exp. 2027-11-30)
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/jenkins-environmental-services-llc-dc
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 399-5776
-* Email: awhite@jenkinsenvironmentalservices.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0121 (goes to Jenkins Environmental Services LLC and up to 2 other nearby licensed pros)
 

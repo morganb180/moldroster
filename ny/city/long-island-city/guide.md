@@ -39,7 +39,6 @@ Licensed firm
 
 39-27 29th St Suite 1, Long Island City, NY  
 
-🌐 [greenorchardgroup.com](https://greenorchardgroup.com/)  
 Google rating 5.0 (339 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -92,7 +91,6 @@ Licensed firm
 
 33-01 Vernon Blvd, Long Island City, NY  
 
-🌐 [krausinc.com](http://www.krausinc.com/)  
 Google rating 3.3 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

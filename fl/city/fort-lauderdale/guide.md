@@ -59,7 +59,6 @@ Licensed firm
 
 * Robert Melendez (Mold Assessor #MRSA2773 (exp. 2028-07-31); Mold Remediator #MRSR2983 (exp. 2028-07-31))
 
-🌐 [rmihomeinspections.com](https://rmihomeinspections.com/)  
 Google rating 4.7 (68 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/long-island-restoration-llc-dba-resto
 * Licensed by NYS DOL (New York State Department of Labor)
 * Kings Park, NY (Suffolk County)
 * Address: 278 Indian Head Rd, Kings Park, NY
-* Phone: (631) 320-2008
-* Website: https://restoration1.com/suffolk-county
 * Google rating: 5.0 from 93 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A9TQ-SHMO (exp. 2028-07-31)
 

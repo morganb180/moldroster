@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/jigsaw-property-maintenance-restorati
 * Licensed by NYS DOL (New York State Department of Labor)
 * Westwood, NJ (Bergen County)
 * Address: 20 Carver Ave, Westwood, NJ
-* Phone: (201) 494-6510
-* Email: info@jigsawpmr.com
-* Website: https://www.jigsawpmr.com/
 * Google rating: 5.0 from 218 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66JLS-SHMO (exp. 2028-03-31)
 

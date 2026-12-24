@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/southside-environmental-services-llc-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lancaster, TX (Dallas County)
 * Address: 1230 N Houston School Rd, Lancaster, TX
-* Phone: (862) 579-5718
 * Mold Remediation Company #RCO1431 (exp. 2028-09-13)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0351

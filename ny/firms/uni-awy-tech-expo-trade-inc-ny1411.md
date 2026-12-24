@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/uni-awy-tech-expo-trade-inc-ny1411/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 206 E 81st St 6A, New York, NY
-* Phone: (347) 781-1825
-* Email: uniwaytek@gmail.com
-* Website: https://uni-way-tech.com/
 * Mold Assessment Contractor License (SH125) #25-6LER9-SHMO (exp. 2027-11-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-t-male-associates-engineering-surve
 * Licensed by NYS DOL (New York State Department of Labor)
 * Latham, NY (Albany County)
 * Address: 50 Century Hill Dr, Latham, NY
-* Phone: (518) 786-7400
-* Website: https://ctmale.com/
 * Google rating: 3.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IZHN-SHMO (exp. 2028-01-31)
 

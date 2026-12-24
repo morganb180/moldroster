@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/airtek-environmental-llc-ny0103/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lic, NY (Queens County)
 * Address: 39-37 29 St, Lic, NY
-* Phone: (718) 937-3720
-* Website: http://airtekenv.com/
 * Google rating: 4.3 from 32 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63DB9-SHMO (exp. 2028-09-30)
 

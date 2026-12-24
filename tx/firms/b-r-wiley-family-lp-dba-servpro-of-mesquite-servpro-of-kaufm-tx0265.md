@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/b-r-wiley-family-lp-dba-servpro-of-me
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mesquite, TX (Dallas County)
 * Address: PO Box 851717, Mesquite, TX
-* Phone: (972) 329-4747
-* Website: https://www.servpro.com/locations/tx/servpro-of-mesquite
 * Google rating: 4.8 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1159 (exp. 2027-02-07)
 

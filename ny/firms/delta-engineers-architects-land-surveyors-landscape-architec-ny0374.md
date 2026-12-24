@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/delta-engineers-architects-land-surve
 * Licensed by NYS DOL (New York State Department of Labor)
 * Endwell, NY (Broome County)
 * Address: 860 Hooper Rd, Endwell, NY
-* Phone: (607) 231-6600
-* Website: https://delta-eas.com/
 * Google rating: 4.8 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZVUI-SHMO (exp. 2028-02-29)
 

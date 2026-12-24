@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/longs-gcs-corp-ny0959/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mohegan Lake, NY (Westchester County)
 * Address: 1680 Mogul Dr, Mohegan Lake, NY
-* Phone: (914) 260-8571
-* Email: chris@longsgcs.net
-* Website: http://www.longsgcs.net/
 * Google rating: 5.0 from 403 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-6TKEE-SHMO (exp. 2027-02-28)
 

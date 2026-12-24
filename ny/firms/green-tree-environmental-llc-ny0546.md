@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-tree-environmental-llc-ny0546/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Central Square, NY (Oswego County)
 * Address: 356 Paradise Rd, Central Square, NY
-* Phone: (315) 447-8647
-* Website: http://gte4mold.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6SC86-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6SCEE-SHMO (exp. 2027-12-31)

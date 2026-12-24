@@ -53,7 +53,6 @@ Licensed firm
 
 135 Delaware Ave Suite Frnt 103, Buffalo, NY  
 
-🌐 [acpdemolition.com](https://www.acpdemolition.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-66IS5-SHMO (exp. 2028-04-30)  
@@ -69,7 +68,6 @@ Licensed firm
 
 295 Main St, Suite 200, Buffalo, NY  
 
-🌐 [azardzn.com](http://www.azardzn.com/)  
 Google rating 3.3 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +98,6 @@ Licensed firm
 
 2319 Genesee St, Buffalo, NY  
 
-🌐 [stanleysteemer.com](https://www.stanleysteemer.com/locations/NY/Buffalo/984)  
 Google rating 4.8 (2,588 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

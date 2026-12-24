@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/ambient-group-inc-ny0112/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 470 Seventh Ave, New York, NY
-* Phone: (212) 944-4615
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-645Q7-SHMO (exp. 2027-02-28)
 

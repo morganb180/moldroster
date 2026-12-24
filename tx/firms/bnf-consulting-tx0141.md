@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/bnf-consulting-tx0141/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cedar Park, TX (Williamson County)
 * Address: 2510 Lou Hollow Pl, Cedar Park, TX
-* Phone: (737) 262-2046
-* Email: lucas@bnfconsultingtx.com
-* Website: https://bnfconsultingtx.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1263 (exp. 2028-10-21)
 

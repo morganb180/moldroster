@@ -45,7 +45,6 @@ Licensed firm
 
 214 Grasmere Dr, Staten Island, NY  
 
-🌐 [alamonys.com](https://alamonys.com/contact.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #24-6TJMU-SHMO (exp. 2027-01-31)  
@@ -72,7 +71,6 @@ Licensed firm
 
 81 Roosevelt Ave, Staten Island, NY  
 
-🌐 [allyenv.com](http://www.allyenv.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

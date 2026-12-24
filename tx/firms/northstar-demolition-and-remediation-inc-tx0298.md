@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/northstar-demolition-and-remediation-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Nederland, TX (Jefferson County)
 * Address: 3318 Hwy 365 Box 242, Nederland, TX
-* Phone: (409) 886-3959
 * Mold Remediation Company #RCO1291 (exp. 2027-04-12)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0298

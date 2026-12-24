@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ebi-consulting-dc0123/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 528-2318
-* Email: dkennedy@ebiconsulting.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0123 (goes to EBI Consulting and up to 2 other nearby licensed pros)
 

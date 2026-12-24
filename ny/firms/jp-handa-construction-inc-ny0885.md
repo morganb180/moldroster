@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/jp-handa-construction-inc-ny0885/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Valley Stream, NY (Nassau County)
 * Address: 23 Woodland Rd, Valley Stream, NY
-* Phone: (929) 393-0027
 * Mold Remediation Contractor License (SH126) #25-6H8XI-SHMO (exp. 2027-07-31)
 * Mold Assessment Contractor License (SH125) #25-6H8XL-SHMO (exp. 2027-07-31)
 

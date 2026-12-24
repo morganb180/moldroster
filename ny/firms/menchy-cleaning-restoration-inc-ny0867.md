@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/menchy-cleaning-restoration-inc-ny086
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 497 Bedford Ave Suite 101, Staten Island, NY
-* Phone: (646) 922-9572
-* Email: support@menchyrestoration.com
-* Website: https://www.menchyrestoration.com/
 * Google rating: 4.9 from 47 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z5KV-SHMO (exp. 2028-03-31)
 

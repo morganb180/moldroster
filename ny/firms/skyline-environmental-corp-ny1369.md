@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/skyline-environmental-corp-ny1369/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bklyn, NY (Kings County)
 * Address: 63 Flushing Ave Bld 292 Suite 415, Bklyn, NY
-* Phone: (917) 418-9897
-* Website: https://skylineasbestos.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AHEN-SHMO (exp. 2028-06-30)
 

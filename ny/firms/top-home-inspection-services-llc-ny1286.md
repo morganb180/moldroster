@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/top-home-inspection-services-llc-ny12
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2022 E 21st St, Brooklyn, NY
-* Phone: (718) 938-8900
-* Email: info@tophomeinspectionservices.com
-* Website: https://www.tophomeinspectionservices.com/
 * Google rating: 5.0 from 76 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65BE1-SHMO (exp. 2027-03-31)
 * Mold Remediation Contractor License (SH126) #25-65Z61-SHMO (exp. 2027-05-31)

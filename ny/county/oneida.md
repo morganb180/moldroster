@@ -39,7 +39,6 @@ Licensed firm
 
 6630 Irish Rd, Marcy, NY  
 
-🌐 [rocksolidhomeinspections.net](https://rocksolidhomeinspections.net/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -55,7 +54,6 @@ Licensed firm
 
 1 Ora Ave, New Hartford, NY  
 
-🌐 [bluelinesolutions.net](https://bluelinesolutions.net/)  
 Google rating 4.8 (84 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -135,7 +133,6 @@ Licensed firm
 
 133 Wakefield Ln, Ava, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/onondaga/?cid=LSTL_RBW000202)  
 Google rating 4.9 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -151,7 +148,6 @@ Licensed firm
 
 185 Redeeming Ln, Holland Patent, NY  
 
-🌐 [redeemingrestoration.com](https://www.redeemingrestoration.com/)  
 Google rating 4.9 (65 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -167,7 +163,6 @@ Licensed firm
 
 6630 Irish Rd, Marcy, NY  
 
-🌐 [rocksolidhomeinspections.net](https://rocksolidhomeinspections.net/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -183,7 +178,6 @@ Licensed firm
 
 20 Jordan Rd, New Hartford, NY  
 
-🌐 [disasterservices.us](http://disasterservices.us/)  
 Google rating 4.9 (38 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -226,7 +220,6 @@ Licensed firm
 
 7722 State Route 20, Waterville, NY  
 
-🌐 [mjcsi.com](https://mjcsi.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6TJ74-SHMO (exp. 2027-03-31)  
@@ -241,7 +234,6 @@ Licensed firm
 
 7391 Cider St, Westmoreland, NY  
 
-🌐 [tbcdemo.com](https://tbcdemo.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

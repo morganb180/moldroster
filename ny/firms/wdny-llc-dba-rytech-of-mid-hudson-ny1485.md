@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/wdny-llc-dba-rytech-of-mid-hudson-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hyde Park, NY (Dutchess County)
 * Address: 9 Park Blvd, Hyde Park, NY
-* Phone: (845) 545-0944
 * Mold Assessment Contractor License (SH125) #25-6HBT8-SHMO (exp. 2027-06-30)
 * Mold Remediation Contractor License (SH126) #25-6UKUU-SHMO (exp. 2027-06-30)
 

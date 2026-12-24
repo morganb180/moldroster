@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/atlantic-testing-laboratories-limited
 * Licensed by NYS DOL (New York State Department of Labor)
 * Canton, NY (St. Lawrence County)
 * Address: 6431 US Hwy 11, Canton, NY
-* Phone: (315) 386-4578
-* Website: https://www.atlantictesting.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SS4C-SHMO (exp. 2028-02-29)
 

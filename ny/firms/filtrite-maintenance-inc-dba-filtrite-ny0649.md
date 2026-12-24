@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/filtrite-maintenance-inc-dba-filtrite
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmont, NY (Nassau County)
 * Address: 1471 Hempstead Tpke, Elmont, NY
-* Phone: (516) 328-6088
-* Website: https://filtriteny.com/
 * Mold Assessment Contractor License (SH125) #26-6ZCUQ-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

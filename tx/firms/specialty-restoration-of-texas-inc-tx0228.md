@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/specialty-restoration-of-texas-inc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Waco, TX (McLennan County)
 * Address: 6906 Old McGregor Rd, Waco, TX
-* Phone: (254) 776-0441
-* Website: http://www.specialtyrestorationoftexas.com/
 * Google rating: 4.3 from 46 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0189 (exp. 2028-05-20)
 

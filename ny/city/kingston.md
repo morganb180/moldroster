@@ -66,7 +66,6 @@ Licensed firm
 
 844 Nicholas Ave, Kingston, NY  
 
-🌐 [armormoldremediation.com](https://armormoldremediation.com/)  
 Google rating 4.9 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -94,7 +93,6 @@ Licensed firm
 
 625 NY 28, Kingston, NY  
 
-🌐 [puroclean.com](https://www.puroclean.com/kingston-ny-puroclean-professional-restoration)  
 Google rating 4.7 (81 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

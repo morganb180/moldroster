@@ -53,7 +53,6 @@ Licensed firm
 
 47 Brightwood St, Patchogue, NY  
 
-🌐 [healthybuildingsandhomes.com](http://healthybuildingsandhomes.com/)  
 Google rating 5.0 (114 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +68,6 @@ Licensed firm
 
 74 E Main St, Suite #1, Patchogue, NY
 
-🌐 [insightenvironmental.com](http://www.insightenvironmental.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/ventryx-llc-ny1357/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 629 Melrose Ave, Bronx, NY
-* Phone: (646) 830-0146
 * Mold Remediation Contractor License (SH126) #26-9YN6G-SHMO (exp. 2028-09-30)
 * Mold Assessment Contractor License (SH125) #26-9YN68-SHMO (exp. 2028-09-30)
 

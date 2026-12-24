@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/enprotec-hibbs-todd-inc-tx0174/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Abilene, TX (Taylor County)
 * Address: 402 Cedar St, Abilene, TX
-* Phone: (325) 698-5560
-* Email: info@e-ht.com
-* Website: http://e-ht.com/
 * Google rating: 3.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1296 (exp. 2027-09-23)
 

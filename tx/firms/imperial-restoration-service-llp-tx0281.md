@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/imperial-restoration-service-llp-tx02
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 14053 Memorial Dr 139, Houston, TX
-* Phone: (979) 482-1550
 * Mold Remediation Company #RCO1250 (exp. 2028-03-01)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0281 (goes to Imperial Restoration Service LLP and up to 2 other nearby licensed pros)

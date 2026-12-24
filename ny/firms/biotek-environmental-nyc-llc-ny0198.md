@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/biotek-environmental-nyc-llc-ny0198/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 6616 Ave T, Brooklyn, NY
-* Phone: (212) 784-6490
-* Email: info@bioteknyc.com
-* Website: https://bioteknyc.com/
 * Google rating: 5.0 from 102 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AOD3-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #25-65GV5-SHMO (exp. 2027-03-31)

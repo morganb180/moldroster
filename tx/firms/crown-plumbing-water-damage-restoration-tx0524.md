@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/crown-plumbing-water-damage-restorati
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 13526 George Rd Suite 211, San Antonio, TX
-* Phone: (210) 446-4595
-* Website: https://crownrestoration.com/service/water-damage-restoration/
 * Google rating: 4.9 from 216 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1696 (exp. 2027-05-27)
 

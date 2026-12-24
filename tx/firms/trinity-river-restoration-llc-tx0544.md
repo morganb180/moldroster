@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/trinity-river-restoration-llc-tx0544/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Grapevine, TX (Tarrant County)
 * Address: 1131 Normandy Dr, Grapevine, TX
-* Phone: (912) 464-9755
 * Mold Remediation Company #RCO1717 (exp. 2027-08-21)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0544

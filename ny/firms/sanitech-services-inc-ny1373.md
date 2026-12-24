@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sanitech-services-inc-ny1373/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hauppauge, NY (Suffolk County)
 * Address: 32 Central Ave, Hauppauge, NY
-* Phone: (631) 656-3315
-* Email: info@sanitechservicesinc.com
-* Website: http://www.sanitechservicesinc.com/
 * Google rating: 4.6 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66OR8-SHMO (exp. 2028-04-30)
 

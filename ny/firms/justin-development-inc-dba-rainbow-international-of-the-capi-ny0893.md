@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/justin-development-inc-dba-rainbow-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton Park, NY (Saratoga County)
 * Address: 5 Fairchild Square Suite 1, Clifton Park, NY
-* Phone: (518) 490-2279
-* Website: https://rainbowrestores.com/capital-region/?cid=LSTL_RBW000202
 * Google rating: 4.4 from 21 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A1CG-SHMO (exp. 2028-07-31)
 

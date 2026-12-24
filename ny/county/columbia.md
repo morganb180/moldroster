@@ -24,7 +24,6 @@ Licensed firm
 
 36 Brook St, Bolton Landing, NY  
 
-🌐 [airwaterenv.com](https://www.airwaterenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6ZXG5-SHMO (exp. 2028-03-31)  
@@ -52,7 +51,6 @@ Licensed firm
 
 26 Whitman Pl, Hillsdale, NY  
 
-🌐 [moldtestingllc.com](https://moldtestingllc.com/)  
 Google rating 5.0 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -68,7 +66,6 @@ Licensed firm
 
 1326 US Route 9, Hudson, NY  
 
-🌐 [cghi518.com](https://cghi518.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +85,6 @@ Licensed firm
 
 108 Hallenbeck Rd, Hudson, NY  
 
-🌐 [hudsonhomemoldremediation.com](https://hudsonhomemoldremediation.com/)  
 Google rating 4.9 (153 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -104,7 +100,6 @@ Licensed firm
 
 4066 Route 203, North Chatham, NY  
 
-🌐 [certifiedwsf.com](https://certifiedwsf.com/)  
 Google rating 4.7 (52 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

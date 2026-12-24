@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/matrix-new-world-engineering-p-c-ny09
 * Licensed by NYS DOL (New York State Department of Labor)
 * Florham Park, NJ (Morris County)
 * Address: 26 Columbia Tpke, Florham Park, NJ
-* Phone: (973) 240-1800
-* Email: info@mnwe.com
-* Website: http://mnwe.com/
 * Google rating: 4.9 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LU7Q-SHMO (exp. 2027-11-30)
 

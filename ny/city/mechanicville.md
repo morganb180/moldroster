@@ -54,7 +54,6 @@ Licensed firm
 
 216 Saratoga Ave, Mechanicville, NY  
 
-🌐 [broadwaydesignbuild.com](http://www.broadwaydesignbuild.com/)  
 Google rating 4.9 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -70,7 +69,6 @@ Licensed firm
 
 5 Knabner Rd, Mechanicville, NY  
 
-🌐 [kpmrestoration.com](https://kpmrestoration.com/)  
 Google rating 4.9 (244 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

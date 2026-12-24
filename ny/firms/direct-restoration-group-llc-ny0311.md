@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/direct-restoration-group-llc-ny0311/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2042 52nd St, Brooklyn, NY, 11204, USA, Brooklyn, NY
-* Phone: (718) 908-6444
 * Mold Remediation Contractor License (SH126) #26-69I5P-SHMO (exp. 2028-08-31)
 * Mold Assessment Contractor License (SH125) #26-69I57-SHMO (exp. 2028-08-31)
 

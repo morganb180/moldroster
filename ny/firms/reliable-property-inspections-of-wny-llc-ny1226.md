@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/reliable-property-inspections-of-wny-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Alexander, NY (Genesee County)
 * Address: 2364 Walker Rd, Alexander, NY
-* Phone: (716) 359-0325
-* Website: http://www.rpiwny.com/
 * Google rating: 5.0 from 58 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SSAQ-SHMO (exp. 2028-02-29)
 

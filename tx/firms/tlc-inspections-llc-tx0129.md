@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/tlc-inspections-llc-tx0129/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 8920 Business Park Dr Suite 200, Austin, TX
-* Phone: (512) 900-2191
-* Website: https://www.tlcinspectors.com/
 * Google rating: 4.9 from 2022 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1241 (exp. 2027-11-30)
 

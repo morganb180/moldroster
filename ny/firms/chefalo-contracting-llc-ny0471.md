@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/chefalo-contracting-llc-ny0471/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pleasant Valley, NY (Dutchess County)
 * Address: 65 S Ave, Pleasant Valley, NY
-* Phone: (845) 453-7099
-* Email: evan@chefalocontracting.com
-* Website: http://chefalocontracting.com/
 * Google rating: 4.6 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6614G-SHMO (exp. 2028-04-30)
 

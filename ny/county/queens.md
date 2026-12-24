@@ -26,7 +26,6 @@ Licensed firm
 
 543 Beach 68th St, Arverne, NY  
 
-🌐 [aandbinspectionservices.com](https://aandbinspectionservices.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ZG1B-SHMO (exp. 2028-03-31)  
@@ -53,7 +52,6 @@ Licensed firm
 
 7600 Shore Front Pkwy, 10N, Arverne, NY  
 
-🌐 [fivestarenv.com](http://www.fivestarenv.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +82,6 @@ Licensed firm
 
 1235 30th Dr, Astoria, NY  
 
-🌐 [amiantosenvironmental.com](http://www.amiantosenvironmental.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -125,7 +122,6 @@ Licensed firm
 
 31-33 31 St 2FL, Astoria, NY  
 
-🌐 [athenica.com](http://athenica.com/)  
 Google rating 4.1 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -153,7 +149,6 @@ Licensed firm
 
 18-65B Steinway St, Astoria, NY  
 
-🌐 [environmentalservicesnyc.com](http://www.environmentalservicesnyc.com/about-us)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6U649-SHMO (exp. 2027-10-31)  
@@ -168,7 +163,6 @@ Licensed firm
 
 3353 Vernon Blvd 1st Fl, Astoria, NY  
 
-🌐 [genesiseci.com](http://genesiseci.com/)  
 Google rating 4.8 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -199,7 +193,6 @@ Licensed firm
 
 4204 215th Pl 1st Floor, Bayside, NY  
 
-🌐 [dasogreen.com](https://dasogreen.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -228,7 +221,6 @@ Licensed firm
 
 215-02 23rd Rd, Bayside, NY  
 
-🌐 [beyondthebeams.com](http://www.beyondthebeams.com/)  
 Google rating 5.0 (147 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -256,7 +248,6 @@ Licensed firm
 
 114-56 212 St, Cambria Heights, NY  
 
-🌐 [damabtechnologies.com](http://www.damabtechnologies.com/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -372,7 +363,6 @@ Licensed firm
 
 4820 206th St 4820 206th St, Flushing, NY  
 
-🌐 [nycleadtestnyc.com](https://nycleadtestnyc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-693PX-SHMO (exp. 2028-08-31)  
@@ -411,7 +401,6 @@ Licensed firm
 
 118-21 Queens Blvd Suite 505 Forest Hills, Forest Hills, NY  
 
-🌐 [inspextro.com](https://www.inspextro.com/)  
 Google rating 4.9 (312 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -453,7 +442,6 @@ Licensed firm
 
 82-11 37th Ave Suite Ll19, Jackson Heights, NY  
 
-🌐 [cstonetests.com](https://www.cstonetests.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-667KP-SHMO (exp. 2028-05-31)  
@@ -493,7 +481,6 @@ Licensed firm
 
 89-31 161st St Suite 805, Jamaica, NY  
 
-🌐 [pyramidsoln.com](https://pyramidsoln.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #24-63STG-SHMO (exp. 2026-11-30)  
@@ -521,7 +508,6 @@ Licensed firm
 
 39-37 29 St, Lic, NY  
 
-🌐 [airtekenv.com](http://airtekenv.com/)  
 Google rating 4.3 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -549,7 +535,6 @@ Licensed firm
 
 39-27 29th St Suite 1, Long Island City, NY  
 
-🌐 [greenorchardgroup.com](https://greenorchardgroup.com/)  
 Google rating 5.0 (339 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -590,7 +575,6 @@ Licensed firm
 
 35-40 36th St, Long Island City, NY  
 
-🌐 [kamconsultants.com](https://www.kamconsultants.com/)  
 Google rating 4.7 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -606,7 +590,6 @@ Licensed firm
 
 39-27 29th St Suite 2, Long Island City, NY  
 
-🌐 [mandmenvironmental.com](http://www.mandmenvironmental.com/)  
 Google rating 3.4 (51 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -647,7 +630,6 @@ Licensed firm
 
 10-59 Jackson Ave, Long Island City, NY  
 
-🌐 [testortech.com](https://testortech.com/)  
 Google rating 4.6 (27 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -689,7 +671,6 @@ Licensed firm
 
 66-47 Grand Ave 2nd Floor, Maspeth, NY  
 
-🌐 [aesnys.com](https://aesnys.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -804,7 +785,6 @@ Licensed firm
 
 85-55 115th St, Apt Super, Richmond Hill, NY  
 
-🌐 [usmapir.org](https://usmapir.org/details/painting-guys-inc--ChIJAa3)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -896,7 +876,6 @@ Licensed firm
 
 150-48 14th Ave, Whitestone, NY  
 
-🌐 [lozierinc.com](https://www.lozierinc.com/)  
 Google rating 3.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -937,7 +916,6 @@ Licensed firm
 
 2612 Borough Pl, Woodside, NY  
 
-🌐 [judypaintingcorp.com](https://www.judypaintingcorp.com/contact)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #24-635KF-SHMO (exp. 2027-02-28)  
@@ -972,7 +950,6 @@ Licensed firm
 
 36-16 19th Ave, Astoria, NY  
 
-🌐 [abccci.com](http://www.abccci.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1000,7 +977,6 @@ Licensed firm
 
 19-38 38th St, Astoria, NY  
 
-🌐 [gothamcitygeneralcontracting.com](http://gothamcitygeneralcontracting.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1076,7 +1052,6 @@ Licensed firm
 
 24125 Braddock Ave, Bellerose, NY  
 
-🌐 [pauldavisnynj.com](http://www.pauldavisnynj.com/)  
 Google rating 4.8 (148 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1140,7 +1115,6 @@ Licensed firm
 
 110-15 Northern Blvd, Corona, NY  
 
-🌐 [tristateenvironmentalinc.net](https://www.tristateenvironmentalinc.net/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1267,7 +1241,6 @@ Licensed firm
 
 65-22 Fresh Meadow Ln, Fresh Meadows, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-corona)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1283,7 +1256,6 @@ Licensed firm
 
 71-02 80th St, Glendale, NY
 
-🌐 [amfirerestoration.com](http://www.amfirerestoration.com/)  
 Google rating 4.6 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1374,7 +1346,6 @@ Licensed firm
 
 86-15 Ava Pl 4E, Jamaica, NY  
 
-🌐 [skylaundry.com](http://www.skylaundry.com/)  
 Google rating 3.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1414,7 +1385,6 @@ Licensed firm
 
 33-01 Vernon Blvd, Long Island City, NY  
 
-🌐 [krausinc.com](http://www.krausinc.com/)  
 Google rating 3.3 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1454,7 +1424,6 @@ Licensed firm
 
 27-05 41st Ave Unit Com-1, Long Island City, NY  
 
-🌐 [mulberryrestoration.com](https://mulberryrestoration.com/)  
 Google rating 5.0 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1485,7 +1454,6 @@ Licensed firm
 
 11-02 Queens Plaza South, Long Island City, NY  
 
-🌐 [palcorp.com](http://palcorp.com/)  
 Google rating 4.3 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1513,7 +1481,6 @@ Licensed firm
 
 43-01 21st St Suite 105B, Long Island City, NY  
 
-🌐 [superiornyc.com](https://www.superiornyc.com/)  
 Google rating 5.0 (120 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1570,7 +1537,6 @@ Licensed firm
 
 5430 44th St, Maspeth, NY  
 
-🌐 [maspethenvironmental.com](https://www.maspethenvironmental.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #24-63L75-SHMO (exp. 2026-11-30)  
@@ -1597,7 +1563,6 @@ Licensed firm
 
 51-05 Flushing Ave Suite 405, Maspeth, NY  
 
-🌐 [nyinsulates.com](http://www.nyinsulates.com/)  
 Google rating 4.2 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1613,7 +1578,6 @@ Licensed firm
 
 63-32 78th St, Middle Village, NY  
 
-🌐 [abateknewyork.com](https://abateknewyork.com/)  
 Google rating 5.0 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1677,7 +1641,6 @@ Licensed firm
 
 106-08 101st Ave, Ozone Park, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/ozone-park?cid=LSTL_RBW000202)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1816,7 +1779,6 @@ Licensed firm
 
 197-15 111th Ave, Saint Albans, NY  
 
-🌐 [ezbrownllc.com](http://www.ezbrownllc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1958,7 +1920,6 @@ Licensed firm
 
 219-81 141st Ave, Springfield Gardens, NY  
 
-🌐 [asbestosremovalamerica.com](https://www.asbestosremovalamerica.com/)  
 Google rating 4.6 (40 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1974,7 +1935,6 @@ Licensed firm
 
 143-24 184th St, Springfield Gardens, NY  
 
-🌐 [jjwihomeimprovement.com](https://www.jjwihomeimprovement.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

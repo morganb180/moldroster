@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/mr-mold-ny-llc-ny0859/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 425 Grand Concourse Apt 18A, Bronx, NY
-* Phone: (516) 234-8186
 * Mold Assessment Contractor License (SH125) #25-6TMBX-SHMO (exp. 2027-06-30)
 * Mold Remediation Contractor License (SH126) #25-6TMBQ-SHMO (exp. 2027-06-30)
 

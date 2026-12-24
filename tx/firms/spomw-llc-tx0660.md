@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/spomw-llc-tx0660/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: PO Box 840071, Houston, TX
-* Phone: (281) 809-5302
 * Mold Remediation Company #RCO1834 (exp. 2028-09-30)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0660

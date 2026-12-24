@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/kynoch-environmental-management-clear
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 690-9606
-* Email: jdepaoli@kynoch.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0112 (goes to Kynoch Environmental Management / Clearity Env and up to 2 other nearby licensed pros)
 

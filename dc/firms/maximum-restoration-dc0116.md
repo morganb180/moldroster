@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/maximum-restoration-dc0116/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 595-7477
-* Email: andrew@max-restore.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0116 (goes to Maximum Restoration and up to 2 other nearby licensed pros)
 

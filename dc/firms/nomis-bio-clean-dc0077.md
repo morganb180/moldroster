@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/nomis-bio-clean-dc0077/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (571) 402-9895
-* Email: nomisllc22@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0077 (goes to NOMIS BIO CLEAN and up to 2 other nearby licensed pros)
 

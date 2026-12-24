@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/priority-inspection-services-tx0175/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 314 E Nakoma St Suite H, San Antonio, TX
-* Phone: (979) 571-0220
-* Website: http://www.priorityinspectionservices.com/
 * Google rating: 5.0 from 1126 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1297 (exp. 2027-10-26)
 

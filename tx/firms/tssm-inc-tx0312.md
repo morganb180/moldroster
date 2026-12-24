@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/tssm-inc-tx0312/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Marcos, TX (Hays County)
 * Address: PO Box 1900, San Marcos, TX
-* Phone: (512) 757-9088
 * Mold Remediation Company #RCO1323 (exp. 2028-03-11)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0312

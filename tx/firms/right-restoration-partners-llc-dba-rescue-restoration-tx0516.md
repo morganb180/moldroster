@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/right-restoration-partners-llc-dba-re
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Wylie, TX (Dallas County)
 * Address: 941 Hensley Ln, Wylie, TX
-* Phone: (617) 529-1175
-* Website: https://callrescue.com/
 * Google rating: 4.7 from 663 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1688 (exp. 2027-04-23)
 

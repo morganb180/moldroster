@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/t-s-properties-of-new-york-llc-ny1333
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronxville, NY (Westchester County)
 * Address: 89 Eton Rd, Bronxville, NY
-* Phone: (914) 690-8140
 * Mold Remediation Contractor License (SH126) #25-67E1A-SHMO (exp. 2027-11-30)
 * Mold Assessment Contractor License (SH125) #25-67EOR-SHMO (exp. 2027-11-30)
 

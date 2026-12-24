@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/dry-guy-restoration-inc-tx0515/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Haslet, TX (Tarrant County)
 * Address: 2653 Blue Mound Rd W Suite 101B, Haslet, TX
-* Phone: (817) 373-5961
-* Email: caleb@thedryguy.com
-* Website: https://www.thedryguy.com/
 * Google rating: 5.0 from 134 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1687 (exp. 2027-04-21)
 

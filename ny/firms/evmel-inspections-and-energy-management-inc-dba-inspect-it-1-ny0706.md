@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/evmel-inspections-and-energy-manageme
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Meadow, NY (Nassau County)
 * Address: 446 E Meadow Ave Suite 238, East Meadow, NY
-* Phone: (516) 483-2858
 * Mold Assessment Contractor License (SH125) #25-6UOYI-SHMO (exp. 2027-06-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0706

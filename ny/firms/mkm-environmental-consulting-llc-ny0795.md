@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mkm-environmental-consulting-llc-ny07
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochelle Park, NJ (Bergen County)
 * Address: 151 W Passaic St Suite 9, Rochelle Park, NJ
-* Phone: (212) 508-9797
-* Email: info@mkmenv.com
-* Website: http://www.mkmenv.com/
 * Google rating: 5.0 from 157 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6I1V4-SHMO (exp. 2027-11-30)
 

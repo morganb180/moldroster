@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/frontier-development-inc-tx0308/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Hallettsville, TX (Lavaca County)
 * Address: 4896 Fm 2314, Hallettsville, TX
-* Phone: (361) 798-9332
-* Email: info@frontierdevelopmentinc.com
-* Website: http://frontierdevelopmentinc.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1312 (exp. 2027-10-04)
 

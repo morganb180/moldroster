@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/tpm-general-contractors-inc-ny1271/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Liverpool, NY (Onondaga County)
 * Address: 7709 Maltlage Dr, Liverpool, NY
-* Phone: (315) 701-0107
-* Website: http://www.tpmgc.com/
 * Google rating: 4.5 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZAKF-SHMO (exp. 2028-07-31)
 

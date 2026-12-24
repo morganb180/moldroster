@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tna-field-services-inc-ny1394/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 701 Eldert Ln, Brooklyn, NY
-* Phone: (347) 536-2202
-* Email: info@tnafsi.com
-* Website: http://www.tnafsi.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63E8T-SHMO (exp. 2026-10-31)
 * Mold Assessment Contractor License (SH125) #24-63EG4-SHMO (exp. 2026-10-31)

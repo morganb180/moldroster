@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/american-environmental-remediation-co
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lewiston, NY (Niagara County)
 * Address: 763 Cayuga St Suite 2, Lewiston, NY
-* Phone: (716) 754-2610
-* Website: http://www.americanenvcorp.com/
 * Mold Remediation Contractor License (SH126) #26-6ANSJ-SHMO (exp. 2028-05-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

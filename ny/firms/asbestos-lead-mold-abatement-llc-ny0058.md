@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/asbestos-lead-mold-abatement-llc-ny00
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 1971 Western Ave #318, Albany, NY
-* Phone: (845) 327-5141
-* Email: info@almaenv.com
-* Website: https://almaenv.com/
 * Mold Remediation Contractor License (SH126) #26-9YNU7-SHMO (exp. 2028-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

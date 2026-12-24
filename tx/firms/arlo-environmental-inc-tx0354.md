@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/arlo-environmental-inc-tx0354/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Amarillo, TX (Potter County)
 * Address: 8700 N US Hwy 287, Amarillo, TX
-* Phone: (806) 646-5854
-* Email: arloenv@gmail.com
-* Website: http://www.arloenv.com/
 * Google rating: 4.7 from 31 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1435 (exp. 2028-10-21)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/capital-disaster-solutions-llc-tx0418
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1123 Witte Rd Suite B, Houston, TX
-* Phone: (713) 775-5203
-* Website: https://www.capdsus.com/
 * Google rating: 4.8 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1554 (exp. 2026-12-08)
 

@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/dmv-restorations-inc-dc0034/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 257-1112
-* Email: compliance@dmvrestr.com
-* Website: https://www.dmvrestorationsinc.com/
 * Google rating: 4.6 from 81 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

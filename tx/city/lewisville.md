@@ -40,7 +40,6 @@ Licensed firm
 
 4400 State Hwy 121 Suite 300-1228, Lewisville, TX  
 
-🌐 [iaqrx.com](https://iaqrx.com/)  
 Google rating 5.0 (221 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -56,7 +55,6 @@ Licensed firm
 
 1625 Clarendon Dr, Lewisville, TX  
 
-🌐 [gifservices.net](http://www.gifservices.net/)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

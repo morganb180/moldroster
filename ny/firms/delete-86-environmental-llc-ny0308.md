@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/delete-86-environmental-llc-ny0308/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jamestown, NY (Chautauqua County)
 * Address: 111 Cheney St, Jamestown, NY
-* Phone: (716) 450-2811
-* Email: info@delete86.com
-* Website: https://delete86.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69JYP-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-6A1ZH-SHMO (exp. 2028-06-30)

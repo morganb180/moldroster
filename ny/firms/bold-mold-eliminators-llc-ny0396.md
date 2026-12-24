@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bold-mold-eliminators-llc-ny0396/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 20 Regent St, Albany, NY
-* Phone: (518) 801-8290
-* Email: boldmoldeliminatorsllc@yahoo.com
-* Website: http://www.boldmoldeliminators.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HY8C-SHMO (exp. 2027-06-30)
 

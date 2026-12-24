@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/all-pro-restoration-tx0244/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cedar Park, TX (Williamson County)
 * Address: PO Box 26, Cedar Park, TX
-* Phone: (512) 563-8221
 * Mold Remediation Company #RCO1024 (exp. 2028-04-07)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0244

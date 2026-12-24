@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/esesis-environmental-partners-corp-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Elm Mott, TX (McLennan County)
 * Address: PO Box 889, Elm Mott, TX
-* Phone: (254) 829-1477
-* Email: info@esesis.net
-* Website: http://www.esesis.net/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1056 (exp. 2028-01-09)
 

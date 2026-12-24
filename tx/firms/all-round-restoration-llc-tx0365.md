@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/all-round-restoration-llc-tx0365/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mesquite, TX (Dallas County)
 * Address: 15330 Lyndon B Johnson Fwy Suite 208, Mesquite, TX
-* Phone: (214) 771-6689
-* Email: info@allroundrestoration.com
-* Website: http://www.allroundrestoration.com/
 * Google rating: 4.8 from 32 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1451 (exp. 2027-03-10)
 

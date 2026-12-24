@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-quest-corporation-ny0080/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 159 42nd St, Brooklyn, NY
-* Phone: (917) 692-8280
 * Google rating: 4.5 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TMXF-SHMO (exp. 2027-03-31)
 

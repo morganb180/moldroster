@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/anderson-restoration-tx0440/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Waller, TX
 * Address: 19286 Kickapoo Rd, Waller, TX
-* Phone: (281) 376-7474
-* Email: info@andersonrestore.com
-* Website: https://andersonrestore.com/
 * Google rating: 4.8 from 176 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1584 (exp. 2027-08-23)
 

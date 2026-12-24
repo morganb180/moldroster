@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/abscope-environmental-inc-ny0218/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Canastota, NY (Madison County)
 * Address: 7086 Commercial Dr, Canastota, NY
-* Phone: (315) 697-8437
-* Website: http://www.abscope.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I5BI-SHMO (exp. 2028-01-31)
 

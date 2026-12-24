@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/lawrence-env-llc-ny0779/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 108 W 39th St, Suite 507, New York, NY
-* Phone: (212) 682-2001
-* Email: contactus@lgenv.com
-* Website: http://www.lgenv.com/
 * Google rating: 4.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LUSO-SHMO (exp. 2028-01-31)
 

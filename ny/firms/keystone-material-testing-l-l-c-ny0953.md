@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/keystone-material-testing-l-l-c-ny095
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 58 Exchange St, Binghamton, NY
-* Phone: (607) 723-5117
-* Website: https://www.kecompanies.com/
 * Mold Assessment Contractor License (SH125) #26-6LI8I-SHMO (exp. 2028-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

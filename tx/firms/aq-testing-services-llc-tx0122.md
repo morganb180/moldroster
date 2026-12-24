@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/aq-testing-services-llc-tx0122/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Katy, TX (Harris County)
 * Address: 28002 Willowgreen St, Katy, TX
-* Phone: (713) 775-8863
-* Website: https://www.aqtesting.com/
 * Google rating: 4.6 from 51 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1233 (exp. 2028-05-15)
 

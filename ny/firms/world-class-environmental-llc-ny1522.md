@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/world-class-environmental-llc-ny1522/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Middletown, NY (Orange County)
 * Address: 470 Route 211 E, Suite 24, Middletown, NY
-* Phone: (877) 496-7530
 * Mold Assessment Contractor License (SH125) #24-63P98-SHMO (exp. 2026-10-31)
 * Mold Remediation Contractor License (SH126) #24-63P9E-SHMO (exp. 2026-10-31)
 

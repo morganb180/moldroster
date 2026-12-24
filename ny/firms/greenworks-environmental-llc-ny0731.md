@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/greenworks-environmental-llc-ny0731/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wall Township, NJ (Monmouth County)
 * Address: 3100 Route 138 W Building One, Wall Township, NJ
-* Phone: (732) 223-2073
-* Email: service@greenworksllc.com
-* Website: https://greenworksllc.com/
 * Google rating: 4.9 from 176 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ACQ1-SHMO (exp. 2028-06-30)
 

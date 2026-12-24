@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-earth-environmental-consultants
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jefferson Valley, NY (Westchester County)
 * Address: 342 Orchard Rd, Jefferson Valley, NY
-* Phone: (646) 259-5663
-* Email: greenearthenvirollc@gmail.com
-* Website: https://www.greenearthenvironmentalconsultantllc.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6LJIQ-SHMO (exp. 2028-01-31)
 

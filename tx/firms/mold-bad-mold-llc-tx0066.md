@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/mold-bad-mold-llc-tx0066/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 7457 Hollister St, Houston, TX
-* Phone: (281) 782-7966
-* Email: mold-test@moldbadmold.com
-* Website: http://moldbadmold.com/
 * Mold Assessment Company #ACO1116 (exp. 2027-03-09)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

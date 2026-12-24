@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rsk-environmental-llc-ny1047/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 3611 14th Ave, Suite 551, Brooklyn, NY
-* Phone: (718) 436-5500
-* Email: office@rskenvironmental.com
-* Website: https://www.rskenvironmental.com/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-64YKR-SHMO (exp. 2026-12-31)
 * Mold Remediation Contractor License (SH126) #24-64YJA-SHMO (exp. 2026-12-31)

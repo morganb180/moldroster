@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/pay-it-forward-partners-inc-dba-puroc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Kingston, NY (Ulster County)
 * Address: 625 NY 28, Kingston, NY
-* Phone: (845) 481-9060
-* Email: prny@puroclean.com
-* Website: https://www.puroclean.com/kingston-ny-puroclean-professional-restoration
 * Google rating: 4.7 from 81 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SSTY-SHMO (exp. 2028-04-30)
 

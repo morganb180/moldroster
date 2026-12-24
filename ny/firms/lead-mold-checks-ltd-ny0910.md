@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/lead-mold-checks-ltd-ny0910/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1213 E 13th St, Brooklyn, NY
-* Phone: (917) 417-1206
 * Mold Assessment Contractor License (SH125) #24-64BY6-SHMO (exp. 2026-12-31)
 * Mold Remediation Contractor License (SH126) #26-6AIYL-SHMO (exp. 2028-06-30)
 

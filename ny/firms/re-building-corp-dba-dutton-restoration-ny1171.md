@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/re-building-corp-dba-dutton-restorati
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hauppauge, NY (Suffolk County)
 * Address: 107 Eagle Ln, Hauppauge, NY
-* Phone: (631) 449-0135
-* Website: https://duttonrestoration.com/
 * Google rating: 5.0 from 101 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64SF4-SHMO (exp. 2027-02-28)
 * Mold Remediation Contractor License (SH126) #25-64SFA-SHMO (exp. 2027-02-28)

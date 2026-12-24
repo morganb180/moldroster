@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/assessment-resources-technologies-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton, NJ (Passaic County)
 * Address: 1191 Valley Rd, Clifton, NJ
-* Phone: (973) 568-1914
-* Website: https://www.art-corp.net/contact
 * Mold Assessment Contractor License (SH125) #26-69A16-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #26-6A4N3-SHMO (exp. 2028-08-31)
 

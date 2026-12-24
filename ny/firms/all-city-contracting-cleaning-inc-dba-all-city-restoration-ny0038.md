@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-city-contracting-cleaning-inc-dba
 * Licensed by NYS DOL (New York State Department of Labor)
 * Westbury, NY (Nassau County)
 * Address: 160 Hicks St, Westbury, NY
-* Phone: (516) 338-9800
-* Email: info@allcityrestoration.com
-* Website: http://allcityrestoration.com/
 * Google rating: 4.7 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6LFZL-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #26-66VSI-SHMO (exp. 2028-03-31)

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/prestige-development-services-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 169 Lincoln Ave Suite 204, Bronx, NY
-* Phone: (718) 401-2744
-* Email: info@prestigedsinc.com
-* Website: http://www.prestigedsinc.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SDTC-SHMO (exp. 2028-03-31)
 

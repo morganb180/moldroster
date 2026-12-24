@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/utopia-restoration-llc-ny1418/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newburgh, NY (Orange County)
 * Address: 4 Gunsch Estate Dr, Newburgh, NY
-* Phone: (845) 564-2349
-* Email: info@utopiarestoration.com
-* Website: https://www.utopiarestoration.com/
 * Google rating: 5.0 from 66 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6L5BG-SHMO (exp. 2028-04-30)
 * Mold Assessment Contractor License (SH125) #26-69434-SHMO (exp. 2028-08-31)

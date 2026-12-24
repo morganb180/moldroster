@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/jam-restoration-inc-dba-voda-cleaning
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 750 Lee Rd Suite C, Rochester, NY
-* Phone: (585) 553-1631
-* Website: https://myvoda.com/rochester-ny/
 * Google rating: 5.0 from 41 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-69DR9-SHMO (exp. 2028-06-30)
 * Mold Remediation Contractor License (SH126) #26-69N59-SHMO (exp. 2028-06-30)

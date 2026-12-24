@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/goldstar-restoration-llc-ny0543/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1733 Flatbush Ave, Brooklyn, NY
-* Phone: (718) 747-4341
-* Email: nyoffice@goldstarrestoration.com
-* Website: https://goldstarrestoration.com/
 * Google rating: 4.9 from 61 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZX59-SHMO (exp. 2028-04-30)
 

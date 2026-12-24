@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/shannon-abatement-inc-ny1443/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Stony Point, NY (Rockland County)
 * Address: 14 High Ridge Rd, Stony Point, NY
-* Phone: (845) 642-1351
-* Website: https://www.shannonabatementinc.com/
 * Mold Remediation Contractor License (SH126) #26-6AUP3-SHMO (exp. 2028-10-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

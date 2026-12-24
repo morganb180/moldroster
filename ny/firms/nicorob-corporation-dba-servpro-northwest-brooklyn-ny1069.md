@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/nicorob-corporation-dba-servpro-north
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1850 Utica Ave, Brooklyn, NY
-* Phone: (718) 522-4400
-* Website: https://www.servpro.com/locations/ny/servpro-of-northwest-brooklyn
 * Google rating: 4.7 from 125 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6L4XZ-SHMO (exp. 2028-01-31)
 

@@ -106,7 +106,6 @@ Licensed firm
 
 1767 Central Park Ave, Yonkers, NY  
 
-🌐 [razaenvironmental.com](https://razaenvironmental.com/)  
 Google rating 5.0 (27 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -152,7 +151,6 @@ Licensed firm
 
 35 E Grassy Sprain Rd, Suite 206, Yonkers, NY  
 
-🌐 [amaenv.com](https://amaenv.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -180,7 +178,6 @@ Licensed firm
 
 151 Sweetfield Cir, Yonkers, NY  
 
-🌐 [breatheeasysolutions.net](http://breatheeasysolutions.net/)  
 Google rating 5.0 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -196,7 +193,6 @@ Licensed firm
 
 20 DeHaven Dr, Apt 1D, Yonkers, NY  
 
-🌐 [blstarcorp.com](https://blstarcorp.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -212,7 +208,6 @@ Licensed firm
 
 941 McLean Ave Suite 387, Yonkers, NY  
 
-🌐 [randrcarpets.com](http://www.randrcarpets.com/)  
 Google rating 4.2 (21 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -252,7 +247,6 @@ Licensed firm
 
 161 Saw Mill River Rd Suite 208, Yonkers, NY  
 
-🌐 [sites.google.com](https://sites.google.com/view/elitehrenovationlanding/home)  
 Google rating 4.7 (61 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -280,7 +274,6 @@ Licensed firm
 
 4 Executive Plaza, Suite 132, Yonkers, NY  
 
-🌐 [hitechcleaningservices.com](https://hitechcleaningservices.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -296,7 +289,6 @@ Licensed firm
 
 812 N Broadway, Yonkers, NY  
 
-🌐 [lhgeneralconstruction.com](http://www.lhgeneralconstruction.com/)  
 Google rating 5.0 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -324,7 +316,6 @@ Licensed firm
 
 430 Nepperhan Ave, Yonkers, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/westchester?cid=LSTL_RBW000202)  
 Google rating 4.8 (60 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -340,7 +331,6 @@ Licensed firm
 
 965 Midland Ave, Yonkers, NY  
 
-🌐 [armorenviro.com](https://armorenviro.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6UOD1-SHMO (exp. 2027-06-30)  

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/trio-construction-limited-liability-c
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 6991 Alamo Downs Pkwy Suite 6991, San Antonio, TX
-* Phone: (210) 455-1330
 * Mold Remediation Company #RCO1547 (exp. 2028-10-09)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0414

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/quality-air-testing-llc-ny1217/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Commack, NY (Suffolk County)
 * Address: 32 Peppermint Rd, Commack, NY
-* Phone: (516) 512-2646
-* Email: sales@qualityairtesting.com
-* Website: https://www.qualityairtesting.com/
 * Mold Assessment Contractor License (SH125) #25-654NY-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

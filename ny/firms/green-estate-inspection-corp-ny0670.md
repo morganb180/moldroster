@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-estate-inspection-corp-ny0670/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 5900 Arlinfton Ave Suite # 16M, Bronx, NY
-* Phone: (718) 207-6322
 * Mold Assessment Contractor License (SH125) #26-6A647-SHMO (exp. 2028-06-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0670

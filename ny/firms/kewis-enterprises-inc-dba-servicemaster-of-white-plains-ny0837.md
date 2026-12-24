@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/kewis-enterprises-inc-dba-servicemast
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Rochelle, NY (Westchester County)
 * Address: 41 Columbus Ave, New Rochelle, NY
-* Phone: (914) 328-8894
-* Website: http://www.servicemasterwhiteplains.com/
 * Google rating: 5.0 from 28 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-636HG-SHMO (exp. 2026-12-31)
 

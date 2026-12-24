@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stock-consulting-llc-dba-stock-enviro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Tinton Falls, NJ (Monmouth County)
 * Address: 2 Hartford Dr, Suite 205, Tinton Falls, NJ
-* Phone: (732) 383-5190
-* Website: http://stockenvironmental.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LU6Q-SHMO (exp. 2027-12-31)
 

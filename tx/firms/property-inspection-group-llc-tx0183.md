@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/property-inspection-group-llc-tx0183/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Rowlett, TX (Dallas County)
 * Address: 8301 Lakeview Pkwy 111-243, Rowlett, TX
-* Phone: (972) 685-1744
 * Mold Assessment Company #ACO1305 (exp. 2028-01-25)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0183

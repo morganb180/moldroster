@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/onyxenviro-ny1078/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Airmont, NY (Rockland County)
 * Address: 35 Regina Rd, Airmont, NY
-* Phone: (845) 244-1545
 * Mold Remediation Contractor License (SH126) #25-65TYY-SHMO (exp. 2027-04-30)
 * Mold Assessment Contractor License (SH125) #25-65O99-SHMO (exp. 2027-04-30)
 

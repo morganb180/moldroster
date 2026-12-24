@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/naturally-green-llc-dba-green-home-so
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brewster, NY (Putnam County)
 * Address: 40 Indian Hill Rd, Brewster, NY
-* Phone: (914) 393-3192
 * Mold Assessment Contractor License (SH125) #26-6ZUGO-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-6ZUG1-SHMO (exp. 2028-03-31)
 

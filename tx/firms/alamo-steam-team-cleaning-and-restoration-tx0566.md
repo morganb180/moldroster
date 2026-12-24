@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/alamo-steam-team-cleaning-and-restora
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 4712 Broom St, San Antonio, TX
-* Phone: (210) 599-9726
-* Website: https://astrestoration.com/service-areas/san-antonio/
 * Google rating: 4.9 from 920 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1739 (exp. 2027-11-11)
 

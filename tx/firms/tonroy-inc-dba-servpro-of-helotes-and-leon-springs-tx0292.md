@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/tonroy-inc-dba-servpro-of-helotes-and
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Comfort, TX (Kendall County)
 * Address: 407 US Hwy 289, Comfort, TX
-* Phone: (830) 995-4102
-* Website: https://www.servpro.com/locations/tx/servpro-of-helotes-and-leon-springs
 * Google rating: 4.9 from 72 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1278 (exp. 2026-11-14)
 

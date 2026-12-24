@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mc-consultants-inc-ny0968/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Carlsbad, CA (San Diego County)
 * Address: 1921 Palomar Oaks Way Suite 102, Carlsbad, CA
-* Phone: (800) 729-0355
-* Email: info@mcconsultants.com
-* Website: https://www.mcconsultants.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HF4S-SHMO (exp. 2027-07-31)
 

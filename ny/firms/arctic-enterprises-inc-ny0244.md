@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/arctic-enterprises-inc-ny0244/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Syracuse, NY (Onondaga County)
 * Address: 7010 Fly Rd Suite 1, East Syracuse, NY
-* Phone: (315) 476-1757
-* Website: http://www.arcticent.com/
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZU8K-SHMO (exp. 2028-04-30)
 

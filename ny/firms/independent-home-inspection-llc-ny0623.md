@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/independent-home-inspection-llc-ny062
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lagrangeville, NY (Dutchess County)
 * Address: 715 Waterbury Hill Rd, Lagrangeville, NY
-* Phone: (845) 677-8805
-* Website: http://www.independentinspect.com/
 * Google rating: 3.9 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-64ED7-SHMO (exp. 2026-12-31)
 

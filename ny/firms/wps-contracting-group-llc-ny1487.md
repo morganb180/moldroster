@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/wps-contracting-group-llc-ny1487/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melville, NY (Suffolk County)
 * Address: 25 Melville Park Rd, Suite 142, Melville, NY
-* Phone: (516) 544-9707
-* Email: info@wpscontractinggroup.com
-* Website: https://www.wpscontractinggroup.com/
 * Google rating: 4.8 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UCSH-SHMO (exp. 2027-07-31)
 

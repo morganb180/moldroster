@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/aca-environmental-services-inc-ny0085
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmsford, NY (Westchester County)
 * Address: One Hayes St, Elmsford, NY
-* Phone: (914) 965-5829
-* Email: info@acaenv.com
-* Website: http://www.acaenv.com/
 * Google rating: 4.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LOKC-SHMO (exp. 2027-12-31)
 

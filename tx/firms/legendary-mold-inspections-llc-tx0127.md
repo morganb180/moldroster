@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/legendary-mold-inspections-llc-tx0127
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Beaumont, TX (Jefferson County)
 * Address: 5610 Old Dowlen Rd, Beaumont, TX
-* Phone: (409) 273-5909
-* Email: gregory@legendaryinspections.com
-* Website: https://www.legendaryinspections.com/
 * Google rating: 4.9 from 175 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1239 (exp. 2028-08-20)
 

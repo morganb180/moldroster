@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/asbestos-control-professional-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newark, NJ (Essex County)
 * Address: 519 Roseville Ave 1A, Newark, NJ
-* Phone: (914) 906-4082
-* Website: https://www.asbestoscontrolprofessional.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HU4Q-SHMO (exp. 2027-09-30)
 

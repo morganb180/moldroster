@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/airborne-inspection-pros-inc-dba-all-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Selden, NY (Suffolk County)
 * Address: 32 Ambassador Ln, Selden, NY
-* Phone: (631) 346-1450
-* Email: rich@allislandmoldinspectors.com
-* Website: https://www.allislandmoldinspectors.com/
 * Google rating: 5.0 from 85 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6LDTY-SHMO (exp. 2027-10-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/ratcliff-recovery-services-llc-tx0448
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 403 International Pkwy Suite 503, Richardson, TX
-* Phone: (972) 803-5708
-* Website: https://ratcliffcompanies.com/ratcliff-recovery-services/
 * Google rating: 5.0 from 17 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1595 (exp. 2027-10-18)
 

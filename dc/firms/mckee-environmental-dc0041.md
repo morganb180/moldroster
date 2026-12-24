@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/mckee-environmental-dc0041/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (757) 971-0441
-* Email: eric@mckee-env.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0041 (goes to McKee Environmental and up to 2 other nearby licensed pros)
 

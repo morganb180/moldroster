@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/marzeg-of-jefferson-county-inc-dba-se
 * Licensed by NYS DOL (New York State Department of Labor)
 * Watertown, NY (Jefferson County)
 * Address: 800 Starbuck Ave Suite B-4, Watertown, NY
-* Phone: (315) 777-8377
-* Website: https://www.servpro.com/locations/ny/servpro-of-jefferson-county
 * Google rating: 4.7 from 47 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IFQ4-SHMO (exp. 2028-01-31)
 

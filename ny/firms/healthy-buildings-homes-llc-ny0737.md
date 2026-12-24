@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/healthy-buildings-homes-llc-ny0737/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Patchogue, NY (Suffolk County)
 * Address: 47 Brightwood St, Patchogue, NY
-* Phone: (631) 774-6502
-* Email: healthybuildingsandhomes@gmail.com
-* Website: http://healthybuildingsandhomes.com/
 * Google rating: 5.0 from 114 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65H15-SHMO (exp. 2027-06-30)
 

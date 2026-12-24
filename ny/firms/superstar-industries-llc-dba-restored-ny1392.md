@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/superstar-industries-llc-dba-restored
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 5 Union Square W Suite 1356, New York, NY
-* Phone: (877) 735-8673
-* Email: info@restorednow.com
-* Website: https://www.restorednow.com/
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65BHF-SHMO (exp. 2027-03-31)
 

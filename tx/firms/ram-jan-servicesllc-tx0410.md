@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/ram-jan-servicesllc-tx0410/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 11601 Pelicano Suite B6, El Paso, TX
-* Phone: (915) 478-4134
 * Google rating: 5.0 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1541 (exp. 2026-11-05)
 

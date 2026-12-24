@@ -112,7 +112,6 @@ Licensed firm
 
 60 Forest Ave, Cortlandt Manor, NY  
 
-🌐 [precision-enviro.com](http://www.precision-enviro.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -128,7 +127,6 @@ Licensed firm
 
 58 Mcgregor Ln, Crompond, NY  
 
-🌐 [assuredpropertysolutions.org](https://assuredpropertysolutions.org/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -145,7 +143,6 @@ Licensed firm
 
 60 Brook St, Croton On Hudson, NY  
 
-🌐 [exclusivelabs.com](http://www.exclusivelabs.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -162,7 +159,6 @@ Licensed firm
 
 500 Mamaroneck Ave Suite 320, Harrison, NY  
 
-🌐 [redocs.com](https://www.redocs.com/)  
 Google rating 4.3 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -178,7 +174,6 @@ Licensed firm
 
 342 Orchard Rd, Jefferson Valley, NY  
 
-🌐 [greenearthenvironmentalconsultantllc.com](https://www.greenearthenvironmentalconsultantllc.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -236,7 +231,6 @@ Licensed firm
 
 1680 Mogul Dr, Mohegan Lake, NY  
 
-🌐 [longsgcs.net](http://www.longsgcs.net/)  
 Google rating 5.0 (403 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -265,7 +259,6 @@ Licensed firm
 
 239 Lexington Ave, Mount Kisco, NY  
 
-🌐 [apachelegendgroup.com](https://www.apachelegendgroup.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -282,7 +275,6 @@ Licensed firm
 
 333 Lexington Ave, Mount Kisco, NY  
 
-🌐 [enviromain.com](http://enviromain.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -361,7 +353,6 @@ Licensed firm
 
 51 Highland Ave, New Rochelle, NY  
 
-🌐 [procyonrestoration.net](https://procyonrestoration.net/)  
 Google rating 4.6 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -391,7 +382,6 @@ Licensed firm
 
 22 Revolutionary Rd, Ossining, NY  
 
-🌐 [moldtecllc.com](https://www.moldtecllc.com/)  
 Google rating 5.0 (133 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -432,7 +422,6 @@ Licensed firm
 
 141 Summerfield St, Scarsdale, NY  
 
-🌐 [moldmdsolutions.com](https://moldmdsolutions.com/)  
 Google rating 5.0 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -449,7 +438,6 @@ Licensed firm
 
 15 Lincoln Ave, Somers, NY  
 
-🌐 [askbnf.com](https://www.askbnf.com/westchester-county-ny)  
 Google rating 5.0 (105 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -466,7 +454,6 @@ Licensed firm
 
 223 N Salem Rd, Waccabuc, NY  
 
-🌐 [chriscraftsman.com](http://www.chriscraftsman.com/)  
 Google rating 4.9 (81 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -519,7 +506,6 @@ Licensed firm
 
 1025 Westchester Ave Suite 108, White Plains, NY  
 
-🌐 [nicheanalysisinc.com](http://nicheanalysisinc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -547,7 +533,6 @@ Licensed firm
 
 337 Church St, White Plains, NY  
 
-🌐 [vikingenvironmentalny.com](http://vikingenvironmentalny.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6SDC5-SHMO (exp. 2028-02-29)  
@@ -640,7 +625,6 @@ Licensed firm
 
 1767 Central Park Ave, Yonkers, NY  
 
-🌐 [razaenvironmental.com](https://razaenvironmental.com/)  
 Google rating 5.0 (27 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -681,7 +665,6 @@ Licensed firm
 
 170 Loder Rd, Yorktown Heights, NY  
 
-🌐 [geoenv.us](https://www.geoenv.us/)  
 Google rating 5.0 (38 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -697,7 +680,6 @@ Licensed firm
 
 349 Columbine Ct, Yorktown Heights, NY  
 
-🌐 [hudsonmold.com](http://www.hudsonmold.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -713,7 +695,6 @@ Licensed firm
 
 225 Underhill Ave, Yorktown Heights, NY  
 
-🌐 [najoconsulting.com](https://najoconsulting.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -729,7 +710,6 @@ Licensed firm
 
 2020 Maple Hill St Unit 373, Yorktown Heights, NY  
 
-🌐 [sites.google.com](https://sites.google.com/view/stonehomeinspections/home)  
 Google rating 5.0 (1,269 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -773,7 +753,6 @@ Licensed firm
 
 One Hayes St, Elmsford, NY
 
-🌐 [acaenv.com](http://www.acaenv.com/)  
 Google rating 4.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -789,7 +768,6 @@ Licensed firm
 
 200 Clearbrook Rd Suite 134, Elmsford, NY  
 
-🌐 [crystalbluecleaning.com](https://crystalbluecleaning.com/)  
 Google rating 4.7 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -805,7 +783,6 @@ Licensed firm
 
 7 N Lawn Ave, Elmsford, NY  
 
-🌐 [servicemasterrestore.com](https://servicemasterrestore.com/servicemaster-restoration-by-marano)  
 Google rating 4.6 (47 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -821,7 +798,6 @@ Licensed firm
 
 11 Clearbrook Rd, Elmsford, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-tarrytown-elmsford)  
 Google rating 4.9 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -849,7 +825,6 @@ Licensed firm
 
 111 Calvert St, Harrison, NY  
 
-🌐 [eabllc.org](https://www.eabllc.org/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6TQYG-SHMO (exp. 2027-05-31)  
@@ -891,7 +866,6 @@ Licensed firm
 
 171 Brady Ave, Hawthorne, NY  
 
-🌐 [restorationoperators.com](https://restorationoperators.com/)  
 Google rating 4.8 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -907,7 +881,6 @@ Licensed firm
 
 7 W Cross St #7B, Hawthorne, NY  
 
-🌐 [unitedrestoration.com](http://unitedrestoration.com/)  
 Google rating 5.0 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -923,7 +896,6 @@ Licensed firm
 
 13 Edgewood Dr, Katonah, NY  
 
-🌐 [nymoldsolution.com](https://nymoldsolution.com/)  
 Google rating 5.0 (50 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -951,7 +923,6 @@ Licensed firm
 
 40W Sandford Blvd, Mount Vernon, NY  
 
-🌐 [kleenuprestoration.com](https://kleenuprestoration.com/contact/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -967,7 +938,6 @@ Licensed firm
 
 501 N McQuesten Pkwy, Mt Vernon NY 1055, Mount Vernon, NY  
 
-🌐 [magnadrycleaningandrestoration.com](https://www.magnadrycleaningandrestoration.com/)  
 Google rating 4.9 (94 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -983,7 +953,6 @@ Licensed firm
 
 122 E Third St, Mount Vernon, NY  
 
-🌐 [nscabatementservices.com](http://nscabatementservices.com/)  
 Google rating 3.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1011,7 +980,6 @@ Licensed firm
 
 41 Columbus Ave, New Rochelle, NY  
 
-🌐 [servicemasterwhiteplains.com](http://www.servicemasterwhiteplains.com/)  
 Google rating 5.0 (28 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1027,7 +995,6 @@ Licensed firm
 
 34 First St, New Rochelle, NY  
 
-🌐 [westfairrestoration.com](http://www.westfairrestoration.com/)  
 Google rating 5.0 (96 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1043,7 +1010,6 @@ Licensed firm
 
 20 Burling Ln Floor 4 Office 3, New Rochelle, NY  
 
-🌐 [ifloodedrestoration.com](https://ifloodedrestoration.com/locations/ny/water-damage-restoration-westchester/)  
 Google rating 5.0 (35 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1071,7 +1037,6 @@ Licensed firm
 
 11 Hilltop Dr, North Salem, NY  
 
-🌐 [qccwaterdamage.com](https://qccwaterdamage.com/)  
 Google rating 5.0 (78 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1087,7 +1052,6 @@ Licensed firm
 
 75 Virginia Rd Belfor, North White Plains, NY  
 
-🌐 [belfor.com](https://www.belfor.com/us/en/locations/)  
 Google rating 3.4 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1103,7 +1067,6 @@ Licensed firm
 
 2 Sherman Pl, Ossining, NY  
 
-🌐 [sensible1.com](http://www.sensible1.com/)  
 Google rating 4.7 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1155,7 +1118,6 @@ Licensed firm
 
 320 Boston Post Rd, Port Chester, NY  
 
-🌐 [stanleysteemer.com](https://www.stanleysteemer.com/locations/NY/Yonkers/604)  
 Google rating 4.8 (2,804 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1171,7 +1133,6 @@ Licensed firm
 
 109 S Regent St, Port Chester, NY  
 
-🌐 [newcrystalrestoration.com](http://newcrystalrestoration.com/)  
 Google rating 4.9 (157 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1187,7 +1148,6 @@ Licensed firm
 
 2795 Westchester Ave, Purchase, NY  
 
-🌐 [franchisecontractors.com](https://franchisecontractors.com/contact/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-638TI-SHMO (exp. 2028-09-30)  
@@ -1202,7 +1162,6 @@ Licensed firm
 
 119 Montgomery Ave, Scarsdale, NY  
 
-🌐 [whitemgmt.com](http://whitemgmt.com/)  
 Google rating 3.5 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1218,7 +1177,6 @@ Licensed firm
 
 7 Intervale St, White Plains, NY  
 
-🌐 [bowermanrestoration.com](https://bowermanrestoration.com/)  
 Google rating 4.9 (271 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1246,7 +1204,6 @@ Licensed firm
 
 63 Chatterton Ave #2, White Plains, NY  
 
-🌐 [lifeaircare.com](https://www.lifeaircare.com/)  
 Google rating 4.9 (148 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1262,7 +1219,6 @@ Licensed firm
 
 63 Chatterton Ave Apt 2, White Plains, NY  
 
-🌐 [moldaircare.com](http://www.moldaircare.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1293,7 +1249,6 @@ Licensed firm
 
 35 E Grassy Sprain Rd, Suite 206, Yonkers, NY  
 
-🌐 [amaenv.com](https://amaenv.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1321,7 +1276,6 @@ Licensed firm
 
 151 Sweetfield Cir, Yonkers, NY  
 
-🌐 [breatheeasysolutions.net](http://breatheeasysolutions.net/)  
 Google rating 5.0 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1337,7 +1291,6 @@ Licensed firm
 
 20 DeHaven Dr, Apt 1D, Yonkers, NY  
 
-🌐 [blstarcorp.com](https://blstarcorp.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1353,7 +1306,6 @@ Licensed firm
 
 941 McLean Ave Suite 387, Yonkers, NY  
 
-🌐 [randrcarpets.com](http://www.randrcarpets.com/)  
 Google rating 4.2 (21 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1393,7 +1345,6 @@ Licensed firm
 
 161 Saw Mill River Rd Suite 208, Yonkers, NY  
 
-🌐 [sites.google.com](https://sites.google.com/view/elitehrenovationlanding/home)  
 Google rating 4.7 (61 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1421,7 +1372,6 @@ Licensed firm
 
 4 Executive Plaza, Suite 132, Yonkers, NY  
 
-🌐 [hitechcleaningservices.com](https://hitechcleaningservices.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1437,7 +1387,6 @@ Licensed firm
 
 812 N Broadway, Yonkers, NY  
 
-🌐 [lhgeneralconstruction.com](http://www.lhgeneralconstruction.com/)  
 Google rating 5.0 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1465,7 +1414,6 @@ Licensed firm
 
 430 Nepperhan Ave, Yonkers, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/westchester?cid=LSTL_RBW000202)  
 Google rating 4.8 (60 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1481,7 +1429,6 @@ Licensed firm
 
 965 Midland Ave, Yonkers, NY  
 
-🌐 [armorenviro.com](https://armorenviro.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6UOD1-SHMO (exp. 2027-06-30)  

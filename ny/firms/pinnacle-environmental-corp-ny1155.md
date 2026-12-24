@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/pinnacle-environmental-corp-ny1155/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Carlstadt, NJ (Bergen County)
 * Address: 200 Broad St, Carlstadt, NJ
-* Phone: (201) 939-6565
-* Email: info@pinenv.com
-* Website: https://pinenv.com/
 * Google rating: 4.8 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LJCI-SHMO (exp. 2027-10-31)
 

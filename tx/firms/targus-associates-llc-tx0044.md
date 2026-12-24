@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/targus-associates-llc-tx0044/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Dallas County)
 * Address: 3333 Earhart Dr Suite 210, Carrollton, TX
-* Phone: (972) 247-7229
-* Email: info@targusassociates.com
-* Website: https://www.targusassociates.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1041 (exp. 2028-03-16)
 

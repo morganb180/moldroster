@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/stc-environmental-services-inc-tx0019
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 7410 John Smith Dr Suite 208, San Antonio, TX
-* Phone: (210) 696-6288
-* Email: info@stces.com
-* Website: https://www.stces.com/
 * Google rating: 4.3 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0160 (exp. 2027-03-08)
 

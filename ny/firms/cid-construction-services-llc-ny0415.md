@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/cid-construction-services-llc-ny0415/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lodi, NJ (Bergen County)
 * Address: 300-2 State Rte 17 S, Suite 3, Lodi, NJ
-* Phone: (973) 685-9791
-* Website: http://www.cidbuilds.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6498C-SHMO (exp. 2027-03-31)
 

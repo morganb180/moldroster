@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/beaver-dam-water-restoration-llc-tx05
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Hutto, TX (Williamson County)
 * Address: 3333 County Rd 119 Suite 96, Hutto, TX
-* Phone: (512) 743-4922
-* Email: office@beaverdamwr.com
-* Website: https://www.beaverdamwr.com/
 * Google rating: 4.8 from 33 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1709 (exp. 2027-07-22)
 * Mold Remediation Company #RCO1710 (exp. 2027-07-29)

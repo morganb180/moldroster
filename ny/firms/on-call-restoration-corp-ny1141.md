@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/on-call-restoration-corp-ny1141/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oakdale, NY (Suffolk County)
 * Address: 13 Race Pl, Oakdale, NY
-* Phone: (516) 888-0108
-* Website: http://oncallrestoration.net/
 * Google rating: 4.8 from 50 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64T4N-SHMO (exp. 2027-01-31)
 

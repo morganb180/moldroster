@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/preferred-home-inspections-inc-tx0063
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Spring, TX (Montgomery County)
 * Address: 26406 Pine Canyon Dr, Spring, TX
-* Phone: (713) 249-8581
-* Website: http://www.preferredhomeservices.expert/
 * Google rating: 4.6 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1094 (exp. 2027-03-20)
 

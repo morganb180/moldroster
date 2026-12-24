@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/wardour-restoration-inc-dba-rainbow-i
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 190 Gruner Rd, Buffalo, NY
-* Phone: (716) 874-4919
-* Website: https://rainbowrestores.com/buffalo?cid=LSTL_RBW000202
 * Google rating: 4.2 from 41 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6387E-SHMO (exp. 2028-09-30)
 

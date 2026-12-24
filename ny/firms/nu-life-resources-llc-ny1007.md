@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nu-life-resources-llc-ny1007/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Argyle, NY (Washington County)
 * Address: 45 Callaway Rd, Argyle, NY
-* Phone: (518) 854-9444
 * Mold Remediation Contractor License (SH126) #25-6s9uh-shmo (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #25-6s96l-shmo (exp. 2028-01-31)
 

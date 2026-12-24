@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/gtm-contracting-inc-dba-hi-tech-envir
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 480 Kings Hwy, Brooklyn, NY
-* Phone: (347) 462-9698
-* Email: info@hitechnyc.com
-* Website: https://hitechnyc.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S6NU-SHMO (exp. 2028-03-31)
 

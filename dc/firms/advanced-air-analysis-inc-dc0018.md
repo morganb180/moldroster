@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/advanced-air-analysis-inc-dc0018/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (443) 865-0618
-* Email: leonf@aaanalysis.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0018 (goes to Advanced Air Analysis, Inc. and up to 2 other nearby licensed pros)
 

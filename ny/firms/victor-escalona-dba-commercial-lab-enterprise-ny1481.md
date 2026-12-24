@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/victor-escalona-dba-commercial-lab-en
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 270 Swinton Ave, Bronx, NY
-* Phone: (718) 792-2832
 * Mold Assessment Contractor License (SH125) #24-63ISO-SHMO (exp. 2026-11-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1481

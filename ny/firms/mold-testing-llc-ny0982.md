@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-testing-llc-ny0982/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hillsdale, NY (Columbia County)
 * Address: 26 Whitman Pl, Hillsdale, NY
-* Phone: (201) 522-3204
-* Website: https://moldtestingllc.com/
 * Google rating: 5.0 from 57 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z1FC-SHMO (exp. 2028-03-31)
 

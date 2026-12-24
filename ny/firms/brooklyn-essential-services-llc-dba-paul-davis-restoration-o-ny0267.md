@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/brooklyn-essential-services-llc-dba-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 4601C 1st Ave, Brooklyn, NY
-* Phone: (650) 387-3158
-* Website: https://brooklynwest.pauldavis.com/
 * Google rating: 4.9 from 42 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-67HXV-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #25-67TBV-SHMO (exp. 2027-12-31)

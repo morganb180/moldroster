@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/national-flood-and-fire-network-tx054
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Sandy, UT
 * Address: 8682 S Sandy Pkwy, Sandy, UT
-* Phone: (801) 792-2071
-* Website: https://www.nationalfloodandfire.net/home-ut
 * Google rating: 4.3 from 147 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1720 (exp. 2027-08-28)
 

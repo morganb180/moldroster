@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/l-p-scientific-consulting-llc-tx0042/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 13291 Montana Ave, El Paso, TX
-* Phone: (915) 838-1188
-* Email: rparra@lpscientific.com
-* Website: https://www.lpscientific.com/
 * Google rating: 4.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1031 (exp. 2027-06-25)
 

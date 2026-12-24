@@ -55,7 +55,6 @@ Licensed firm
 
 449 E Main St, Middletown, NY  
 
-🌐 [lightspeedrestoration.com](https://lightspeedrestoration.com/orange-county-ny/)  
 Google rating 5.0 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/milro-services-inc-ny0870/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Freeport, NY (Nassau County)
 * Address: 41 Hanse Ave, Freeport, NY
-* Phone: (800) 464-1408
-* Email: staff@milro.com
-* Website: https://www.milro.com/
 * Google rating: 4.8 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LVD1-SHMO (exp. 2027-12-31)
 

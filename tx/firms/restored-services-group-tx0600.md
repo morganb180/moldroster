@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/restored-services-group-tx0600/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Port Neches, TX (Jefferson County)
 * Address: 1406 Magnolia Ave, Port Neches, TX
-* Phone: (409) 853-1455
 * Mold Remediation Company #RCO1774 (exp. 2028-03-11)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0600 (goes to Restored Services Group and up to 2 other nearby licensed pros)

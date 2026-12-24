@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/honesty-environmental-services-inc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 14420 W Sylvanfield Dr Suite 200, Houston, TX
-* Phone: (713) 856-5354
-* Email: info@honestyenvironmental.com
-* Website: http://www.honestyenvironmental.com/
 * Google rating: 4.7 from 19 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0132 (exp. 2028-01-12)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/esg-inc-ny0502/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Whitestone, NY (Queens County)
 * Address: 11-01 154th St, Whitestone, NY
-* Phone: (718) 728-0369
 * Google rating: 4.5 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6LSAU-SHMO (exp. 2027-12-31)
 

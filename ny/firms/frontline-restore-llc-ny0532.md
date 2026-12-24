@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/frontline-restore-llc-ny0532/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lindenhurst, NY (Suffolk County)
 * Address: 215 W Hoffman Ave, Lindenhurst, NY
-* Phone: (631) 557-7700
-* Email: mcompitello@frontlinerestore.com
-* Website: https://frontlinerestore.com/
 * Google rating: 5.0 from 39 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65IOG-SHMO (exp. 2027-05-31)
 

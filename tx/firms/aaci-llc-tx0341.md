@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/aaci-llc-tx0341/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Spring, TX (Montgomery County)
 * Address: 26310 Oak Ridge Dr Suite 36, Spring, TX
-* Phone: (832) 347-3551
-* Email: bill@aaci.us
-* Website: https://www.aaci.us/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1403 (exp. 2027-11-13)
 

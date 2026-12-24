@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-island-cleaning-corp-ny0108/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Medford, NY (Suffolk County)
 * Address: 950-7 Old Medford Ave, Medford, NY
-* Phone: (631) 698-6250
-* Website: http://allislandcleaning.com/
 * Google rating: 4.0 from 18 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AHEZ-SHMO (exp. 2028-06-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/john-betlem-heating-cooling-inc-ny089
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 806 Linden Ave, Rochester, NY
-* Phone: (585) 271-8888
-* Email: kathyb@johnbetlem.com
-* Website: https://www.johnbetlem.com/
 * Google rating: 4.9 from 3625 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63U3S-SHMO (exp. 2026-11-30)
 * Mold Assessment Contractor License (SH125) #24-63U34-SHMO (exp. 2026-11-30)

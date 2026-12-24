@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hillview-station-inc-ny0555/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 380 E18th St 4U, Brooklyn, NY
-* Phone: (718) 669-2210
-* Email: info@hillviewstationinc.com
-* Website: https://www.hillviewstationinc.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6II7I-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #25-6II7U-SHMO (exp. 2027-11-30)

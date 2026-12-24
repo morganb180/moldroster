@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/dallas-fort-worth-international-airpo
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: PO Box 619428 Annex A Environmental, Dallas, TX
-* Phone: (972) 973-5682
-* Email: boardsecretary@dfwairport.com
-* Website: https://www.dfwairport.com/
 * Google rating: 4.1 from 63920 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1127 (exp. 2027-10-02)
 

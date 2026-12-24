@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/dwyer-restoration-inc-tx0637/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Converse, TX (Bexar County)
 * Address: 9746 Green Rd, Converse, TX
-* Phone: (210) 371-5843
-* Email: info@dwyerrestoration.com
-* Website: https://dwyerrestoration.com/
 * Google rating: 4.9 from 126 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1811 (exp. 2028-07-06)
 

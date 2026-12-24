@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/a-e-services-llc-tx0570/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Princeton, TX (Collin County)
 * Address: 10850 County Rd 442, Princeton, TX
-* Phone: (214) 801-0694
 * Mold Remediation Company #RCO1743 (exp. 2027-12-04)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0570

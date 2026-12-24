@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/asap-environmental-consultants-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 740 E 243rd St Apt 2F, Bronx, NY
-* Phone: (646) 389-3361
-* Email: info@asapenv.com
-* Website: https://asapenv.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69SH3-SHMO (exp. 2028-08-31)
 * Mold Assessment Contractor License (SH125) #24-6355R-SHMO (exp. 2026-12-31)

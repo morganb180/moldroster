@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/big-thicket-ventures-llc-dba-premier-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Millsap, TX (Parker County)
 * Address: 6650 Dobbs Valley Rd, Millsap, TX
-* Phone: (409) 893-0176
 * Mold Remediation Company #RCO1515 (exp. 2028-04-12)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0395

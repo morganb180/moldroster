@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/eric-thomas-dba-property-maintenance-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mount Morris, NY (Livingston County)
 * Address: 10 Pine Cir, Mount Morris, NY
-* Phone: (585) 905-4826
 * Mold Assessment Contractor License (SH125) #26-6ZZFY-SHMO (exp. 2028-04-30)
 * Mold Remediation Contractor License (SH126) #26-6ZZFB-SHMO (exp. 2028-04-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/first-responders-cleaning-and-restora
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 1137 Locust Ave, Bohemia, NY
-* Phone: (631) 615-1330
-* Email: pcofbohemia@puroclean.com
-* Website: https://www.puroclean.com/bohemia-ny/
 * Google rating: 5.0 from 84 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AA3Z-SHMO (exp. 2028-07-31)
 

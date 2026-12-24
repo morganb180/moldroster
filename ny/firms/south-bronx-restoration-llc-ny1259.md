@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/south-bronx-restoration-llc-ny1259/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oyster Bay, NY (Nassau County)
 * Address: 9 W Oak Hill Dr, Oyster Bay, NY
-* Phone: (516) 384-9967
 * Mold Assessment Contractor License (SH125) #26-63SY7-SHMO (exp. 2028-09-30)
 * Mold Remediation Contractor License (SH126) #26-63SYH-SHMO (exp. 2028-09-30)
 

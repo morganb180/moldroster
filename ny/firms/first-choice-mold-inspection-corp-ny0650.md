@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/first-choice-mold-inspection-corp-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Great Neck, NY (Nassau County)
 * Address: 185 Great Neck Rd 40G, Great Neck, NY
-* Phone: (516) 620-9195
-* Email: info@firstchoicemoldinspection.com
-* Website: https://firstchoicemoldinspection.com/locations/new-york/long-island/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-9YYFD-SHMO (exp. 2028-09-30)
 

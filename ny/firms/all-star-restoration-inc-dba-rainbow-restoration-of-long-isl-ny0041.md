@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-star-restoration-inc-dba-rainbow-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Holbrook, NY (Suffolk County)
 * Address: 4835 Vets Memorial Hwy, Unit B, Holbrook, NY
-* Phone: (631) 563-7860
-* Website: https://rainbowrestores.com/long-island?cid=LSTL_RBW000202
 * Google rating: 4.9 from 67 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AZZY-SHMO (exp. 2028-07-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/diligent-environmental-llc-ny0310/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Northport, NY (Suffolk County)
 * Address: 18 Adrian St, East Northport, NY
-* Phone: (516) 965-3731
 * Mold Remediation Contractor License (SH126) #25-6HSSU-SHMO (exp. 2027-09-30)
 * Mold Assessment Contractor License (SH125) #25-6HSSS-SHMO (exp. 2027-09-30)
 

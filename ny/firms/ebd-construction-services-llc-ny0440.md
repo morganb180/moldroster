@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/ebd-construction-services-llc-ny0440/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lackawanna, NY (Erie County)
 * Address: 400 Ingham Ave, Lackawanna, NY
-* Phone: (716) 685-4588
 * Mold Remediation Contractor License (SH126) #26-66UTS-SHMO (exp. 2028-04-30)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0440 (goes to Ebd Construction Services, LLC and up to 2 other nearby licensed pros)

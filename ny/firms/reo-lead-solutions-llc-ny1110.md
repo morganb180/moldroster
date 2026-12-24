@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/reo-lead-solutions-llc-ny1110/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 2701 Webb Ave St6, Bronx, NY
-* Phone: (347) 607-4315
-* Email: info@reoleadsolutions.com
-* Website: http://www.reoleadsolutions.com/
 * Google rating: 4.9 from 94 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZVXE-SHMO (exp. 2028-03-31)
 

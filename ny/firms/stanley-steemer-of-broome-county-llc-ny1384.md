@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stanley-steemer-of-broome-county-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Vestal, NY (Broome County)
 * Address: 2325 Owego Rd, Vestal, NY
-* Phone: (607) 786-6429
-* Website: https://www.stanleysteemer.com/locations/NY/Binghamton/2000024
 * Google rating: 4.8 from 387 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LCFY-SHMO (exp. 2027-12-31)
 

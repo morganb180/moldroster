@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/amx-environmental-services-inc-tx0357
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 8701 Gulf Fwy, Houston, TX
-* Phone: (713) 378-9911
-* Email: kgray@amxenvironmental.com
-* Website: http://www.amxenvironmental.com/
 * Google rating: 4.7 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1439 (exp. 2028-11-17)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/operation-restoration-ny-llc-dba-oper
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mt Vernon, NY (Westchester County)
 * Address: 332 Locust St Suite 4, Mt Vernon, NY
-* Phone: (914) 557-7276
 * Mold Remediation Contractor License (SH126) #25-65KX4-SHMO (exp. 2027-04-30)
 * Mold Assessment Contractor License (SH125) #25-65KXS-SHMO (exp. 2027-04-30)
 

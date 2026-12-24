@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-environmental-systems-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 368 Richardson St, Brooklyn, NY
-* Phone: (718) 302-3500
-* Website: http://nyes.biz/
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZLRF-SHMO (exp. 2028-03-31)
 

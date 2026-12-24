@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/accredited-lead-inspection-inc-ny0030
 * Licensed by NYS DOL (New York State Department of Labor)
 * Port Washington, NY (Nassau County)
 * Address: 156 Shore Rd, Port Washington, NY
-* Phone: (516) 944-5323
-* Email: info@epafirm.com
-* Website: https://epafirm.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SBCJ-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-6SBCY-SHMO (exp. 2028-01-31)

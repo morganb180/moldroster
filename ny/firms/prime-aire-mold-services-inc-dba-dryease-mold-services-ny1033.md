@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/prime-aire-mold-services-inc-dba-drye
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 185 Clymer St, Suite 210, Brooklyn, NY
-* Phone: (877) 215-8399
 * Mold Assessment Contractor License (SH125) #26-6AY5I-SHMO (exp. 2028-05-31)
 * Mold Remediation Contractor License (SH126) #26-6AXK6-SHMO (exp. 2028-05-31)
 

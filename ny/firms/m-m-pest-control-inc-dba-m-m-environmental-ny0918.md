@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/m-m-pest-control-inc-dba-m-m-environm
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 39-27 29th St Suite 2, Long Island City, NY
-* Phone: (212) 219-8218
-* Website: http://www.mandmenvironmental.com/
 * Google rating: 3.4 from 51 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXB1-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-6ZXY1-SHMO (exp. 2028-03-31)

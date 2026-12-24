@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/detail-associates-inc-ny0309/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Englewood Cliffs, NJ (Bergen County)
 * Address: 560 Sylvan Ave Suite 3065, Englewood Cliffs, NJ
-* Phone: (201) 569-6708
-* Website: http://daienviro.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-637XE-SHMO (exp. 2027-01-31)
 

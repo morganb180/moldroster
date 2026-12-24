@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/restoration-pros-ny-inc-ny1119/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Islip Terrace, NY (Suffolk County)
 * Address: 176 Valley Stream St, Islip Terrace, NY
-* Phone: (631) 478-3672
-* Website: https://restorationprosny.com/
 * Google rating: 4.9 from 68 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63VT4-SHMO (exp. 2028-08-31)
 

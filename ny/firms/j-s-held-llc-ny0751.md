@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/j-s-held-llc-ny0751/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jericho, NY (Nassau County)
 * Address: 50 Jericho Quadrangle, Suite 117, Jericho, NY
-* Phone: (516) 621-2900
-* Website: https://jsheld.com/
 * Google rating: 3.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IARF-SHMO (exp. 2027-12-31)
 

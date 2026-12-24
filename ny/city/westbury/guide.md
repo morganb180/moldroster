@@ -51,7 +51,6 @@ Licensed firm
 
 160 Hicks St, Westbury, NY  
 
-🌐 [allcityrestoration.com](http://allcityrestoration.com/)  
 Google rating 4.7 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/anderson-contracting-company-of-long-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Garden City, NY (Nassau County)
 * Address: 46 Pell Ter, Garden City, NY
-* Phone: (516) 747-5443
-* Website: https://www.andersoncontractingco.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6L7OS-SHMO (exp. 2028-03-31)
 

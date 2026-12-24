@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sunstream-corporation-ny1454/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 6 Spring Forest Ave, Binghamton, NY
-* Phone: (607) 724-4400
-* Email: applications@sunstreamny.com
-* Website: https://www.sunstreamny.com/
 * Google rating: 4.6 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UOPU-SHMO (exp. 2027-10-31)
 

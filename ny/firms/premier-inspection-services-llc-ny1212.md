@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/premier-inspection-services-llc-ny121
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glenmont, NY (Albany County)
 * Address: 41 Windham Hi, Glenmont, NY
-* Phone: (518) 915-3378
-* Email: premierinspect1@gmail.com
-* Website: http://premier-inspection.com/
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZRHX-SHMO (exp. 2028-03-31)
 

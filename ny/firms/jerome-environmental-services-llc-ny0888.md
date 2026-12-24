@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/jerome-environmental-services-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 2800 Webster Ave, Bronx, NY
-* Phone: (718) 220-3350
-* Email: info@jesllc.com
-* Website: https://jesllc.com/
 * Google rating: 3.3 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63YCI-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-6A4QF-SHMO (exp. 2028-06-30)

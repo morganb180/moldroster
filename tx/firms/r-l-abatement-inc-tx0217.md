@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/r-l-abatement-inc-tx0217/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Weslaco, TX (Hidalgo County)
 * Address: PO Box 332, Weslaco, TX
-* Phone: (956) 968-2265
 * Mold Remediation Company #RCO0145 (exp. 2027-03-11)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0217 (goes to R L Abatement Inc and up to 2 other nearby licensed pros)

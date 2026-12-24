@@ -68,7 +68,6 @@ Licensed firm
 
 32 Long Meadow Dr, New City, NY  
 
-🌐 [abetheinspector.com](https://abetheinspector.com/)  
 Google rating 5.0 (840 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 216 Congers Rd #205, New City, NY  
 
-🌐 [envirotechmold.com](https://www.envirotechmold.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

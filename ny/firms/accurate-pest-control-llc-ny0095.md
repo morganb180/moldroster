@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/accurate-pest-control-llc-ny0095/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 1161 Curry Rd, Schenectady, NY
-* Phone: (518) 374-0357
-* Email: services@accuratepestcontrolny.com
-* Website: http://accuratepestcontrolny.com/
 * Google rating: 4.9 from 188 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6sxbd-shmo (exp. 2028-03-31)
 

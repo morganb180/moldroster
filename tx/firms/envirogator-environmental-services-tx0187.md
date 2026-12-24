@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/envirogator-environmental-services-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Texarkana, TX (Bowie County)
 * Address: 521 Redwater Rd, Texarkana, TX
-* Phone: (903) 701-1964
-* Email: info@envirogator.com
-* Website: https://envirogator.com/
 * Mold Assessment Company #ACO1309 (exp. 2028-03-23)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

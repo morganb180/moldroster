@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/barros-construction-corp-ny0126/
 * Licensed by NYS DOL (New York State Department of Labor)
 * South Richmond Hill, NY (Queens County)
 * Address: 107-22 117 St #1 Floor, South Richmond Hill, NY
-* Phone: (646) 996-7282
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S78A-SHMO (exp. 2028-03-31)
 

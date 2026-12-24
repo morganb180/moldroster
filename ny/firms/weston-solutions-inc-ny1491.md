@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/weston-solutions-inc-ny1491/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Edison, NJ (Middlesex County)
 * Address: 342 Raritan Center Pkwy, Edison, NJ
-* Phone: (732) 417-5800
-* Email: smallbusiness@westonsolutions.com
-* Website: https://www.westonsolutions.com/
 * Mold Assessment Contractor License (SH125) #26-6ACU1-SHMO (exp. 2028-04-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

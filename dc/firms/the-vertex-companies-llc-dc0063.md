@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/the-vertex-companies-llc-dc0063/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 377-8057
-* Email: arendelman@vertexeng.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0063 (goes to The Vertex Companies, LLC and up to 2 other nearby licensed pros)
 

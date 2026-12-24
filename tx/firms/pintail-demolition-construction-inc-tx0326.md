@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/pintail-demolition-construction-inc-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 18618 Fern St, Cypress, TX
-* Phone: (832) 585-9594
 * Mold Remediation Company #RCO1365 (exp. 2026-11-26)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0326

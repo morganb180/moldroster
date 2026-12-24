@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-water-remediation-corp-ny0817/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1661 E 12th St, Brooklyn, NY
-* Phone: (212) 432-5803
 * Mold Remediation Contractor License (SH126) #26-6A4P4-SHMO (exp. 2028-07-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0817 (goes to Mold Water Remediation Corp and up to 2 other nearby licensed pros)

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/triangle-legacy-enterprise-llc-dc0124
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 523-9419
-* Email: trianglelegacy@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0124 (goes to Triangle Legacy Enterprise LLC and up to 2 other nearby licensed pros)
 

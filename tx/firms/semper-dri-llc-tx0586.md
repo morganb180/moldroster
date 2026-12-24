@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/semper-dri-llc-tx0586/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Leander, TX (Williamson County)
 * Address: 777 County Rd 270 Unit 102, Leander, TX
-* Phone: (737) 222-7337
 * Mold Remediation Company #RCO1760 (exp. 2028-02-03)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0586

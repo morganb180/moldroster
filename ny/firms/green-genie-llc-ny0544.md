@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-genie-llc-ny0544/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Tonawanda, NY (Erie County)
 * Address: 594 Sheridan Dr, Tonawanda, NY
-* Phone: (716) 466-6653
-* Email: mike@greengeniewny.com
-* Website: http://www.greengeniewny.com/
 * Google rating: 4.9 from 243 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZTB4-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-6IECP-SHMO (exp. 2028-01-31)

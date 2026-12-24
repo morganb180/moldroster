@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/jsg-biocleanse-services-llc-tx0504/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Hutto, TX (Williamson County)
 * Address: 118 Campos Dr, Hutto, TX
-* Phone: (512) 661-4754
-* Email: jsgbiocleanse@gmail.com
-* Website: https://jsgbiocleanse.com/
 * Google rating: 5.0 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1676 (exp. 2027-02-04)
 

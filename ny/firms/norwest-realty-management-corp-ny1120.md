@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/norwest-realty-management-corp-ny1120
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 35 E Grassy Sprain Rd Suite 200, Yonkers, NY
-* Phone: (718) 515-0311
 * Google rating: 1.6 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-643ST-SHMO (exp. 2027-02-28)
 * Mold Remediation Contractor License (SH126) #25-643I3-SHMO (exp. 2027-02-28)

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/point-alliance-solutions-llc-tx0082/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Spring, TX (Harris County)
 * Address: 22720 Lain Rd, Spring, TX
-* Phone: (832) 953-2899
-* Website: http://www.pointalliancesolutions.com/contactus.html
 * Mold Assessment Company #ACO1146 (exp. 2027-05-07)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

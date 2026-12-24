@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/empire-control-abatement-inc-ny0697/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plainview, NY (Nassau County)
 * Address: 206 Terminal Dr, Plainview, NY
-* Phone: (718) 961-9404
 * Google rating: 4.4 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AUG4-SHMO (exp. 2028-06-30)
 

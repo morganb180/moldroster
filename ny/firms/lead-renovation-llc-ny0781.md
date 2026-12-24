@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/lead-renovation-llc-ny0781/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 241 Sheraden Ave, Staten Island, NY
-* Phone: (718) 938-2867
 * Mold Remediation Contractor License (SH126) #25-67VAS-SHMO (exp. 2027-11-30)
 * Mold Assessment Contractor License (SH125) #25-67VAI-SHMO (exp. 2027-11-30)
 

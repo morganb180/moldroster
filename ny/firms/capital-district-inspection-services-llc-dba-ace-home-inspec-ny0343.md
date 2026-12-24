@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/capital-district-inspection-services-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 110 Wolf Rd, Albany, NY
-* Phone: (518) 727-7091
-* Email: office@acehomeny.com
-* Website: https://acehomeny.com/
 * Google rating: 4.9 from 883 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UXYN-SHMO (exp. 2027-12-31)
 

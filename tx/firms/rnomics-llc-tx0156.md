@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/rnomics-llc-tx0156/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Las Vegas, NV
 * Address: 7145 S Buffalo Dr # C105, Las Vegas, NV
-* Phone: (480) 315-1100
-* Email: info@risknomicsllc.com
-* Website: https://risknomicsllc.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1278 (exp. 2027-05-07)
 

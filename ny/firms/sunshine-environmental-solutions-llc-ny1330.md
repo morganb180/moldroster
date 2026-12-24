@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/sunshine-environmental-solutions-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Deer Park, NY (Suffolk County)
 * Address: 80 E Jefryn Blvd, Deer Park, NY
-* Phone: (631) 838-0646
-* Website: http://sunshineenv.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6Z737-SHMO (exp. 2027-09-30)
 

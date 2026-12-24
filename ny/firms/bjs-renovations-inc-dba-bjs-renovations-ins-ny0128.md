@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/bjs-renovations-inc-dba-bjs-renovatio
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brobx, NY (Bronx County)
 * Address: 757 Burke Ave, Brobx, NY
-* Phone: (347) 334-1893
 * Mold Assessment Contractor License (SH125) #25-671QV-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-671QC-SHMO (exp. 2027-12-31)
 

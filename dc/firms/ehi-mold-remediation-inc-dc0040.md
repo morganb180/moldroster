@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/ehi-mold-remediation-inc-dc0040/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (410) 596-6925
-* Email: ugotmold@yahoo.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0040 (goes to EHI Mold Remediation Inc. and up to 2 other nearby licensed pros)
 

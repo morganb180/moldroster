@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/islas-general-cleaning-services-inc-t
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 869-2013
-* Email: nathalia@igservices.co
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0016 (goes to Islas General Cleaning Services, Inc. t/a IG Services and up to 2 other nearby licensed pros)
 

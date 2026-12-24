@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/d-s-restoration-inc-ny0486/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Paterson, NJ (Passaic County)
 * Address: 20 California Ave, Paterson, NJ
-* Phone: (973) 345-8020
 * Google rating: 4.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LVDX-SHMO (exp. 2027-10-31)
 

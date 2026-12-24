@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/kem-dc0089/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 476-9740
-* Email: elibraun93@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0089 (goes to KEM and up to 2 other nearby licensed pros)
 

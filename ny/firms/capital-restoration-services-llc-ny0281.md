@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/capital-restoration-services-llc-ny02
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rensselaer, NY
 * Address: 31 Corliss Ave, Rensselaer, NY
-* Phone: (518) 331-9201
 * Mold Remediation Contractor License (SH126) #25-6LATQ-SHMO (exp. 2027-10-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0281

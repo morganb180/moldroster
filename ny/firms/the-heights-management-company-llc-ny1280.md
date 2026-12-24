@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-heights-management-company-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 369 E 62 St, New York, NY
-* Phone: (212) 317-1423
-* Email: accounts@heightsre.com
-* Website: http://www.heightsre.com/
 * Google rating: 4.4 from 165 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6ICUD-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-6ICUF-SHMO (exp. 2027-12-31)

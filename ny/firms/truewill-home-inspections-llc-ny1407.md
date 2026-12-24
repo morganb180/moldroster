@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/truewill-home-inspections-llc-ny1407/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 245 Fancher Ave, Buffalo, NY
-* Phone: (716) 225-9803
 * Mold Assessment Contractor License (SH125) #26-9YYFB-SHMO (exp. 2028-09-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1407

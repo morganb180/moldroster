@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/enviro-sciences-of-delaware-inc-ny051
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lake Hopatcong, NJ (Morris County)
 * Address: 781 Route 15 S, 2nd Floor, Lake Hopatcong, NJ
-* Phone: (973) 398-8183
-* Email: dkent@esienv.com
-* Website: https://www.esienv.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-674LG-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-674LF-SHMO (exp. 2028-01-31)

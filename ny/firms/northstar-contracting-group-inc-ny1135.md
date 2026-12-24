@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/northstar-contracting-group-inc-ny113
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Hanover, NJ (Morris County)
 * Address: 32 Williams Pkwy, East Hanover, NJ
-* Phone: (973) 884-8682
-* Website: https://www.northstar.com/
 * Google rating: 2.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SFS9-SHMO (exp. 2028-03-31)
 

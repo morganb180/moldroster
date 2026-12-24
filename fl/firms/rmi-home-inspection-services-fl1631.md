@@ -10,9 +10,6 @@ canonical: https://moldroster.com/fl/firms/rmi-home-inspection-services-fl1631/
 * Licensed by FL DBPR (Florida Department of Business and Professional Regulation)
 * Fort Lauderdale, FL (Broward County)
 * Address: 1308 SW First Ave, Fort Lauderdale, FL
-* Phone: (954) 801-7575
-* Email: office@rmihomeinspections.com
-* Website: https://rmihomeinspections.com/
 * Google rating: 4.7 from 68 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

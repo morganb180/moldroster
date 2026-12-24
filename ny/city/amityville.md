@@ -28,7 +28,6 @@ Licensed firm
 
 77 Broadway Suite A, Amityville, NY  
 
-🌐 [envirotestinc.com](https://www.envirotestinc.com/)  
 Google rating 4.6 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -46,7 +45,6 @@ Licensed firm
 
 42 Maple Pl, Amityville, NY  
 
-🌐 [allboroinc.com](http://www.allboroinc.com/)  
 Google rating 4.5 (49 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -62,7 +60,6 @@ Licensed firm
 
 599 Albany Ave Unit E, Amityville, NY  
 
-🌐 [homeprorest.com](http://homeprorest.com/)  
 Google rating 5.0 (103 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

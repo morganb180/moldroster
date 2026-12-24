@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/american-pollution-control-corp-tx041
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * New Iberia, LA
 * Address: 401 W Admiral Doyle Dr, New Iberia, LA
-* Phone: (337) 412-4348
-* Website: http://www.ampol.net/
 * Google rating: 4.1 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1546 (exp. 2028-10-02)
 

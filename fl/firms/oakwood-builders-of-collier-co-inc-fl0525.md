@@ -10,7 +10,6 @@ canonical: https://moldroster.com/fl/firms/oakwood-builders-of-collier-co-inc-fl
 * Licensed by FL DBPR (Florida Department of Business and Professional Regulation)
 * Naples, FL (Collier County)
 * Address: 8030 San Simeon Way, Naples, FL
-* Phone: (239) 571-1183
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

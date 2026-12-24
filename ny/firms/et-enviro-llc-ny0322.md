@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/et-enviro-llc-ny0322/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Babylon, NY (Suffolk County)
 * Address: 34 Smith St, Babylon, NY
-* Phone: (844) 332-6832
-* Website: https://etenvironmental.com/
 * Mold Assessment Contractor License (SH125) #26-66QQN-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

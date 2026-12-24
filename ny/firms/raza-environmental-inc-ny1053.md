@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/raza-environmental-inc-ny1053/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 1767 Central Park Ave, Yonkers, NY
-* Phone: (347) 734-1865
-* Email: info@razaenvironmental.com
-* Website: https://razaenvironmental.com/
 * Google rating: 5.0 from 27 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SDRS-SHMO (exp. 2028-02-29)
 * Mold Remediation Contractor License (SH126) #25-6559A-SHMO (exp. 2027-06-30)

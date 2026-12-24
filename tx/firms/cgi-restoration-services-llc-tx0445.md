@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/cgi-restoration-services-llc-tx0445/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Montgomery, TX
 * Address: PO Box 774, Montgomery, TX
-* Phone: (936) 582-4777
-* Website: https://www.svmbycgi.com/
 * Google rating: 4.2 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1591 (exp. 2027-10-09)
 

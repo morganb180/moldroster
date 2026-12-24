@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/venture-management-reconstruction-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Concord, NC (Cabarrus County)
 * Address: 8230 Poplar Tent Rd, Suite 101, Concord, NC
-* Phone: (704) 795-6127
 * Mold Remediation Contractor License (SH126) #26-6ZTBU-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6ZO6H-SHMO (exp. 2028-03-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rockwell-building-services-company-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * Phoenix, NY (Oswego County)
 * Address: 2955 Lamson Rd, Phoenix, NY
-* Phone: (315) 715-5847
-* Email: tiffany@rockwellenv.com
-* Website: https://rockwellenv.com/
 * Google rating: 4.7 from 46 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ACVR-SHMO (exp. 2028-06-30)
 * Mold Remediation Contractor License (SH126) #26-6ACVG-SHMO (exp. 2028-08-31)

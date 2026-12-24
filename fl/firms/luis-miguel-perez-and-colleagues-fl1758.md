@@ -10,7 +10,6 @@ canonical: https://moldroster.com/fl/firms/luis-miguel-perez-and-colleagues-fl17
 * Licensed by FL DBPR (Florida Department of Business and Professional Regulation)
 * Coral Gables, FL (Miami-Dade County)
 * Address: 901 Ponce De Leon Blvd Suite 401, Coral Gables, FL
-* Phone: (305) 448-0542
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

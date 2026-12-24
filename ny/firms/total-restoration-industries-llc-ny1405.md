@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/total-restoration-industries-llc-ny14
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syosset, NY (Nassau County)
 * Address: 160 Eileen Way, Syosset, NY
-* Phone: (516) 333-5333
-* Website: https://www.totalresto.com/
 * Google rating: 4.8 from 109 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ANST-SHMO (exp. 2028-04-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/royal-restoration-construction-inc-db
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 430 Nepperhan Ave, Yonkers, NY
-* Phone: (914) 787-9559
-* Website: https://rainbowrestores.com/westchester?cid=LSTL_RBW000202
 * Google rating: 4.8 from 60 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LJC4-SHMO (exp. 2027-12-31)
 

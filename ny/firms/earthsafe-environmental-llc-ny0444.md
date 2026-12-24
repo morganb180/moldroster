@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/earthsafe-environmental-llc-ny0444/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Troy, NY (Rensselaer County)
 * Address: 30 Brunswick Rd, Troy, NY
-* Phone: (518) 860-8756
-* Email: info@earthsafellc.com
-* Website: https://www.earthsafellc.com/
 * Google rating: 4.2 from 33 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HU5V-SHMO (exp. 2027-09-30)
 

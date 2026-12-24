@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/914-services-llc-dba-qcc-water-damage
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Salem, NY (Westchester County)
 * Address: 11 Hilltop Dr, North Salem, NY
-* Phone: (914) 624-0177
-* Email: admin@qccwaterdamage.com
-* Website: https://qccwaterdamage.com/
 * Google rating: 5.0 from 78 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ATDN-SHMO (exp. 2028-09-30)
 

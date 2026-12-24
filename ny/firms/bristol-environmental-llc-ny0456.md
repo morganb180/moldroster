@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/bristol-environmental-llc-ny0456/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bristol, PA (Bucks County)
 * Address: 1123 Beaver St, Bristol, PA
-* Phone: (215) 788-6040
-* Website: http://www.beigroup.com/
 * Google rating: 3.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-641I8-SHMO (exp. 2027-01-31)
 

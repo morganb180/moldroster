@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/patch-wall-pro-s-corp-ny1149/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 502 Travis Ave, Staten Island, NY
-* Phone: (201) 897-1835
-* Email: patchwallpros@gmail.com
-* Website: https://drywall-patching.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-67H9H-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-677CR-SHMO (exp. 2028-01-31)

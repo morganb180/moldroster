@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/pits-global-llc-dba-pits-environmenta
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2424 Ocean Ave Unit 1A, Brooklyn, NY
-* Phone: (877) 427-6737
 * Mold Remediation Contractor License (SH126) #25-6H3OL-SHMO (exp. 2027-09-30)
 * Mold Assessment Contractor License (SH125) #25-6H3OQ-SHMO (exp. 2027-09-30)
 

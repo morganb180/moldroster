@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/cobra-property-management-dba-cobra-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 201 N State St, Syracuse, NY
-* Phone: (347) 777-1185
 * Mold Remediation Contractor License (SH126) #26-67I5F-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #26-67I5G-SHMO (exp. 2028-01-31)
 

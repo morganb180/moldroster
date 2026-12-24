@@ -28,7 +28,6 @@ Licensed firm
 
 4402 Centergate St, San Antonio, TX  
 
-🌐 [aehs-sa.com](http://www.aehs-sa.com/)  
 Google rating 4.6 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -68,7 +67,6 @@ Licensed firm
 
 PO Box 160895, San Antonio, TX  
 
-🌐 [cjenviro.com](http://www.cjenviro.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +82,6 @@ Licensed firm
 
 2800 NE Loop 410 Suite 105, San Antonio, TX  
 
-🌐 [cleanenvironments.com](http://www.cleanenvironments.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +97,6 @@ Licensed firm
 
 PO Box 33185, San Antonio, TX  
 
-🌐 [210dekdenterprises.com](https://210dekdenterprises.com/)  
 Google rating 5.0 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -116,7 +112,6 @@ Licensed firm
 
 401 E Sonterra Blvd Suite 375, San Antonio, TX  
 
-🌐 [ghp1.com](http://www.ghp1.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -132,7 +127,6 @@ Licensed firm
 
 139 Braniff 139 Braniff Dr, San Antonio, TX  
 
-🌐 [astexinc.com](http://www.astexinc.com/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -148,7 +142,6 @@ Licensed firm
 
 314 E Nakoma St Suite H, San Antonio, TX  
 
-🌐 [priorityinspectionservices.com](http://www.priorityinspectionservices.com/)  
 Google rating 5.0 (1,126 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -164,7 +157,6 @@ Licensed firm
 
 7410 John Smith Dr Suite 208, San Antonio, TX  
 
-🌐 [stces.com](https://www.stces.com/)  
 Google rating 4.3 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -180,7 +172,6 @@ Licensed firm
 
 17215 Jones Maltsberger Rd, San Antonio, TX  
 
-🌐 [ttlusa.com](https://www.ttlusa.com/)  
 Google rating 4.4 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -222,7 +213,6 @@ Licensed firm
 
 2900 Nacogdoches Rd, San Antonio, TX  
 
-🌐 [alamo1.com](https://www.alamo1.com/contact.html)  
 Google rating 3.6 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -238,7 +228,6 @@ Licensed firm
 
 4712 Broom St, San Antonio, TX  
 
-🌐 [astrestoration.com](https://astrestoration.com/service-areas/san-antonio/)  
 Google rating 4.9 (920 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -254,7 +243,6 @@ Licensed firm
 
 3725 Pitluk Ave, San Antonio, TX  
 
-🌐 [americanabatementllc.com](https://www.americanabatementllc.com/)  
 Google rating 3.5 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -294,7 +282,6 @@ Licensed firm
 
 18847 Redland Rd Suite 103, San Antonio, TX  
 
-🌐 [servpro.com](https://www.servpro.com/locations/tx/servpro-of-stone-oak)  
 Google rating 5.0 (203 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -322,7 +309,6 @@ Licensed firm
 
 13526 George Rd Suite 211, San Antonio, TX  
 
-🌐 [crownrestoration.com](https://crownrestoration.com/service/water-damage-restoration/)  
 Google rating 4.9 (216 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -362,7 +348,6 @@ Licensed firm
 
 14955 Bulverde Rd, San Antonio, TX  
 
-🌐 [gcirem.com](https://www.gcirem.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO0103 (exp. 2028-03-22)  
@@ -389,7 +374,6 @@ Licensed firm
 
 9329 Schoenthal Rd Suite 2, San Antonio, TX  
 
-🌐 [restoration1texashillcountry.com](https://restoration1texashillcountry.com/)  
 Google rating 4.9 (286 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -405,7 +389,6 @@ Licensed firm
 
 2010 S Brazos St, San Antonio, TX  
 
-🌐 [jupeenvironmental.com](http://www.jupeenvironmental.com/)  
 Google rating 3.7 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -421,7 +404,6 @@ Licensed firm
 
 9819 Ball St, San Antonio, TX  
 
-🌐 [kmacsa.com](http://www.kmacsa.com/)  
 Google rating 4.1 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -437,7 +419,6 @@ Licensed firm
 
 2516 Freedom Dr, San Antonio, TX  
 
-🌐 [noble-dd.com](http://www.noble-dd.com/)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -490,7 +471,6 @@ Licensed firm
 
 2730 S Foster Rd, San Antonio, TX  
 
-🌐 [servpro.com](https://www.servpro.com/locations/tx/servpro-of-east-san-antonio)  
 Google rating 4.9 (69 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -506,7 +486,6 @@ Licensed firm
 
 PO Box 13722, San Antonio, TX  
 
-🌐 [freshairsa.com](https://freshairsa.com/)  
 Google rating 4.4 (31 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -522,7 +501,6 @@ Licensed firm
 
 3030 Fall Crest Dr, San Antonio, TX  
 
-🌐 [sapphirerestorations.com](https://sapphirerestorations.com/)  
 Google rating 5.0 (117 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -574,7 +552,6 @@ Licensed firm
 
 12543 Wetmore Rd, San Antonio, TX  
 
-🌐 [alamoflooringconstruction.com](https://alamoflooringconstruction.com/)  
 Google rating 3.5 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -590,7 +567,6 @@ Licensed firm
 
 5627 University Hts Suite 201, San Antonio, TX  
 
-🌐 [waterandfirerestorationteam.com](https://www.waterandfirerestorationteam.com/)  
 Google rating 4.9 (138 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

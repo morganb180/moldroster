@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/lux-restoration-services-llc-ny0787/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Stony Brook, NY (Suffolk County)
 * Address: 27 Mills Rd, Stony Brook, NY
-* Phone: (631) 357-1757
-* Website: https://lux-restoration.com/contact.htm
 * Mold Remediation Contractor License (SH126) #25-6HPHR-SHMO (exp. 2027-08-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

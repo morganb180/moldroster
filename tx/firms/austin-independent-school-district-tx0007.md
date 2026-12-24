@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/austin-independent-school-district-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 5101 E 51st St, Austin, TX
-* Phone: (512) 414-2245
 * Mold Assessment Company #ACO0119 (exp. 2026-12-31)
 * Mold Remediation Company #RCO0110 (exp. 2026-12-31)
 

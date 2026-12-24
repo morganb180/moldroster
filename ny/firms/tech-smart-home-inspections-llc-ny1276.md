@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tech-smart-home-inspections-llc-ny127
 * Licensed by NYS DOL (New York State Department of Labor)
 * Delmar, NY (Albany County)
 * Address: 26 Longmeadow Dr, Delmar, NY
-* Phone: (518) 522-1449
-* Email: morgan@tshomeinspections.com
-* Website: https://tshomeinspections.com/
 * Google rating: 5.0 from 146 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6ABKD-SHMO (exp. 2027-07-31)
 

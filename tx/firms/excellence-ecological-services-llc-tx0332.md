@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/excellence-ecological-services-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 1408 N Riverfront Blvd Suite 364, Dallas, TX
-* Phone: (214) 243-8589
-* Email: carlos.lopez@excellenceecoservices.com
-* Website: http://www.excellenceecoservices.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1383 (exp. 2027-05-08)
 

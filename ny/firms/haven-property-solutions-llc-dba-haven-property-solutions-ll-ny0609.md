@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/haven-property-solutions-llc-dba-have
 * Licensed by NYS DOL (New York State Department of Labor)
 * Slate hill, NY (Orange County)
 * Address: 13 Venturi Rd, Slate hill, NY
-* Phone: (845) 644-4033
-* Email: inquiry@havenps.com
-* Website: https://havenps.com/
 * Google rating: 4.3 from 21 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A3ZE-SHMO (exp. 2028-06-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/boones-restoration-inc-dba-tx0221/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Montgomery, TX
 * Address: 12222 Brightwood Dr, Montgomery, TX
-* Phone: (281) 444-5959
-* Website: https://www.boonesrestoration.com/
 * Google rating: 4.0 from 42 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0161 (exp. 2028-05-14)
 

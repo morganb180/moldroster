@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/purofirst-of-metropolitan-washington-
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 512-7298
-* Email: eauza@purofirst.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0082 (goes to Purofirst of Metropolitan Washington and up to 2 other nearby licensed pros)
 

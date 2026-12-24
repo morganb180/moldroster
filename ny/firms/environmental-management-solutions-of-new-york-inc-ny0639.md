@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-management-solutions-of
 * Licensed by NYS DOL (New York State Department of Labor)
 * Warwick, NY (Orange County)
 * Address: 3 Forester Ave #49, Warwick, NY
-* Phone: (914) 769-6333
-* Website: http://emsofny.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6S7AN-SHMO (exp. 2028-02-29)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mds-construction-management-llc-ny079
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 1652 Park Ave, Suite 4H, New York, NY
-* Phone: (646) 260-5488
-* Website: http://mdsgroups.com/contact/
 * Mold Remediation Contractor License (SH126) #25-6l5hz-shmo (exp. 2027-11-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

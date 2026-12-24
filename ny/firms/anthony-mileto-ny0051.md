@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/anthony-mileto-ny0051/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 807 Willow Rd W, Staten Island, NY
-* Phone: (347) 724-3175
 * Mold Assessment Contractor License (SH125) #25-64KP7-SHMO (exp. 2026-12-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0051 (goes to Anthony Mileto and up to 2 other nearby licensed pros)

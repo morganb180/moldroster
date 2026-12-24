@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bsi-america-professional-services-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 141 W 36th St 3rd Floor, New York, NY
-* Phone: (212) 290-6323
-* Email: inquiry.msamericas@bsigroup.com
-* Website: http://www.bsigroup.com/en-US/
 * Google rating: 2.8 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AF3R-SHMO (exp. 2028-04-30)
 

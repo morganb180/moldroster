@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/s-ghafoor-dc0076/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 478-5396
-* Email: sghafoor94@outlook.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0076 (goes to S. Ghafoor and up to 2 other nearby licensed pros)
 

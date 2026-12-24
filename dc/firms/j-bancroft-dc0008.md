@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/j-bancroft-dc0008/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (706) 380-5446
-* Email: jdbancroft@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0008 (goes to J. Bancroft and up to 2 other nearby licensed pros)
 

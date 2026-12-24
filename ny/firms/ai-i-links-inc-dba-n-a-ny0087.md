@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/ai-i-links-inc-dba-n-a-ny0087/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jamaica, NY (Queens County)
 * Address: 11820 180th St, Jamaica, NY
-* Phone: (347) 351-4587
 * Mold Assessment Contractor License (SH125) #26-63383-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #24-63PG5-SHMO (exp. 2026-11-30)
 

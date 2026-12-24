@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/disaster-masters-sw-tx0631/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Conroe, TX (Montgomery County)
 * Address: 3915 W Davis St Suite 130, Conroe, TX
-* Phone: (833) 225-5379
-* Email: info@disastermasterssw.com
-* Website: https://disastermasterssw.com/
 * Google rating: 4.9 from 66 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1805 (exp. 2028-06-24)
 

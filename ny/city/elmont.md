@@ -28,7 +28,6 @@ Licensed firm
 
 1389 Hempstead Tpke, Elmont, NY  
 
-🌐 [crossislandfs.com](http://crossislandfs.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -45,7 +44,6 @@ Licensed firm
 
 1471 Hempstead Tpke, Elmont, NY  
 
-🌐 [filtriteny.com](https://filtriteny.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ZCUQ-SHMO (exp. 2028-03-31)  

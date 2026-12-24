@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/elezillc-llc-ny0327/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 428 E 77th St A, New York, NY
-* Phone: (347) 345-7860
-* Website: http://eleziny.com/
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AOBP-SHMO (exp. 2028-09-30)
 * Mold Assessment Contractor License (SH125) #26-6AOBK-SHMO (exp. 2028-09-30)

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/aircare-environmental-llc-ny0165/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newburgh, NY (Orange County)
 * Address: 2003 Baldwin Ln, Newburgh, NY
-* Phone: (845) 541-7374
 * Mold Assessment Contractor License (SH125) #26-6SDEG-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-6a17a-shmo (exp. 2028-06-30)
 

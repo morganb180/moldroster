@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/advanced-restoration-corp-ny0223/
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Babylon, NY (Suffolk County)
 * Address: 151 Lafayette Rd, West Babylon, NY
-* Phone: (631) 422-2100
-* Email: info@advancedrestoration.com
-* Website: http://www.advancedrestoration.com/
 * Google rating: 4.8 from 50 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SQKR-SHMO (exp. 2028-03-31)
 

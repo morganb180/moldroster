@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/yellow-restoration-inc-ny1537/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 358 Grove St #14B, Brooklyn, NY
-* Phone: (917) 710-1129
-* Website: https://yellowrestoration.com/contact-us/
 * Mold Remediation Contractor License (SH126) #25-6UDQB-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

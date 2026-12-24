@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ig-services-dc0024/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 268-9394
-* Email: stacie@islasgcs.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0024 (goes to IG Services and up to 2 other nearby licensed pros)
 

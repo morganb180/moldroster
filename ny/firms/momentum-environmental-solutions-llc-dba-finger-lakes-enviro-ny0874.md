@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/momentum-environmental-solutions-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bath, NY (Steuben County)
 * Address: 6810 Industrial Park Rd, Bath, NY
-* Phone: (607) 383-5500
-* Email: info@momentumenvironmental.com
-* Website: https://momentumenvironmental.com/environmental-services-bath-ny/
 * Google rating: 3.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67OJ8-SHMO (exp. 2027-12-31)
 

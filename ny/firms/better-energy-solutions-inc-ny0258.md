@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/better-energy-solutions-inc-ny0258/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Suffern, NY (Rockland County)
 * Address: 64 Orange Ave, Suffern, NY
-* Phone: (845) 360-5680
-* Email: info@betterenergysolutionsinc.com
-* Website: http://www.betterenergysolutionsinc.com/
 * Google rating: 4.6 from 72 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UJRF-SHMO (exp. 2027-07-31)
 

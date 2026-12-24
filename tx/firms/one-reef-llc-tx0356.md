@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/one-reef-llc-tx0356/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Rowlett, TX (Dallas County)
 * Address: 1905 Hillside Dr, Rowlett, TX
-* Phone: (214) 876-0864
 * Mold Remediation Company #RCO1437 (exp. 2028-11-01)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0356

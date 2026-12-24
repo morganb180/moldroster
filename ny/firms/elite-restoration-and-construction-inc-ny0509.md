@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/elite-restoration-and-construction-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * Holbrook, NY (Suffolk County)
 * Address: 5008 Veterans Memorial Hwy, Holbrook, NY
-* Phone: (631) 310-3561
-* Website: http://www.elite2therescue.com/
 * Google rating: 4.9 from 243 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TKGU-SHMO (exp. 2027-02-28)
 

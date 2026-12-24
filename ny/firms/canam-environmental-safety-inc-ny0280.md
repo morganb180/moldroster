@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/canam-environmental-safety-inc-ny0280
 * Licensed by NYS DOL (New York State Department of Labor)
 * Scottsville, NY (Monroe County)
 * Address: 42 Main St, Suite #1, Scottsville, NY
-* Phone: (585) 261-3205
-* Email: information@canamenv.com
-* Website: http://canamenv.com/
 * Mold Assessment Contractor License (SH125) #25-6IECS-SHMO (exp. 2027-12-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

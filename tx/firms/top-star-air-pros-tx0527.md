@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/top-star-air-pros-tx0527/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Stafford, TX (Fort Bend County)
 * Address: 13004 Murphy Rd Suite 218, Stafford, TX
-* Phone: (832) 990-9333
-* Email: service@topstarairpros.com
-* Website: https://www.topstarairpros.com/
 * Google rating: 5.0 from 416 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1699 (exp. 2027-06-08)
 

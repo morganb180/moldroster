@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/blue-usa-construction-company-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Bronx County)
 * Address: 2144 Bronx Park E Apt 5K, Brooklyn, NY
-* Phone: (347) 759-9157
-* Website: http://www.blueusaconstruction.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJJ3-SHMO (exp. 2027-04-30)
 

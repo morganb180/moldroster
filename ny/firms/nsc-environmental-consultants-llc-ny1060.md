@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/nsc-environmental-consultants-llc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 471 Clove Rd, Staten Island, NY
-* Phone: (718) 710-1816
-* Email: nicholas.casale@nscenviro.com
-* Website: http://nscenviro.com/
 * Mold Assessment Contractor License (SH125) #25-6ICUX-SHMO (exp. 2027-12-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

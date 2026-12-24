@@ -54,7 +54,6 @@ Licensed firm
 
 3918 Marlin Dr Suite A, Royse City, TX  
 
-🌐 [doiggs.com](https://doiggs.com/)  
 Google rating 5.0 (250 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -70,7 +69,6 @@ Licensed firm
 
 6280 State Hwy 276 Suite F, Royse City, TX  
 
-🌐 [zeusrestoration.com](https://www.zeusrestoration.com/)  
 Google rating 4.8 (411 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

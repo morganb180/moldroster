@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/two-brothers-contracting-inc-ny1473/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Westmoreland, NY (Oneida County)
 * Address: 7391 Cider St, Westmoreland, NY
-* Phone: (315) 736-5288
-* Website: https://tbcdemo.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A1CD-SHMO (exp. 2028-07-31)
 

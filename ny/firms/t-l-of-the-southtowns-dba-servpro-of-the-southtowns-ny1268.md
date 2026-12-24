@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/t-l-of-the-southtowns-dba-servpro-of-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hamburg, NY (Erie County)
 * Address: 97 Evans St, Hamburg, NY
-* Phone: (716) 646-6684
-* Website: https://www.servpro.com/locations/ny/servpro-of-the-southtowns
 * Google rating: 4.8 from 219 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IFOG-SHMO (exp. 2027-12-31)
 

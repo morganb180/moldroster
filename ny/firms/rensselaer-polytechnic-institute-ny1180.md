@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rensselaer-polytechnic-institute-ny11
 * Licensed by NYS DOL (New York State Department of Labor)
 * Troy, NY (Rensselaer County)
 * Address: 110 8th St, Troy, NY
-* Phone: (518) 276-6427
-* Email: admissions@rpi.edu
-* Website: http://www.rpi.edu/
 * Google rating: 4.5 from 381 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-633ZS-SHMO (exp. 2026-11-30)
 

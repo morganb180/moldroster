@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nys-services-corp-dba-365svc-usa-clea
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1233 E 70th St, Brooklyn, NY
-* Phone: (347) 930-5697
 * Mold Remediation Contractor License (SH126) #25-6TOF3-SHMO (exp. 2027-07-31)
 * Mold Assessment Contractor License (SH125) #25-6TOFA-SHMO (exp. 2027-06-30)
 

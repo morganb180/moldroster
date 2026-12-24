@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/verdantas-consultants-inc-ny1527/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Dublin, OH (Franklin County)
 * Address: 6397 Emerald Pkwy Suite 200, Dublin, OH
-* Phone: (614) 793-8777
-* Email: eeoc@verdantas.com
-* Website: http://www.verdantas.com/
 * Google rating: 4.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-693J4-SHMO (exp. 2028-08-31)
 

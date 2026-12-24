@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/we-restoration-llc-dc0090/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 969-9338
-* Email: greg@we-restoration.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0090 (goes to WE RESTORATION LLC and up to 2 other nearby licensed pros)
 

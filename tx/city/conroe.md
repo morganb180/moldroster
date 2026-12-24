@@ -66,7 +66,6 @@ Licensed firm
 
 3915 W Davis St Suite 130, Conroe, TX  
 
-🌐 [disastermasterssw.com](https://disastermasterssw.com/)  
 Google rating 4.9 (66 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -94,7 +93,6 @@ Licensed firm
 
 1827 E Darlington Oak Ct, Conroe, TX  
 
-🌐 [pro-texas.com](https://pro-texas.com/)  
 Google rating 5.0 (261 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

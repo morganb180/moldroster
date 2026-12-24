@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/smooth-plastering-llc-dba-smooth-cons
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 248 Creamer St Suite 11, Brooklyn, NY
-* Phone: (718) 212-0256
-* Email: office@smooth-plastering.com
-* Website: http://www.smooth-plastering.com/
 * Google rating: 5.0 from 29 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-696IU-SHMO (exp. 2028-09-30)
 

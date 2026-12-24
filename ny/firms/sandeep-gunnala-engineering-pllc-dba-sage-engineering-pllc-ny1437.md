@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sandeep-gunnala-engineering-pllc-dba-
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 531 E 20th St, New York, NY
-* Phone: (212) 812-7243
-* Email: marketing@sagepllc.nyc
-* Website: https://sagepllc.nyc/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-656K1-SHMO (exp. 2027-06-30)
 

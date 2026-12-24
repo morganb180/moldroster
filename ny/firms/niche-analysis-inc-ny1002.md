@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/niche-analysis-inc-ny1002/
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 1025 Westchester Ave Suite 108, White Plains, NY
-* Phone: (914) 288-0805
-* Website: http://nicheanalysisinc.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZGJT-SHMO (exp. 2028-02-29)
 

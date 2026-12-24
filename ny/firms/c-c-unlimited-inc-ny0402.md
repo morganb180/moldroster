@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-c-unlimited-inc-ny0402/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 6 Simmons Ln, Albany, NY
-* Phone: (518) 729-5641
-* Email: cmacdonald@ccunlimitedinc.com
-* Website: https://ccunlimitedinc.com/contact/
 * Google rating: 4.5 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SYDP-SHMO (exp. 2028-02-29)
 

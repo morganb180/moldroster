@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/jupe-environmental-inc-tx0273/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 2010 S Brazos St, San Antonio, TX
-* Phone: (210) 734-3119
-* Website: http://www.jupeenvironmental.com/
 * Google rating: 3.7 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1213 (exp. 2027-03-19)
 

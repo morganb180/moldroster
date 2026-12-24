@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/tti-environmental-inc-ny1273/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Moorestown, NJ (Burlington County)
 * Address: 1253 N Church St, Moorestown, NJ
-* Phone: (856) 840-8800
-* Website: http://www.ttienvinc.com/
 * Google rating: 3.9 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LJC8-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #25-6HN41-SHMO (exp. 2027-07-31)

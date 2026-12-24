@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/brazos-environmental-engineering-serv
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Waco, TX (McLennan County)
 * Address: 4923 Franklin Ave, Waco, TX
-* Phone: (254) 776-7663
-* Email: brazos@brazosenvironmental.com
-* Website: https://brazosenvironmental.com/
 * Mold Assessment Company #ACO0185 (exp. 2028-03-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

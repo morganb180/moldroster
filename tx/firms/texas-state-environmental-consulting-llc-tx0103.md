@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/texas-state-environmental-consulting-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Marcos, TX (Hays County)
 * Address: 125 Archers Way, San Marcos, TX
-* Phone: (512) 952-2757
-* Email: consulting@txstec.com
-* Website: http://www.txstec.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1193 (exp. 2027-09-20)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-construction-group-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albion, NY (Orleans County)
 * Address: 14109 W Ave, Albion, NY
-* Phone: (585) 657-4223
-* Website: https://environmentalconstructiongroup.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SXBX-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/lsr-enterprises-inc-dba-lightspeed-re
 * Licensed by NYS DOL (New York State Department of Labor)
 * Middletown, NY (Orange County)
 * Address: 449 E Main St, Middletown, NY
-* Phone: (845) 674-0078
-* Email: lr.orange-county@lightspeedrestoration.com
-* Website: https://lightspeedrestoration.com/orange-county-ny/
 * Google rating: 5.0 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-634Y3-SHMO (exp. 2026-11-30)
 

@@ -50,7 +50,6 @@ Licensed firm
 
 32302 Tamina Rd A-1, Magnolia, TX  
 
-🌐 [houstoninspect.com](http://www.houstoninspect.com/)  
 Google rating 5.0 (474 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -66,7 +65,6 @@ Licensed firm
 
 25906 Nichols Sawmill Rd, Magnolia, TX  
 
-🌐 [jespear.com](http://www.jespear.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -106,7 +104,6 @@ Licensed firm
 
 26406 Pine Canyon Dr, Spring, TX  
 
-🌐 [preferredhomeservices.expert](http://www.preferredhomeservices.expert/)  
 Google rating 4.6 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -812,7 +809,6 @@ Licensed firm
 
 3915 W Davis St Suite 130, Conroe, TX  
 
-🌐 [disastermasterssw.com](https://disastermasterssw.com/)  
 Google rating 4.9 (66 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -840,7 +836,6 @@ Licensed firm
 
 1827 E Darlington Oak Ct, Conroe, TX  
 
-🌐 [pro-texas.com](https://pro-texas.com/)  
 Google rating 5.0 (261 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -868,7 +863,6 @@ Licensed firm
 
 615 Superior Rd, Magnolia, TX  
 
-🌐 [totalrestoration.com](http://www.totalrestoration.com/)  
 Google rating 4.7 (63 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -908,7 +902,6 @@ Licensed firm
 
 33011 Tamina Rd Suite A, Magnolia, TX  
 
-🌐 [uwrgthewoodlandstx.com](https://uwrgthewoodlandstx.com/)  
 Google rating 5.0 (106 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -936,7 +929,6 @@ Licensed firm
 
 12222 Brightwood Dr, Montgomery, TX  
 
-🌐 [boonesrestoration.com](https://www.boonesrestoration.com/)  
 Google rating 4.0 (42 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -952,7 +944,6 @@ Licensed firm
 
 PO Box 774, Montgomery, TX  
 
-🌐 [svmbycgi.com](https://www.svmbycgi.com/)  
 Google rating 4.2 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -968,7 +959,6 @@ Licensed firm
 
 18929 Phillip Way, New Caney, TX  
 
-🌐 [hallmark-mc.com](http://www.hallmark-mc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -984,7 +974,6 @@ Licensed firm
 
 26310 Oak Ridge Dr Suite 36, Spring, TX  
 
-🌐 [aaci.us](https://www.aaci.us/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

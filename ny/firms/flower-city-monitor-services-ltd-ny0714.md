@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/flower-city-monitor-services-ltd-ny07
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 25 Canterbury Rd, Suite 203, Rochester, NY
-* Phone: (585) 503-6944
 * Mold Remediation Contractor License (SH126) #25-6TT8G-SHMO (exp. 2027-06-30)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0714 (goes to Flower City Monitor Services Ltd. and up to 2 other nearby licensed pros)

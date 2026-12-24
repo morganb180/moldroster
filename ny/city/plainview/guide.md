@@ -53,7 +53,6 @@ Licensed firm
 
 208 Newtown Rd, Plainview, NY  
 
-🌐 [cnsenviro.com](http://www.cnsenviro.com/)  
 Google rating 4.9 (697 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +68,6 @@ Licensed firm
 
 39 Werman Ct, Plainview, NY  
 
-🌐 [americanrestorationsolutions.com](http://americanrestorationsolutions.com/)  
 Google rating 4.9 (95 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

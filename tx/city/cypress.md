@@ -28,7 +28,6 @@ Licensed firm
 
 16111 Mary Ann St, Cypress, TX  
 
-🌐 [1strateinspections.com](https://1strateinspections.com/)  
 Google rating 4.9 (2,399 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -70,7 +69,6 @@ Licensed firm
 
 14639 Fallbrook Dr Suite 100, Cypress, TX  
 
-🌐 [firereconstructioninc.com](https://firereconstructioninc.com/)  
 Google rating 4.8 (286 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -98,7 +96,6 @@ Licensed firm
 
 16518 House Hahl Rd, Cypress, TX  
 
-🌐 [khi-restoration.com](https://khi-restoration.com/)  
 Google rating 4.7 (86 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -138,7 +135,6 @@ Licensed firm
 
 12010 Woodworth Dr, Cypress, TX  
 
-🌐 [steamcareinc.com](http://steamcareinc.com/)  
 Google rating 4.7 (75 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -154,7 +150,6 @@ Licensed firm
 
 13380 Telge Rd Suite 802, Cypress, TX  
 
-🌐 [team-homesolutions.com](https://www.team-homesolutions.com/)  
 Google rating 4.9 (134 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

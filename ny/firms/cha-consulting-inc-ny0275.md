@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cha-consulting-inc-ny0275/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 3 Winners Cir, Albany, NY
-* Phone: (518) 453-4583
-* Email: marketing@chasolutions.com
-* Website: http://www.chasolutions.com/
 * Google rating: 4.8 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXGA-SHMO (exp. 2028-03-31)
 

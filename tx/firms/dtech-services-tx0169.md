@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/dtech-services-tx0169/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 1218 W Arkansas Ln Suite D, Arlington, TX
-* Phone: (469) 446-6733
-* Website: http://www.dtechit.net/
 * Google rating: 4.9 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1291 (exp. 2027-08-27)
 

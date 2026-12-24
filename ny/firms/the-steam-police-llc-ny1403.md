@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-steam-police-llc-ny1403/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Webster, NY (Monroe County)
 * Address: PO Box 237, Webster, NY
-* Phone: (585) 563-8008
-* Website: https://steampolice.com/
 * Google rating: 5.0 from 619 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6AQQ9-SHMO (exp. 2027-10-31)
 

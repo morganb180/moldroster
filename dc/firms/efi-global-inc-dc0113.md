@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/efi-global-inc-dc0113/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 215-6677
-* Email: Brooke.Francis@efiglobal.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0113 (goes to EFI Global, Inc. and up to 2 other nearby licensed pros)
 

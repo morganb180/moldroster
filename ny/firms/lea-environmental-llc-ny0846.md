@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/lea-environmental-llc-ny0846/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Blackwood, NJ (Camden County)
 * Address: 900 Route 168 Suite E4, Blackwood, NJ
-* Phone: (856) 262-2335
-* Email: lea@leaenvironmental.com
-* Website: http://www.leaenvironmental.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZF7H-SHMO (exp. 2028-02-29)
 

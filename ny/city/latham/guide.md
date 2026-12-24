@@ -41,7 +41,6 @@ Licensed firm
 
 50 Century Hill Dr, Latham, NY  
 
-🌐 [ctmale.com](https://ctmale.com/)  
 Google rating 3.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -57,7 +56,6 @@ Licensed firm
 
 17 British American Blvd, Latham, NY  
 
-🌐 [intertek.com](https://www.intertek.com/building/psi/locations/new-york/latham/)  
 Google rating 1.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -97,7 +95,6 @@ Licensed firm
 
 112 Wade Rd, Latham, NY  
 
-🌐 [classicenvironmental.com](https://www.classicenvironmental.com/contact)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6SDEE-SHMO (exp. 2028-01-31)  
@@ -112,7 +109,6 @@ Licensed firm
 
 6 Northway Ln Suite B05, Latham, NY  
 
-🌐 [restopros.co](https://www.restopros.co/ny-hudson-valley/)  
 Google rating 5.0 (51 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

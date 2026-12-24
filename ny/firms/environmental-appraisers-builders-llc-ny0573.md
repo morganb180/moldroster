@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-appraisers-builders-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Harrison, NY (Westchester County)
 * Address: 111 Calvert St, Harrison, NY
-* Phone: (718) 357-9191
-* Email: eab@eabllc.org
-* Website: https://www.eabllc.org/
 * Mold Remediation Contractor License (SH126) #25-6TQYG-SHMO (exp. 2027-05-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

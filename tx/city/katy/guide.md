@@ -39,7 +39,6 @@ Licensed firm
 
 28002 Willowgreen St, Katy, TX  
 
-🌐 [aqtesting.com](https://www.aqtesting.com/)  
 Google rating 4.6 (51 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -55,7 +54,6 @@ Licensed firm
 
 2002 W Grand Pkwy N Suite 140, Katy, TX  
 
-🌐 [esepartners.com](http://www.esepartners.com/)  
 Google rating 4.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

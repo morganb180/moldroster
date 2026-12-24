@@ -45,7 +45,6 @@ Licensed firm
 
 109 W 7th St Suite 210, Georgetown, TX  
 
-🌐 [c-eci.com](http://c-eci.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1088 (exp. 2027-02-18)  
@@ -60,7 +59,6 @@ Licensed firm
 
 701 County Rd 144, Georgetown, TX  
 
-🌐 [blackhillrestoration.com](http://blackhillrestoration.com/)  
 Google rating 4.8 (105 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +86,6 @@ Licensed firm
 
 2300 Scenic Dr Suite 2542, Georgetown, TX  
 
-🌐 [restotektx.com](https://restotektx.com/)  
 Google rating 5.0 (62 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/one-source-environmental-dc0036/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (445) 787-2126
-* Email: karen@ose-llc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0036 (goes to One Source Environmental and up to 2 other nearby licensed pros)
 

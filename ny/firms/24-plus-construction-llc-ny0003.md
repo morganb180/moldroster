@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/24-plus-construction-llc-ny0003/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 506 W 146th St # 1A, New York, NY
-* Phone: (917) 858-6033
-* Email: info.24plus@yahoo.com
-* Website: https://24plusconstruction.com/
 * Google rating: 5.0 from 18 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67QB8-SHMO (exp. 2027-12-31)
 

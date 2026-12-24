@@ -41,7 +41,6 @@ Licensed firm
 
 7756 Northcross Dr Suite 211, Austin, TX  
 
-🌐 [baereng.com](https://baereng.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -81,7 +80,6 @@ Licensed firm
 
 3503 E K Ln, Austin, TX  
 
-🌐 [howardenvironmental.com](https://www.howardenvironmental.com/)  
 Google rating 5.0 (138 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -109,7 +107,6 @@ Licensed firm
 
 505 E Huntland Dr Suite 250, Austin, TX  
 
-🌐 [trccompanies.com](https://www.trccompanies.com/offices/austin-tx-78752/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -125,7 +122,6 @@ Licensed firm
 
 8920 Business Park Dr Suite 200, Austin, TX  
 
-🌐 [tlcinspectors.com](https://www.tlcinspectors.com/)  
 Google rating 4.9 (2,022 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -167,7 +163,6 @@ Licensed firm
 
 9601 Dessau Rd Suite 104, Austin, TX  
 
-🌐 [allnationrestoration.com](https://www.allnationrestoration.com/)  
 Google rating 4.9 (325 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -219,7 +214,6 @@ Licensed firm
 
 4208 Wyldwood Rd, Austin, TX  
 
-🌐 [goldeagleservices.com](https://goldeagleservices.com/)  
 Google rating 4.8 (439 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -355,7 +349,6 @@ Licensed firm
 
 11610 Quarter Horse Trl, Austin, TX  
 
-🌐 [rainingkates.com](http://www.rainingkates.com/)  
 Google rating 5.0 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -371,7 +364,6 @@ Licensed firm
 
 1904 W Koenig Ln, Austin, TX  
 
-🌐 [thesteamteam.com](https://www.thesteamteam.com/locations/north-austin-restoration/)  
 Google rating 4.9 (1,276 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -387,7 +379,6 @@ Licensed firm
 
 2508 Charla Cir, Austin, TX  
 
-🌐 [superiorremediation.com](http://www.superiorremediation.com/)  
 Google rating 5.0 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -427,7 +418,6 @@ Licensed firm
 
 PO Box 152349, Austin, TX  
 
-🌐 [wowtotalcleaning.com](https://www.wowtotalcleaning.com/)  
 Google rating 4.8 (394 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

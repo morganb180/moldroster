@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/sitek-omni-services-llc-tx0275/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Humble, TX (Harris County)
 * Address: 1780 Roughneck Dr, Humble, TX
-* Phone: (281) 812-1461
-* Email: jwoodard@sitekomni.com
-* Website: https://sitekomni.com/contact-us/
 * Google rating: 4.8 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1218 (exp. 2028-12-21)
 

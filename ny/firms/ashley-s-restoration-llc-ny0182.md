@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ashley-s-restoration-llc-ny0182/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wilmington, NY (Essex County)
 * Address: 917 Springfield Rd, Wilmington, NY
-* Phone: (518) 524-6004
-* Email: ashleysrestoration1@gmail.com
-* Website: http://www.ashleysrestoration.com/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69COD-SHMO (exp. 2028-07-31)
 

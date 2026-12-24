@@ -57,7 +57,6 @@ Licensed firm
 
 143 Ct St 143 Ct St, Binghamton, NY  
 
-🌐 [hunt-eas.com](https://www.hunt-eas.com/post/shumaker-hunt-eas-acquisition)  
 Google rating 4.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -73,7 +72,6 @@ Licensed firm
 
 58 Exchange St, Binghamton, NY  
 
-🌐 [kecompanies.com](https://www.kecompanies.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6LI8I-SHMO (exp. 2028-01-31)  
@@ -88,7 +86,6 @@ Licensed firm
 
 49 1/2 Lincoln Ave, Binghamton, NY  
 
-🌐 [360propertyrestoration.com](http://www.360propertyrestoration.com/)  
 Google rating 4.8 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -104,7 +101,6 @@ Licensed firm
 
 1 Telegraph St, Binghamton, NY  
 
-🌐 [firewaterpros.com](http://firewaterpros.com/)  
 Google rating 5.0 (109 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

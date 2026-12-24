@@ -45,7 +45,6 @@ Licensed firm
 
 32302 Tamina Rd A-1, Magnolia, TX  
 
-🌐 [houstoninspect.com](http://www.houstoninspect.com/)  
 Google rating 5.0 (474 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -61,7 +60,6 @@ Licensed firm
 
 25906 Nichols Sawmill Rd, Magnolia, TX  
 
-🌐 [jespear.com](http://www.jespear.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -89,7 +87,6 @@ Licensed firm
 
 615 Superior Rd, Magnolia, TX  
 
-🌐 [totalrestoration.com](http://www.totalrestoration.com/)  
 Google rating 4.7 (63 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

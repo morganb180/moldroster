@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/a-r-demolition-llc-tx0629/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Del Valle, TX (Travis County)
 * Address: 13201 Fm 812, Del Valle, TX
-* Phone: (512) 243-2913
-* Website: https://ardemollc.com/
 * Google rating: 3.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1803 (exp. 2028-06-08)
 

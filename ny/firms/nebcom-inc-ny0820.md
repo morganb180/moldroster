@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nebcom-inc-ny0820/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 35-61 Vernon Blvd, Long Island City, NY
-* Phone: (718) 932-1280
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6IC9G-SHMO (exp. 2027-12-31)
 

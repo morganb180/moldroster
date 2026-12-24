@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/rome-environmental-solutions-testing-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rome, NY (Oneida County)
 * Address: 8041 River Rd, Rome, NY
-* Phone: (315) 794-7946
 * Mold Assessment Contractor License (SH125) #25-6LJXB-SHMO (exp. 2027-10-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1302

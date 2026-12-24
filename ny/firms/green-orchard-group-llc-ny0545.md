@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-orchard-group-llc-ny0545/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 39-27 29th St Suite 1, Long Island City, NY
-* Phone: (212) 219-8261
-* Website: https://greenorchardgroup.com/
 * Google rating: 5.0 from 339 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z373-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-6ZE6H-SHMO (exp. 2028-03-31)

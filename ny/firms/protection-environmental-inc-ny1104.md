@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/protection-environmental-inc-ny1104/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New City, NY (Rockland County)
 * Address: 11 Adam Pl, New City, NY
-* Phone: (845) 893-9941
 * Mold Assessment Contractor License (SH125) #25-65NRK-SHMO (exp. 2027-03-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1104

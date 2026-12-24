@@ -79,7 +79,6 @@ Licensed firm
 
 * John Thomas Edgren (Mold Assessor #MRSA57 (exp. 2028-07-31))
 
-🌐 [moldinspect.org](https://moldinspect.org/)  
 Google rating 4.9 (1,044 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

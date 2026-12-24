@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/inspextro-inc-ny0564/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Forest Hills, NY (Queens County)
 * Address: 118-21 Queens Blvd Suite 505 Forest Hills, Forest Hills, NY
-* Phone: (631) 560-5803
-* Email: home@inspextro.com
-* Website: https://www.inspextro.com/
 * Google rating: 4.9 from 312 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63YEN-SHMO (exp. 2028-08-31)
 

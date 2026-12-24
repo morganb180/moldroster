@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/cromwell-environmental-inc-ny0482/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lawrence, KS (Douglas County)
 * Address: 615 Vermont St, Lawrence, KS
-* Phone: (785) 749-6000
-* Website: http://www.cromwellenv.com/
 * Google rating: 4.7 from 88 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UOSA-SHMO (exp. 2027-06-30)
 

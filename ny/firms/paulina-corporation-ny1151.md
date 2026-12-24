@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/paulina-corporation-ny1151/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Woodhaven, NY (Queens County)
 * Address: 76-24 85th Rd, Woodhaven, NY
-* Phone: (718) 366-7600
 * Mold Assessment Contractor License (SH125) #25-6U8EQ-SHMO (exp. 2027-09-30)
 * Mold Remediation Contractor License (SH126) #25-6HACH-SHMO (exp. 2027-09-30)
 

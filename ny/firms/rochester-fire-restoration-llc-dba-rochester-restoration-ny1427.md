@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rochester-fire-restoration-llc-dba-ro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 1144 Lexington Ave Unit 2, Rochester, NY
-* Phone: (585) 434-3436
-* Email: info@rochesterrestoration.com
-* Website: https://rochesterrestoration.com/
 * Google rating: 5.0 from 126 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ARAN-SHMO (exp. 2028-06-30)
 

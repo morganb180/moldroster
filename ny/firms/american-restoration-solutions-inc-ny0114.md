@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/american-restoration-solutions-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plainview, NY (Nassau County)
 * Address: 39 Werman Ct, Plainview, NY
-* Phone: (516) 927-8263
-* Website: http://americanrestorationsolutions.com/
 * Google rating: 4.9 from 95 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UOY3-SHMO (exp. 2027-09-30)
 

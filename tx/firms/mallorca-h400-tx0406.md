@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/mallorca-h400-tx0406/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Williamson County)
 * Address: 13290 Pond Springs Rd, Austin, TX
-* Phone: (512) 215-8001
 * Mold Remediation Company #RCO1532 (exp. 2028-08-13)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0406

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/lighthouse-restoration-and-constructi
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Boca Raton, FL
 * Address: 22052 Las Brisas Cir, Boca Raton, FL
-* Phone: (201) 410-6595
 * Mold Remediation Company #RCO1672 (exp. 2026-12-29)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0500

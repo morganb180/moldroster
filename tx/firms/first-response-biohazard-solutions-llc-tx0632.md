@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/first-response-biohazard-solutions-ll
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Belton, TX (Bell County)
 * Address: 3003 Amber F 3003 Amber Forest Trl., Belton, TX
-* Phone: (254) 346-5862
 * Mold Remediation Company #RCO1806 (exp. 2028-06-28)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0632

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/p-m-leary-llc-dba-p-m-leary-restorati
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plattsburgh, NY (Clinton County)
 * Address: 4424 Route 22, Plattsburgh, NY
-* Phone: (518) 561-0610
-* Website: https://pmlearyrestoration.com/
 * Google rating: 4.3 from 31 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UEB4-SHMO (exp. 2027-07-31)
 

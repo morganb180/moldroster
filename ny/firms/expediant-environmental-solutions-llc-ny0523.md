@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/expediant-environmental-solutions-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 3657 Albany Post Rd, Poughkeepsie, NY
-* Phone: (845) 229-1437
 * Mold Remediation Contractor License (SH126) #26-6ZLYC-SHMO (exp. 2028-04-30)
 * Mold Assessment Contractor License (SH125) #26-6AGH7-SHMO (exp. 2028-05-31)
 

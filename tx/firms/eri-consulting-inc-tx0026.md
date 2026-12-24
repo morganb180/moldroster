@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/eri-consulting-inc-tx0026/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Tyler, TX (Smith County)
 * Address: 2026 Republic Dr Suite A, Tyler, TX
-* Phone: (903) 534-5001
-* Email: info@ericonsulting.com
-* Website: http://www.ericonsulting.com/
 * Google rating: 5.0 from 37 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0186 (exp. 2027-03-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/360-property-restoration-llc-ny0076/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 49 1/2 Lincoln Ave, Binghamton, NY
-* Phone: (607) 349-5155
-* Website: http://www.360propertyrestoration.com/
 * Google rating: 4.8 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65UJ9-SHMO (exp. 2027-05-31)
 

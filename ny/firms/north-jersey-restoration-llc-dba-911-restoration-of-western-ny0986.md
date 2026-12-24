@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/north-jersey-restoration-llc-dba-911-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oakland, NJ (Bergen County)
 * Address: 141 Long Hill Rd, Oakland, NJ
-* Phone: (201) 961-5656
 * Mold Assessment Contractor License (SH125) #25-6HYJV-SHMO (exp. 2027-06-30)
 * Mold Remediation Contractor License (SH126) #25-6HYJQ-SHMO (exp. 2027-06-30)
 

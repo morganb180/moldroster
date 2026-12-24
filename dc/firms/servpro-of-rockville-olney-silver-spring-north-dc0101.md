@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/servpro-of-rockville-olney-silver-spr
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 530-7400
-* Email: alex@servpro5186.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0101 (goes to Servpro of Rockville-Olney & Silver Spring North and up to 2 other nearby licensed pros)
 

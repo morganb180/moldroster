@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/atc-group-services-llc-ny0024/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 104 E 25th St, New York, NY
-* Phone: (212) 353-8280
-* Website: http://www.atcassociates.com/
 * Google rating: 3.9 from 10 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6SKOX-SHMO (exp. 2028-01-31)
 

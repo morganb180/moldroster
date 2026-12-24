@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/paradigm-environmental-services-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 179 Lake Ave, Rochester, NY
-* Phone: (585) 647-2530
-* Email: info@paradigmenv.com
-* Website: https://paradigmenv.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6I9JN-SHMO (exp. 2028-03-31)
 

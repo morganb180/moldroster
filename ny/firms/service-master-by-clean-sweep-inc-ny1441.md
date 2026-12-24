@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/service-master-by-clean-sweep-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Deer Park, NY (Suffolk County)
 * Address: 40 Brook Ave Unit A, Deer Park, NY
-* Phone: (631) 392-4244
-* Website: https://www.servicemasterrestore.com/servicemaster-restoration-by-clean-sweep/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6L8QC-SHMO (exp. 2027-11-30)
 

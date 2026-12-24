@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/jlc-environmental-consultants-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 243 W 30th St, Suite 701, New York, NY
-* Phone: (212) 420-8119
-* Email: info@jlcenvironmental.com
-* Website: https://www.jlcenvironmental.com/
 * Google rating: 4.8 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IBJT-SHMO (exp. 2027-11-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/steam-team-inc-tx0287/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 1904 W Koenig Ln, Austin, TX
-* Phone: (512) 451-8326
-* Email: info@thesteamteam.com
-* Website: https://www.thesteamteam.com/locations/north-austin-restoration/
 * Google rating: 4.9 from 1276 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1264 (exp. 2028-07-27)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/apache-industrial-services-inc-tx0319
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 250 Assay St Suite 500, Houston, TX
-* Phone: (713) 450-9307
-* Website: http://www.apacheip.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1344 (exp. 2028-05-17)
 * Mold Remediation Company #RCO1344 (exp. 2028-05-17)

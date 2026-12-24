@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/shield-guard-home-inspections-llc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 45 Parkwood St, Albany, NY
-* Phone: (518) 649-9111
-* Email: shieldguardinspections@gmail.com
-* Website: http://www.shieldguardinspections.com/
 * Google rating: 5.0 from 268 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6I7L8-SHMO (exp. 2028-01-31)
 

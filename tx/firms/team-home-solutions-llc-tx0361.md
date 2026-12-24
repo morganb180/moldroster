@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/team-home-solutions-llc-tx0361/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 13380 Telge Rd Suite 802, Cypress, TX
-* Phone: (832) 878-3810
-* Email: erick@team-homesolutions.com
-* Website: https://www.team-homesolutions.com/
 * Google rating: 4.9 from 134 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1444 (exp. 2026-12-15)
 

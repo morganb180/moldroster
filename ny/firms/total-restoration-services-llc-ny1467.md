@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/total-restoration-services-llc-ny1467
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 1 Lepage Pl Suite 100, Syracuse, NY
-* Phone: (315) 422-1937
-* Website: https://trsny.com/
 * Google rating: 4.7 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66HSF-SHMO (exp. 2028-05-31)
 

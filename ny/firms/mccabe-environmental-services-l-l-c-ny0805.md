@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mccabe-environmental-services-l-l-c-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lyndhurst, NJ (Bergen County)
 * Address: 464 Valley Brook Ave, Lyndhurst, NJ
-* Phone: (201) 438-4839
-* Email: info@mccabeenv.com
-* Website: http://www.mccabeenv.com/
 * Google rating: 4.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IF5N-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #25-6IF4H-SHMO (exp. 2028-01-31)

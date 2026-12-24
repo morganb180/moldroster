@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/salvus-group-llc-ny1314/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 31 E 32th St Suite 906, New York, NY
-* Phone: (917) 561-6831
-* Email: dd@salvusgroup.org
-* Website: http://www.salvusgroup.org/
 * Mold Assessment Contractor License (SH125) #25-61GAF-SHMO (exp. 2027-08-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

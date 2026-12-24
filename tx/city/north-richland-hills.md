@@ -40,7 +40,6 @@ Licensed firm
 
 6709 Meadow Crest Dr, North Richland Hills, TX  
 
-🌐 [texinspec.com](https://texinspec.com/)  
 Google rating 4.8 (1,210 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +57,6 @@ Licensed firm
 
 4028 Daley Ave, North Richland Hills, TX  
 
-🌐 [go1priority.com](https://go1priority.com/fort-worth-headquarters/)  
 Google rating 4.2 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -74,7 +72,6 @@ Licensed firm
 
 5750 Rufe Snow Dr Suite 100, North Richland Hills, TX  
 
-🌐 [coyoterestoration.com](https://coyoterestoration.com/)  
 Google rating 4.7 (62 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/simco-enterprises-corp-ny1379/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Queens Village, NY
 * Address: 224-29 Davenport Ave, Queens Village, NY
-* Phone: (718) 464-3200
 * Mold Assessment Contractor License (SH125) #26-675D4-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-674A6-SHMO (exp. 2028-01-31)
 

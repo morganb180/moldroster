@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/emergi-clean-inc-ny0567/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Flemingotn, NJ (Hunterdon County)
 * Address: 207 Old York Rd, Flemingotn, NJ
-* Phone: (908) 587-0980
-* Website: https://emergiclean.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-69YJF-SHMO (exp. 2028-05-31)
 * Mold Remediation Contractor License (SH126) #26-6UPW1-SHMO (exp. 2028-06-30)

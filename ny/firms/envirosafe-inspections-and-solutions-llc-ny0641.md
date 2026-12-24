@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/envirosafe-inspections-and-solutions-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Honeoye, NY (Ontario County)
 * Address: 4617 Allens Hill Rd, Honeoye, NY
-* Phone: (585) 704-4385
-* Website: https://envirosafeinspections.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LQDQ-SHMO (exp. 2027-12-31)
 

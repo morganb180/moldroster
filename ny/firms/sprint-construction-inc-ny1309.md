@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/sprint-construction-inc-ny1309/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 569 Nostrand Ave, Brooklyn, NY
-* Phone: (917) 731-5700
 * Mold Assessment Contractor License (SH125) #26-66L3S-SHMO (exp. 2028-04-30)
 * Mold Remediation Contractor License (SH126) #26-66L3I-SHMO (exp. 2028-04-30)
 

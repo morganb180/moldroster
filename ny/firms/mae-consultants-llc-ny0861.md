@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mae-consultants-llc-ny0861/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 99 Madison Ave Suite 615, New York, NY
-* Phone: (516) 620-2833
-* Email: info@maeconsultants.com
-* Website: http://www.maeconsultants.com/
 * Google rating: 5.0 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63XJR-SHMO (exp. 2026-11-30)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/expert-mold-and-lead-testing-llc-ny05
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monroe, NY (Orange County)
 * Address: 186 Rye Hill Rd, Monroe, NY
-* Phone: (845) 249-1987
 * Mold Assessment Contractor License (SH125) #26-6STTF-SHMO (exp. 2028-03-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0524 (goes to Expert Mold and Lead Testing LLC and up to 2 other nearby licensed pros)

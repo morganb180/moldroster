@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/iflooded-services-inc-dba-iflooded-re
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Rochelle, NY (Westchester County)
 * Address: 20 Burling Ln Floor 4 Office 3, New Rochelle, NY
-* Phone: (800) 874-8146
-* Website: https://ifloodedrestoration.com/locations/ny/water-damage-restoration-westchester/
 * Google rating: 5.0 from 35 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-673FU-SHMO (exp. 2028-01-31)
 

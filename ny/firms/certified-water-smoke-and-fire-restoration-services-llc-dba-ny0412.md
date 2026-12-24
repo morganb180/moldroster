@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/certified-water-smoke-and-fire-restor
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Chatham, NY (Columbia County)
 * Address: 4066 Route 203, North Chatham, NY
-* Phone: (518) 766-9595
-* Email: office@certifiedwsf.com
-* Website: https://certifiedwsf.com/
 * Google rating: 4.7 from 52 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6L761-SHMO (exp. 2027-11-30)
 

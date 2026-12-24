@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/we-do-windows-inc-ny1507/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yaphank, NY (Suffolk County)
 * Address: 14 Old Dock Rd, Yaphank, NY
-* Phone: (631) 924-2707
 * Google rating: 4.5 from 22 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AF3E-SHMO (exp. 2028-05-31)
 

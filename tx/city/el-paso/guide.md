@@ -60,7 +60,6 @@ Licensed firm
 
 13291 Montana Ave, El Paso, TX  
 
-🌐 [lpscientific.com](https://www.lpscientific.com/)  
 Google rating 4.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -76,7 +75,6 @@ Licensed firm
 
 1409 Montana 1409 Montana Ave, El Paso, TX  
 
-🌐 [suncityanalyticalinc.com](http://www.suncityanalyticalinc.com/)  
 Google rating 4.1 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -104,7 +102,6 @@ Licensed firm
 
 1004 Diesel Dr, El Paso, TX  
 
-🌐 [borderdemo-enviro.com](http://www.borderdemo-enviro.com/)  
 Google rating 4.2 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -120,7 +117,6 @@ Licensed firm
 
 5701 N Stanton, El Paso, TX  
 
-🌐 [cleanpathrestoration.com](https://www.cleanpathrestoration.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1778 (exp. 2028-03-16)  

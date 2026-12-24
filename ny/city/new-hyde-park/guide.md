@@ -44,7 +44,6 @@ Licensed firm
 
 2003 Jericho Turnpike, New Hyde Park, NY  
 
-🌐 [mjengineers.com](https://mjengineers.com/)  
 Google rating 4.6 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 900 3rd Ave, New Hyde park, NY  
 
-🌐 [nesco.cc](http://www.nesco.cc/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +98,6 @@ Licensed firm
 
 1208 Jericho Turnpike, New Hyde Park, NY  
 
-🌐 [restorationmastersny.com](https://restorationmastersny.com/)  
 Google rating 5.0 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

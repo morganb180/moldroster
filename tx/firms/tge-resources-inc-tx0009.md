@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/tge-resources-inc-tx0009/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 8048 Northcourt Rd, Houston, TX
-* Phone: (713) 744-5876
-* Email: rdfranks@tgeresources.com
-* Website: https://tgeresources.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0123 (exp. 2028-01-08)
 

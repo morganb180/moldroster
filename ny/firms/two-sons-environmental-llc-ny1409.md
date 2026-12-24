@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/two-sons-environmental-llc-ny1409/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jericho, NY (Nassau County)
 * Address: 471 N Broadway #308, Jericho, NY
-* Phone: (516) 287-4159
-* Website: http://www.twosonsenv.com/index.php?option=com_qcontacts&view=contact&id=1&Itemid=176
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67VVV-SHMO (exp. 2027-11-30)
 * Mold Assessment Contractor License (SH125) #25-67VO9-SHMO (exp. 2027-11-30)

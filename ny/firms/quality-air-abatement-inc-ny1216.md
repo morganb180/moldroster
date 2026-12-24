@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/quality-air-abatement-inc-ny1216/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jackson Heights, NY (Queens County)
 * Address: 82-11 37th Ave Suite Ll-20, Jackson Heights, NY
-* Phone: (917) 499-6522
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HRF4-SHMO (exp. 2027-07-31)
 

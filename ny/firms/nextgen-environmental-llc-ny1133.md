@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/nextgen-environmental-llc-ny1133/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Horseheads, NY (Chemung County)
 * Address: 2300 Grand Central Ave, Horseheads, NY
-* Phone: (607) 442-6653
-* Email: info@nynextgen.com
-* Website: http://www.nynextgen.com/
 * Google rating: 5.0 from 73 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-64FFK-SHMO (exp. 2026-12-31)
 

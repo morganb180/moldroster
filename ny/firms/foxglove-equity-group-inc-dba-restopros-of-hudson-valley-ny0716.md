@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/foxglove-equity-group-inc-dba-restopr
 * Licensed by NYS DOL (New York State Department of Labor)
 * Latham, NY (Albany County)
 * Address: 6 Northway Ln Suite B05, Latham, NY
-* Phone: (518) 818-6536
-* Email: rphudsonvalley@restopros.co
-* Website: https://www.restopros.co/ny-hudson-valley/
 * Google rating: 5.0 from 51 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67LA4-SHMO (exp. 2027-12-31)
 

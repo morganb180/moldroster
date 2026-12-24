@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stohl-remediation-services-inc-ny1264
 * Licensed by NYS DOL (New York State Department of Labor)
 * Orchard Park, NY (Erie County)
 * Address: 3860 California Rd, Orchard Park, NY
-* Phone: (716) 312-0070
-* Website: https://www.stohlenvironmental.com/
 * Google rating: 4.9 from 34 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SD99-SHMO (exp. 2028-01-31)
 

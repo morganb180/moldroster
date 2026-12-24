@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/pacer-services-llc-tx0461/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Missouri City, TX (Fort Bend County)
 * Address: 3902 N Caulder Way, Missouri City, TX
-* Phone: (281) 638-7344
 * Mold Remediation Company #RCO1619 (exp. 2028-03-10)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0461

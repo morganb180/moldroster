@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-air-care-llc-dba-white-plains-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 63 Chatterton Ave Apt 2, White Plains, NY
-* Phone: (914) 323-8019
-* Email: moldaircare@gmail.com
-* Website: http://www.moldaircare.com/
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69QH4-SHMO (exp. 2028-07-31)
 

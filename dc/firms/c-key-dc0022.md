@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/c-key-dc0022/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (813) 506-9657
-* Email: cameron@themoldsolution.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0022 (goes to C. Key and up to 2 other nearby licensed pros)
 

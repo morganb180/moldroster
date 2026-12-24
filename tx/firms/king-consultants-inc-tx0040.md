@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/king-consultants-inc-tx0040/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 1205 E 46th St, Lubbock, TX
-* Phone: (806) 763-6157
-* Website: http://kingcompanies.net/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1010 (exp. 2028-03-26)
 

@@ -67,7 +67,6 @@ Licensed firm
 
 61 Glen Head Rd, Glen Head, NY  
 
-🌐 [victoryrestorationandcleaning.com](http://www.victoryrestorationandcleaning.com/)  
 Google rating 3.9 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

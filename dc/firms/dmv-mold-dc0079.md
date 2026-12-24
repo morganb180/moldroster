@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/dmv-mold-dc0079/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 379-1715
-* Email: dmvmold@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0079 (goes to DMV Mold and up to 2 other nearby licensed pros)
 

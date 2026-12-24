@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/amg-environmental-services-corp-ny015
 * Licensed by NYS DOL (New York State Department of Labor)
 * Whitestone, NY (Queens County)
 * Address: 13915 14th Ave, Whitestone, NY
-* Phone: (917) 939-0019
 * Mold Assessment Contractor License (SH125) #25-6TOBS-SHMO (exp. 2027-04-30)
 * Mold Remediation Contractor License (SH126) #24-63SJF-SHMO (exp. 2026-11-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/911-renovation-llc-dba-restoration-op
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hawthorne, NY (Westchester County)
 * Address: 171 Brady Ave, Hawthorne, NY
-* Phone: (914) 847-0340
-* Website: https://restorationoperators.com/
 * Google rating: 4.8 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6T86Q-SHMO (exp. 2027-03-31)
 

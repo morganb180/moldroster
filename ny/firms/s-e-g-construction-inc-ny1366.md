@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/s-e-g-construction-inc-ny1366/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 3371 Harlem Rd Rear, Buffalo, NY
-* Phone: (716) 602-9105
-* Email: stacy@segconstructioninc.com
-* Website: https://www.segconstructioninc.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S7J6-SHMO (exp. 2028-05-31)
 

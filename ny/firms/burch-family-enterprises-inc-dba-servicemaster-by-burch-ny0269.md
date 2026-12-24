@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/burch-family-enterprises-inc-dba-serv
 * Licensed by NYS DOL (New York State Department of Labor)
 * Otego, NY (Otsego County)
 * Address: 13 Railroad St, Otego, NY
-* Phone: (607) 988-2516
-* Website: https://servicemasterrestore.com/servicemaster-by-burch
 * Google rating: 4.9 from 27 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SKER-SHMO (exp. 2028-05-31)
 

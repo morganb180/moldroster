@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mj-s-contracting-services-inc-ny0794/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Waterville, NY (Oneida County)
 * Address: 7722 State Route 20, Waterville, NY
-* Phone: (315) 202-4006
-* Email: info@mjcsi.com
-* Website: https://mjcsi.com/
 * Mold Remediation Contractor License (SH126) #25-6TJ74-SHMO (exp. 2027-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

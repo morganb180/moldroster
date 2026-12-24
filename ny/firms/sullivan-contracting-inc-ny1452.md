@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/sullivan-contracting-inc-ny1452/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Sauquoit, NY (Oneida County)
 * Address: 9362 Paris Hill Rd, Sauquoit, NY
-* Phone: (315) 737-3827
 * Google rating: 3.9 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I7EJ-SHMO (exp. 2028-04-30)
 

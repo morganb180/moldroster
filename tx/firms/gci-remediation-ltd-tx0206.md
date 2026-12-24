@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/gci-remediation-ltd-tx0206/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 14955 Bulverde Rd, San Antonio, TX
-* Phone: (210) 490-7108
-* Website: https://www.gcirem.com/
 * Mold Remediation Company #RCO0103 (exp. 2028-03-22)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

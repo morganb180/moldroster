@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/nova-environmental-solutions-dc0061/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (678) 559-4123
-* Email: amyllast@hotmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0061 (goes to NoVA Environmental Solutions and up to 2 other nearby licensed pros)
 

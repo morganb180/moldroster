@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/dayton-environmental-testing-llc-ny03
 * Licensed by NYS DOL (New York State Department of Labor)
 * Dayton, OH (Montgomery County)
 * Address: 2750-B Indian Ripple Rd Suite 211, Dayton, OH
-* Phone: (937) 751-7872
-* Website: http://www.daytontesting.com/
 * Google rating: 4.7 from 20 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-661VG-SHMO (exp. 2028-04-30)
 

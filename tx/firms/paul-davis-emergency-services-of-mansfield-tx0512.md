@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/paul-davis-emergency-services-of-mans
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mansfield, TX (Tarrant County)
 * Address: 5300 Hidden Valley Ct, Mansfield, TX
-* Phone: (817) 319-2111
 * Mold Remediation Company #RCO1684 (exp. 2027-03-25)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0512

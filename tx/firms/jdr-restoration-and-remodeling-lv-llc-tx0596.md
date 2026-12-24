@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/jdr-restoration-and-remodeling-lv-llc
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Haltom City, TX (Tarrant County)
 * Address: 5960 Lower Birdville Rd C3, Haltom City, TX
-* Phone: (972) 584-7961
-* Email: info@jdrrestoration.com
-* Website: https://jdrrestoration.com/
 * Google rating: 4.9 from 292 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1770 (exp. 2028-03-05)
 

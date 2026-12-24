@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/angstrom-environmental-earth-building
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Greenbush, NY (Rensselaer County)
 * Address: 2 Budd Ln, Suite 1, East Greenbush, NY
-* Phone: (518) 330-7732
-* Website: http://angstromenvironmental.com/
 * Google rating: 4.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IBSI-SHMO (exp. 2027-11-30)
 

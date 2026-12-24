@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/wsp-usa-inc-tx0165/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * New York, NY
 * Address: 1 Penn Plz 4th Floor, New York, NY
-* Phone: (716) 395-2349
-* Website: https://www.wsp.com/
 * Google rating: 4.6 from 37 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1287 (exp. 2027-07-02)
 

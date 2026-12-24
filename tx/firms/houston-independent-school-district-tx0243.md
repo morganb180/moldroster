@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/houston-independent-school-district-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 250 McCarty St Bldg 32 Attn: Norris G Schexider Jr, Houston, TX
-* Phone: (713) 676-9464
 * Mold Remediation Company #RCO1005 (exp. 2027-12-02)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0243

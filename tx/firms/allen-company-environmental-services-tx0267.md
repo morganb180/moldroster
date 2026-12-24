@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/allen-company-environmental-services-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 2401 E Loop 820 N, Fort Worth, TX
-* Phone: (817) 887-9801
 * Mold Remediation Company #RCO1188 (exp. 2028-02-07)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0267 (goes to Allen & Company Environmental Services and up to 2 other nearby licensed pros)

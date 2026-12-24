@@ -26,7 +26,6 @@ Licensed firm
 
 PO Box 2623, Lindale, TX  
 
-🌐 [bradyenvironmental.com](http://bradyenvironmental.com/)  
 Google rating 4.1 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -42,7 +41,6 @@ Licensed firm
 
 2026 Republic Dr Suite A, Tyler, TX  
 
-🌐 [ericonsulting.com](http://www.ericonsulting.com/)  
 Google rating 5.0 (37 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -144,7 +142,6 @@ Licensed firm
 
 3933 Fm 344 E, Tyler, TX  
 
-🌐 [aqatexas.com](https://www.aqatexas.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

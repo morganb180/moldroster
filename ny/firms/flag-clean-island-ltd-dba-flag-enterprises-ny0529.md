@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/flag-clean-island-ltd-dba-flag-enterp
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lindenhurst, NY (Suffolk County)
 * Address: 840 Wellwood Ave, Lindenhurst, NY
-* Phone: (631) 226-9800
-* Website: http://flagenterprises.net/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6iO4H-SHMO (exp. 2028-02-29)
 

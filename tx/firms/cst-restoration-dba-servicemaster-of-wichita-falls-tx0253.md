@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/cst-restoration-dba-servicemaster-of-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Wichita Falls, TX
 * Address: 7940 Seymour Hwy, Wichita Falls, TX
-* Phone: (940) 723-4722
-* Website: http://servicemasterwichitafalls.com/
 * Google rating: 4.5 from 99 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1091 (exp. 2028-05-19)
 

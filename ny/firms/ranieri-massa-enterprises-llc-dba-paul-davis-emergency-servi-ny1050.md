@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ranieri-massa-enterprises-llc-dba-pau
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jamesville, NY (Onondaga County)
 * Address: 6341 Ledgewood Dr, Jamesville, NY
-* Phone: (315) 565-4150
-* Website: https://east-onondaga-county.pauldavis.com/
 * Google rating: 4.6 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6A9OI-SHMO (exp. 2028-07-31)
 

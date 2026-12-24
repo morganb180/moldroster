@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/high-peaks-home-inspectional-srvs-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glenmont, NY (Albany County)
 * Address: 51 Hancock Dr, Glenmont, NY
-* Phone: (518) 429-0011
-* Email: pete@highpeakshomeinspectionalsrvs.llc
-* Website: http://www.highpeakshomeinspectionalsrvs.llc/
 * Google rating: 5.0 from 88 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZE1K-SHMO (exp. 2028-01-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/western-systems-corporation-ny1502/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jamaica, NY (Queens County)
 * Address: 15067 115th Dr, Jamaica, NY
-* Phone: (347) 523-0020
 * Mold Assessment Contractor License (SH125) #25-6TQ3G-SHMO (exp. 2027-05-31)
 * Mold Remediation Contractor License (SH126) #25-6TQ3F-SHMO (exp. 2027-07-31)
 

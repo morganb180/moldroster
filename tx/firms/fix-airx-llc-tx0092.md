@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/fix-airx-llc-tx0092/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lewisville, TX (Denton County)
 * Address: 4400 State Hwy 121 Suite 300-1228, Lewisville, TX
-* Phone: (469) 224-7774
-* Email: sales@iaqrx.com
-* Website: https://iaqrx.com/
 * Google rating: 5.0 from 221 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1171 (exp. 2027-01-30)
 

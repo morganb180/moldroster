@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/hillmann-consulting-llc-ny0681/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Union, NJ
 * Address: 1600 Route 22 E Suite 107, Union, NJ
-* Phone: (908) 688-7800
-* Website: http://www.hillmannconsulting.com/
 * Google rating: 4.6 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZVU4-SHMO (exp. 2028-03-31)
 

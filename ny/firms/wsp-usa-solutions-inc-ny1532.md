@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/wsp-usa-solutions-inc-ny1532/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: One Penn Plaza, 4th Floor, New York, NY
-* Phone: (212) 465-5000
-* Website: https://www.wsp.com/
 * Google rating: 4.6 from 37 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65YUR-SHMO (exp. 2027-03-31)
 

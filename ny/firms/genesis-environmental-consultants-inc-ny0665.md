@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/genesis-environmental-consultants-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 3353 Vernon Blvd 1st Fl, Astoria, NY
-* Phone: (718) 932-8505
-* Website: http://genesiseci.com/
 * Google rating: 4.8 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ACF1-SHMO (exp. 2028-04-30)
 

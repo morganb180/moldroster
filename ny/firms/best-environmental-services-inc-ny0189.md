@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/best-environmental-services-inc-ny018
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 439E 135th St Apt.1E, Bronx, NY
-* Phone: (347) 591-2002
 * Mold Assessment Contractor License (SH125) #25-6TEQF-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #26-63BVY-SHMO (exp. 2028-08-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/houston-home-inspections-pllc-tx0109/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 32302 Tamina Rd A-1, Magnolia, TX
-* Phone: (713) 408-1129
-* Email: office@houstoninspect.com
-* Website: http://www.houstoninspect.com/
 * Google rating: 5.0 from 474 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1201 (exp. 2027-12-26)
 

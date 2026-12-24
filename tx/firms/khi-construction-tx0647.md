@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/khi-construction-tx0647/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 16518 House Hahl Rd, Cypress, TX
-* Phone: (281) 343-3140
-* Email: info@khi-restoration.com
-* Website: https://khi-restoration.com/
 * Google rating: 4.7 from 86 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1821 (exp. 2028-08-23)
 

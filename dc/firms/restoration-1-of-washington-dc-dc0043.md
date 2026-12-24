@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/restoration-1-of-washington-dc-dc0043
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 335-4820
-* Email: mike.coates@restoration1.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0043 (goes to Restoration 1 of Washington DC and up to 2 other nearby licensed pros)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/bms-cat-of-new-jersey-llc-ny0190/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fairfield, NJ (Essex County)
 * Address: 10 Washington Ave Unit #b, Fairfield, NJ
-* Phone: (877) 730-1948
-* Website: https://www.bmscat.com/locations/new-jersey/
 * Google rating: 3.8 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UJ38-SHMO (exp. 2027-08-31)
 

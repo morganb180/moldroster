@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/premium-maintenance-service-corp-ny10
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hudson, NY (Columbia County)
 * Address: 108 Hallenbeck Rd, Hudson, NY
-* Phone: (518) 821-3355
-* Email: artpremiumco@yahoo.com
-* Website: https://hudsonhomemoldremediation.com/
 * Google rating: 4.9 from 153 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ACIX-SHMO (exp. 2028-07-31)
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/cromwell-environmental-dc0140/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (785) 248-5001
-* Email: cidol@cromwellenv.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0140 (goes to Cromwell Environmental and up to 2 other nearby licensed pros)
 

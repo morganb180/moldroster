@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/omni-pros-restoration-tx0573/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * College Station, TX (Brazos County)
 * Address: 12729 Sh-30, College Station, TX
-* Phone: (979) 450-4504
-* Email: admin@omni-pros.com
-* Website: https://omni-pros.com/
 * Google rating: 4.9 from 77 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1746 (exp. 2027-12-15)
 

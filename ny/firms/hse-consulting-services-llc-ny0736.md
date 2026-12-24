@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hse-consulting-services-llc-ny0736/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cicero, NY (Onondaga County)
 * Address: 8636 Brewerton Rd, Cicero, NY
-* Phone: (315) 698-1438
-* Email: bking@hseconsultingservices.com
-* Website: http://www.hseconsultingservices.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IPRC-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/guarantee-restoration-services-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Baton Rouge, LA (Out of State/unknown County)
 * Address: 16248 Perkins Rd, Baton Rouge, LA
-* Phone: (225) 753-8682
-* Email: info@guaranteerestoration.com
-* Website: https://www.guaranteerestoration.com/
 * Google rating: 4.6 from 182 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1830 (exp. 2028-09-30)
 

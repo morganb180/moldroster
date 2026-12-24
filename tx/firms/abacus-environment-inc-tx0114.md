@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/abacus-environment-inc-tx0114/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 5445 LA Sierra Dr Suite 450, Dallas, TX
-* Phone: (214) 363-0099
-* Website: https://www.abacusenvironment.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1221 (exp. 2027-02-10)
 

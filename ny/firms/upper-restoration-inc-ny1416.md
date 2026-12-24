@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/upper-restoration-inc-ny1416/
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Babylon, NY (Suffolk County)
 * Address: 72 Otis St, West Babylon, NY
-* Phone: (516) 777-7001
-* Email: info@upperrestoration.com
-* Website: https://upperrestoration.com/
 * Google rating: 5.0 from 213 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63A9U-SHMO (exp. 2026-12-31)
 

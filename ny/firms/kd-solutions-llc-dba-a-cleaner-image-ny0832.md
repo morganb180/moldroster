@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/kd-solutions-llc-dba-a-cleaner-image-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Webster, NY (Monroe County)
 * Address: 150 Orchard St, Webster, NY
-* Phone: (585) 377-1960
-* Website: https://www.a-cleaner-image.com/
 * Google rating: 4.8 from 197 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65KAV-SHMO (exp. 2027-04-30)
 * Mold Remediation Contractor License (SH126) #26-6ZUSA-SHMO (exp. 2028-03-31)

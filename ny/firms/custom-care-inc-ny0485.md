@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/custom-care-inc-ny0485/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 217 Knickerbocker Ave, Bohemia, NY
-* Phone: (631) 654-1225
-* Email: customcare10@yahoo.com
-* Website: http://customcareny.com/
 * Google rating: 4.8 from 21 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S6RZ-SHMO (exp. 2028-04-30)
 

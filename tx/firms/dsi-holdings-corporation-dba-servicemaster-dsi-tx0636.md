@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/dsi-holdings-corporation-dba-servicem
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Downers Grove, IL (Out of State/unknown County)
 * Address: 2400 Wisconsin Ave, Downers Grove, IL
-* Phone: (630) 949-3425
-* Website: https://servicemasterrestore.com/servicemaster-dsi-downers-grove
 * Google rating: 4.9 from 317 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1810 (exp. 2028-07-05)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/fastact-restoration-llc-ny0527/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Airmont, NY (Rockland County)
 * Address: 29 Smith Hill Rd, Airmont, NY
-* Phone: (845) 931-4444
-* Email: info@fastactrestoration.com
-* Website: https://fastactrestoration.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IKIV-SHMO (exp. 2027-12-31)
 

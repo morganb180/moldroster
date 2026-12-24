@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/arch-environmental-compliance-service
 * Licensed by NYS DOL (New York State Department of Labor)
 * Burnt Hills, NY (Saratoga County)
 * Address: 333 Kingsley Rd, Burnt Hills, NY
-* Phone: (518) 698-9832
 * Google rating: 3.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67NFD-SHMO (exp. 2027-10-31)
 

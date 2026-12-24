@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/green-island-group-corporative-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 380 Central Ave, Bohemia, NY
-* Phone: (631) 456-3720
-* Email: gig@greenislandgroupny.com
-* Website: https://www.greenislandgroupny.com/
 * Google rating: 4.7 from 34 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-64DVX-SHMO (exp. 2026-12-31)
 

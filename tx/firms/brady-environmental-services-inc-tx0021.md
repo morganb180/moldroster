@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/brady-environmental-services-inc-tx00
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lindale, TX (Smith County)
 * Address: PO Box 2623, Lindale, TX
-* Phone: (903) 882-6865
-* Website: http://bradyenvironmental.com/
 * Google rating: 4.1 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0162 (exp. 2028-02-15)
 

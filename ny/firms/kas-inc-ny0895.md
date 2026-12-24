@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kas-inc-ny0895/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plattsburgh, NY (Clinton County)
 * Address: 13 Latour Ave, Suite 204, Plattsburgh, NY
-* Phone: (518) 563-9445
-* Email: info@kas-consulting.com
-* Website: https://www.kas-consulting.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXG1-SHMO (exp. 2028-03-31)
 

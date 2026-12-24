@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sage-builders-syndicate-inc-ny1313/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Centerport, NY (Suffolk County)
 * Address: 12 Little Neck Rd 101, Centerport, NY
-* Phone: (860) 908-3284
-* Email: estimating@sagerdc.com
-* Website: https://sagerdc.com/
 * Mold Assessment Contractor License (SH125) #25-64P5N-SHMO (exp. 2027-01-31)
 * Mold Remediation Contractor License (SH126) #25-64QOY-SHMO (exp. 2027-01-31)
 

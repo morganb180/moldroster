@@ -41,7 +41,6 @@ Licensed firm
 
 1621 County Rd 269, Leander, TX  
 
-🌐 [badcompany-inc.com](https://badcompany-inc.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1302 (exp. 2027-08-21)  

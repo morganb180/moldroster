@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/rath-enterprises-dc0014/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 636-7529
-* Email: mabrown@rathinc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0014 (goes to Rath Enterprises and up to 2 other nearby licensed pros)
 

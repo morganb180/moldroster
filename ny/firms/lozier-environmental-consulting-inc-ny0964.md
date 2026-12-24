@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/lozier-environmental-consulting-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 2011 E Main St, Rochester, NY
-* Phone: (585) 654-9080
-* Email: support@lozierenv.com
-* Website: https://www.lozierenv.com/
 * Google rating: 4.8 from 92 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TX17-SHMO (exp. 2027-06-30)
 

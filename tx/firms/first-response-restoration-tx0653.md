@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/first-response-restoration-tx0653/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 16011 Hollister St Suite C, Houston, TX
-* Phone: (281) 460-5870
-* Website: https://www.1strestore.com/water-damage-restoration-houston-tx
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1827 (exp. 2028-09-16)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/national-catastrophe-restoration-inc-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Wichita, KS
 * Address: 8447 E 35th E 35th North, Wichita, KS
-* Phone: (316) 636-5700
-* Email: info@ncricat.com
-* Website: https://ncricat.com/
 * Google rating: 3.7 from 49 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1043 (exp. 2028-04-23)
 

@@ -43,7 +43,6 @@ Licensed firm
 
 1235 30th Dr, Astoria, NY  
 
-🌐 [amiantosenvironmental.com](http://www.amiantosenvironmental.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 31-33 31 St 2FL, Astoria, NY  
 
-🌐 [athenica.com](http://athenica.com/)  
 Google rating 4.1 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -112,7 +110,6 @@ Licensed firm
 
 18-65B Steinway St, Astoria, NY  
 
-🌐 [environmentalservicesnyc.com](http://www.environmentalservicesnyc.com/about-us)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6U649-SHMO (exp. 2027-10-31)  
@@ -127,7 +124,6 @@ Licensed firm
 
 3353 Vernon Blvd 1st Fl, Astoria, NY  
 
-🌐 [genesiseci.com](http://genesiseci.com/)  
 Google rating 4.8 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -160,7 +156,6 @@ Licensed firm
 
 36-16 19th Ave, Astoria, NY  
 
-🌐 [abccci.com](http://www.abccci.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -188,7 +183,6 @@ Licensed firm
 
 19-38 38th St, Astoria, NY  
 
-🌐 [gothamcitygeneralcontracting.com](http://gothamcitygeneralcontracting.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

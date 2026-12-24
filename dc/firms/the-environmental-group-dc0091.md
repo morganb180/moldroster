@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/the-environmental-group-dc0091/
 * Mold assessment, Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 210-9500
-* Email: mherold@tegservices.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0091 (goes to The Environmental Group and up to 2 other nearby licensed pros)
 

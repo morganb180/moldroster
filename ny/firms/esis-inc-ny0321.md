@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/esis-inc-ny0321/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Philadelphia, PA
 * Address: 436 Walnut St, Philadelphia, PA
-* Phone: (215) 640-4079
-* Email: info@esis.com
-* Website: https://www.esis.com/esis-en/
 * Google rating: 1.1 from 87 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IPBU-SHMO (exp. 2027-12-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/j-s-held-llc-tx0068/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Summit, NJ (Out of State/unknown County)
 * Address: 19 Chatham Rd, Summit, NJ
-* Phone: (609) 731-2565
-* Website: https://jsheld.com/
 * Google rating: 4.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1118 (exp. 2028-01-03)
 

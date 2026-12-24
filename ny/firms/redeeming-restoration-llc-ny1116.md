@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/redeeming-restoration-llc-ny1116/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Holland Patent, NY (Oneida County)
 * Address: 185 Redeeming Ln, Holland Patent, NY
-* Phone: (315) 335-6235
-* Website: https://www.redeemingrestoration.com/
 * Google rating: 4.9 from 65 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69O5S-SHMO (exp. 2028-07-31)
 

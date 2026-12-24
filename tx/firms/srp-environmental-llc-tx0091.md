@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/srp-environmental-llc-tx0091/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Shreveport, LA
 * Address: 348 Aero Dr, Shreveport, LA
-* Phone: (936) 446-8227
-* Website: http://srpenvironmental.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1170 (exp. 2026-10-31)
 

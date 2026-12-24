@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/pro-tech-solutions-group-llc-tx0483/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 10006 Thurleigh St, Houston, TX
-* Phone: (832) 850-7455
 * Mold Remediation Company #RCO1651 (exp. 2028-08-25)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0483

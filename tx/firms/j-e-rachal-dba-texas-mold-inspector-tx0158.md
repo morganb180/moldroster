@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/j-e-rachal-dba-texas-mold-inspector-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Liberty Hill, TX (Williamson County)
 * Address: 209 Double Mountain Rd, Liberty Hill, TX
-* Phone: (832) 992-6653
-* Email: info@texasmoldinspectors.com
-* Website: https://www.texasmoldinspectors.com/
 * Mold Assessment Company #ACO1280 (exp. 2027-05-18)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

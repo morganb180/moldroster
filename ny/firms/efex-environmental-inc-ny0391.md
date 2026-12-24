@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/efex-environmental-inc-ny0391/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 799 Park Ave, Albany, NY
-* Phone: (646) 350-9079
-* Email: efexenvironmentalservices@gmail.com
-* Website: https://www.efexenviro.com/index.php?route=list&menu_type_name=contact&menu_id=197
 * Mold Assessment Contractor License (SH125) #26-6SIC9-SHMO (exp. 2028-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/u-s-environmental-abatement-corp-ny13
 * Licensed by NYS DOL (New York State Department of Labor)
 * Westbury, NY (Nassau County)
 * Address: 558 Union Ave, Westbury, NY
-* Phone: (800) 300-8734
-* Email: usenvironmental1@gmail.com
-* Website: https://www.usenvironmentalabatement.com/contact-us.html
 * Mold Remediation Contractor License (SH126) #26-6I9CK-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

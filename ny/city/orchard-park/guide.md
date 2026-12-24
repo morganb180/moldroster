@@ -46,7 +46,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [msanalytical.com](https://www.msanalytical.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-63XK3-SHMO (exp. 2028-09-30)  
@@ -61,7 +60,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [stohlenvironmental.com](https://www.stohlenvironmental.com/)  
 Google rating 4.9 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -89,7 +87,6 @@ Licensed firm
 
 3689 California Rd, Orchard Park, NY  
 
-🌐 [puroclean.com](https://www.puroclean.com/orchard-park-ny-puroclean-property-damage-restoration)  
 Google rating 4.4 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -105,7 +102,6 @@ Licensed firm
 
 3860 California Rd, Orchard Park, NY  
 
-🌐 [stohlenvironmental.com](https://www.stohlenvironmental.com/)  
 Google rating 4.9 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

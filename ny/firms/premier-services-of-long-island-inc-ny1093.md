@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/premier-services-of-long-island-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 22231-28 Fifth Ave, Ronkonkoma, NY
-* Phone: (631) 648-9702
-* Website: https://www.lipremier.net/
 * Google rating: 4.7 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64Q3O-SHMO (exp. 2027-01-31)
 * Mold Remediation Contractor License (SH126) #25-64Q48-SHMO (exp. 2027-01-31)

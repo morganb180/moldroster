@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/encorus-group-engineering-p-c-ny0631/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Springville, NY (Erie County)
 * Address: 23 Mechanic St, Springville, NY
-* Phone: (716) 592-3980
-* Email: tlowry@encorus.com
-* Website: https://encorus.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6LI3E-SHMO (exp. 2028-01-31)
 

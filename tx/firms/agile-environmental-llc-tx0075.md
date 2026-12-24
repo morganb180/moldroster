@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/agile-environmental-llc-tx0075/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 13511 S Tracewood Bend, Houston, TX
-* Phone: (832) 512-3132
 * Mold Assessment Company #ACO1130 (exp. 2028-06-17)
 * Mold Remediation Company #RCO1252 (exp. 2028-03-06)
 

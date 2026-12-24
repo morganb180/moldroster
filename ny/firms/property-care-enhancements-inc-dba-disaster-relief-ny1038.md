@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/property-care-enhancements-inc-dba-di
 * Licensed by NYS DOL (New York State Department of Labor)
 * Collins, NY (Erie County)
 * Address: 3515 Brown St, Collins, NY
-* Phone: (716) 560-7525
-* Website: https://www.wnydisasterrelief.com/
 * Google rating: 5.0 from 297 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZPV8-SHMO (exp. 2028-03-31)
 

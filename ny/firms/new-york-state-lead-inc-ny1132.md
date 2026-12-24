@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-state-lead-inc-ny1132/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1486 Union St, Brooklyn, NY
-* Phone: (718) 467-1500
-* Website: https://newyorkstatelead.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJ7O-SHMO (exp. 2027-03-31)
 * Mold Assessment Contractor License (SH125) #25-6TJ7R-SHMO (exp. 2027-03-31)

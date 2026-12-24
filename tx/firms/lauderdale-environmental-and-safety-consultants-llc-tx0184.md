@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/lauderdale-environmental-and-safety-c
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dripping Springs, TX (Hays County)
 * Address: 485 Miss Don Miss Donna Ln Miss Donna Ln, Dripping Springs, TX
-* Phone: (512) 557-5613
-* Website: http://indoormoldinspectortexas.com/
 * Google rating: 3.5 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1306 (exp. 2028-02-03)
 

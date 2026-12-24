@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/tks-reconstruction-2-llc-dba-servpro-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmsford, NY (Westchester County)
 * Address: 11 Clearbrook Rd, Elmsford, NY
-* Phone: (860) 826-5169
-* Website: https://www.servpro.com/locations/ny/servpro-of-tarrytown-elmsford
 * Google rating: 4.9 from 92 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UNCN-SHMO (exp. 2027-07-31)
 

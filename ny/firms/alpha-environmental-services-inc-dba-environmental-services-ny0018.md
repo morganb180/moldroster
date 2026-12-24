@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/alpha-environmental-services-inc-dba-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lynbrook, NY (Nassau County)
 * Address: 185 Merrick Rd Suite Lla, Lynbrook, NY
-* Phone: (917) 517-1860
-* Website: https://alphaenvs.com/about-us/
 * Mold Remediation Contractor License (SH126) #25-6HIGI-SHMO (exp. 2027-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/apex-mold-specialists-inc-ny0054/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2679 E 64th St, Brooklyn, NY
-* Phone: (800) 217-6897
-* Website: https://www.apexmoldremoval.com/
 * Google rating: 5.0 from 218 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HE5H-SHMO (exp. 2027-07-31)
 * Mold Remediation Contractor License (SH126) #25-6HE59-SHMO (exp. 2027-07-31)

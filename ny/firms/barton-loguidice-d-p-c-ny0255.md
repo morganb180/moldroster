@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/barton-loguidice-d-p-c-ny0255/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Liverpool, NY (Onondaga County)
 * Address: 443 Electronics Pkwy, Liverpool, NY
-* Phone: (315) 457-5200
-* Email: info@bartonandloguidice.com
-* Website: http://www.bartonandloguidice.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SNNY-SHMO (exp. 2028-02-29)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/eco-restoration-cleaning-services-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * League City, TX (Galveston County)
 * Address: 2951 Marina Bay Dr Suite 367-130, League City, TX
-* Phone: (832) 783-0022
 * Mold Remediation Company #RCO1620 (exp. 2028-02-29)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0462

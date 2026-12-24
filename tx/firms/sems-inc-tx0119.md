@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/sems-inc-tx0119/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Baton Rouge, LA (Out of State/unknown County)
 * Address: 11628 S Choctaw Dr, Baton Rouge, LA
-* Phone: (225) 924-2002
-* Email: info@semsinc.net
-* Website: https://www.semsinc.net/about/locations/baton-rouge/
 * Google rating: 4.6 from 20 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1229 (exp. 2027-09-05)
 

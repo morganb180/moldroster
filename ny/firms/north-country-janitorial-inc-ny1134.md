@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/north-country-janitorial-inc-ny1134/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glens Falls, NY (Warren County)
 * Address: 188 Dix Ave, Glens Falls, NY
-* Phone: (518) 793-8750
-* Email: ncj@northcountryjanitorial.com
-* Website: http://www.northcountryjanitorial.com/
 * Google rating: 3.4 from 40 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UXQU-SHMO (exp. 2027-07-31)
 

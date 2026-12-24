@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/proservice-environmental-llc-ny1099/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Matthews, NC (Mecklenburg County)
 * Address: 604 Brown Creek Dr, Matthews, NC
-* Phone: (908) 456-2900
 * Mold Remediation Contractor License (SH126) #25-6I5BU-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6I49G-SHMO (exp. 2027-12-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/moldtestinglongislandny-inc-dba-mold-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saint James, NY (Suffolk County)
 * Address: 516 Long Beach Rd, Saint James, NY
-* Phone: (631) 335-2341
-* Email: tom@moldtestinglongislandny.com
-* Website: http://www.moldtestinglongislandny.com/
 * Google rating: 5.0 from 146 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63S8F-SHMO (exp. 2026-11-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/total-disaster-solutions-llc-tx0562/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mansfield, TX (Tarrant County)
 * Address: 1507 Mallard Cir, Mansfield, TX
-* Phone: (469) 754-9255
-* Website: https://totaldisastersolutions.com/
 * Mold Remediation Company #RCO1735 (exp. 2027-10-27)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

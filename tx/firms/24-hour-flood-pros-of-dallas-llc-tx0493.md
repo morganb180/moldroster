@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/24-hour-flood-pros-of-dallas-llc-tx04
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Dallas County)
 * Address: 1625 Crescent Cir Suite 314, Carrollton, TX
-* Phone: (480) 388-7897
 * Mold Remediation Company #RCO1665 (exp. 2026-11-24)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0493

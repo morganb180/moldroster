@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/on-the-spot-cleaners-inc-ny1076/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Canandaigua, NY (Ontario County)
 * Address: 195 Phoenix St, Canandaigua, NY
-* Phone: (585) 224-6911
-* Website: http://www.onthespotcleanersinc.com/
 * Google rating: 5.0 from 1004 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZOBU-SHMO (exp. 2028-02-29)
 

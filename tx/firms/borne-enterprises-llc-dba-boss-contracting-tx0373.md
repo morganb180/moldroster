@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/borne-enterprises-llc-dba-boss-contra
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Groves, TX (Jefferson County)
 * Address: 3050 E Pkwy St, Groves, TX
-* Phone: (409) 553-6476
-* Website: https://www.bosscontractingtx.com/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1466 (exp. 2027-07-18)
 

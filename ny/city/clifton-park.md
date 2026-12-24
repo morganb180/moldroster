@@ -28,7 +28,6 @@ Licensed firm
 
 9 Belvedere Pl, Clifton Park, NY  
 
-🌐 [snyderhomebuyers.com](https://www.snyderhomebuyers.com/)  
 Google rating 4.8 (136 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -46,7 +45,6 @@ Licensed firm
 
 17 Oakwood Blvd, Clifton Park, NY  
 
-🌐 [graysenvironmental.com](http://graysenvironmental.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -62,7 +60,6 @@ Licensed firm
 
 5 Fairchild Square Suite 1, Clifton Park, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/capital-region/?cid=LSTL_RBW000202)  
 Google rating 4.4 (21 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -78,7 +75,6 @@ Licensed firm
 
 636 Plank Rd Suite 200, Clifton Park, NY  
 
-🌐 [skinklegrp.com](http://www.skinklegrp.com/)  
 Google rating 5.0 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

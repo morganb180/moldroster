@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/dpac-enterprises-inc-dba-1-800-water-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester , NY 14624, NY (Monroe County)
 * Address: 466 Chestnut Ridge Rd, Rochester , NY 14624, NY
-* Phone: (585) 721-4347
 * Mold Remediation Contractor License (SH126) #25-67ETD-SHMO (exp. 2027-11-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0370

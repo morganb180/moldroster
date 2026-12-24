@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kam-consultants-corp-ny0831/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 35-40 36th St, Long Island City, NY
-* Phone: (718) 729-1997
-* Email: info@kamconsultants.com
-* Website: https://www.kamconsultants.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZU8S-SHMO (exp. 2028-02-29)
 

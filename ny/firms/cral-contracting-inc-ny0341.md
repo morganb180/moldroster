@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cral-contracting-inc-ny0341/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 202 Twin Oaks Dr Suite 110, Syracuse, NY
-* Phone: (315) 671-6006
-* Email: info@cralinc.com
-* Website: http://cralinc.com/
 * Google rating: 4.7 from 30 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZPJG-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #25-6I31C-SHMO (exp. 2027-12-31)

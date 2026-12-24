@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mp-environmental-services-of-ny-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Plattsburgh, NY (Clinton County)
 * Address: 1080 Military Turnpike, Plattsburgh, NY
-* Phone: (518) 566-4575
-* Email: info@mp-env.net
-* Website: http://www.mp-env.net/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63ZOL-SHMO (exp. 2028-11-30)
 

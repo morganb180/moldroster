@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/si-associates-llc-ny1367/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: PO Box 100621, Brooklyn, NY
-* Phone: (201) 467-8605
 * Mold Assessment Contractor License (SH125) #25-64VRO-SHMO (exp. 2027-03-31)
 * Mold Remediation Contractor License (SH126) #25-64VRQ-SHMO (exp. 2027-03-31)
 

@@ -24,7 +24,6 @@ Licensed firm
 
 4896 Fm 2314, Hallettsville, TX  
 
-🌐 [frontierdevelopmentinc.com](http://frontierdevelopmentinc.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

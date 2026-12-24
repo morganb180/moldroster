@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/awa-environmental-tx0136/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Saint Louis, MO
 * Address: 3361 Sublette Ave, Saint Louis, MO
-* Phone: (817) 739-4044
-* Website: https://awamoldinspections.com/service-areas/missouri/st-louis/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1256 (exp. 2028-08-17)
 

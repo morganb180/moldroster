@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/best-choice-environmental-restoration
 * Licensed by NYS DOL (New York State Department of Labor)
 * Palmyra, NY (Wayne County)
 * Address: 316 Stafford St, Palmyra, NY
-* Phone: (585) 690-0911
 * Google rating: 4.5 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-647VF-SHMO (exp. 2027-02-28)
 

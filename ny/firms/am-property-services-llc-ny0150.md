@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/am-property-services-llc-ny0150/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Little Ferry, NJ (Bergen County)
 * Address: 21 Charles St, Little Ferry, NJ
-* Phone: (571) 484-8787
 * Mold Assessment Contractor License (SH125) #25-64C41-SHMO (exp. 2027-01-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0150

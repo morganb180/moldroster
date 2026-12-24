@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/minkoff-company-inc-dc0110/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 347-1128
-* Email: hmonge@minkoff.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0110 (goes to Minkoff Company, Inc. and up to 2 other nearby licensed pros)
 

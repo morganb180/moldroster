@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/island-catastrophe-environmental-rest
 * Licensed by NYS DOL (New York State Department of Labor)
 * Center Moriches, NY (Suffolk County)
 * Address: 15 Frowein Rd Bldg C3, Center Moriches, NY
-* Phone: (631) 909-1412
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-66JR7-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-66JR6-SHMO (exp. 2028-03-31)

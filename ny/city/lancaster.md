@@ -28,7 +28,6 @@ Licensed firm
 
 800 Commerce Pkwy, Lancaster, NY  
 
-🌐 [indoorairpro.com](https://indoorairpro.com/)  
 Google rating 4.9 (473 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -59,7 +58,6 @@ Licensed firm
 
 149 Gunnville Rd, Lancaster, NY  
 
-🌐 [fibertechenv.com](http://www.fibertechenv.com/)  
 Google rating 2.6 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -75,7 +73,6 @@ Licensed firm
 
 188 Erie St, Lancaster, NY  
 
-🌐 [windowspecialistinc.com](https://www.windowspecialistinc.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

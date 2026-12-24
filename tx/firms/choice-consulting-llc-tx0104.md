@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/choice-consulting-llc-tx0104/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * College Station, TX (Brazos County)
 * Address: PO Box 12333, College Station, TX
-* Phone: (979) 492-5104
-* Email: brent@ccpes.net
-* Website: http://www.ccpes.net/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1194 (exp. 2027-09-20)
 

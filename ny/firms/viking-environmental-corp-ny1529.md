@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/viking-environmental-corp-ny1529/
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 337 Church St, White Plains, NY
-* Phone: (914) 468-3204
-* Email: mike.nolan@vikingenvironmentalny.com
-* Website: http://vikingenvironmentalny.com/
 * Mold Assessment Contractor License (SH125) #26-6SDC5-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

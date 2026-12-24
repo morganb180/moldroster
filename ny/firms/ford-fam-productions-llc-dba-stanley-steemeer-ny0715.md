@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ford-fam-productions-llc-dba-stanley-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 2319 Genesee St, Buffalo, NY
-* Phone: (610) 637-1987
-* Website: https://www.stanleysteemer.com/locations/NY/Buffalo/984
 * Google rating: 4.8 from 2588 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TKEB-SHMO (exp. 2027-03-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/property-deep-cleaning-llc-ny1163/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Freeport, NY (Nassau County)
 * Address: 68 Centre St, Freeport, NY
-* Phone: (516) 425-9188
 * Mold Remediation Contractor License (SH126) #25-6UUJB-SHMO (exp. 2027-10-31)
 * Mold Assessment Contractor License (SH125) #26-61EVC-Shmo (exp. 2028-03-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/hp-ecological-services-llc-dba-hp-env
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Grand Prairie, TX (Dallas County)
 * Address: 310 E Trinity Blvd Suite 800, Grand Prairie, TX
-* Phone: (972) 399-0068
-* Email: bids@hpenvirovision.com
-* Website: https://www.hpenvirovision.com/
 * Google rating: 4.5 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0106 (exp. 2026-12-15)
 

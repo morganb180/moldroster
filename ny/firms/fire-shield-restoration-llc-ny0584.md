@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/fire-shield-restoration-llc-ny0584/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: Post Office Box 100621, Brooklyn, NY
-* Phone: (347) 441-8539
 * Mold Assessment Contractor License (SH125) #25-671DI-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-644HY-SHMO (exp. 2027-02-28)
 

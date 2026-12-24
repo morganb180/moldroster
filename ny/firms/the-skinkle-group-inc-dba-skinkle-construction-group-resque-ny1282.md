@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-skinkle-group-inc-dba-skinkle-con
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton Park, NY (Saratoga County)
 * Address: 636 Plank Rd Suite 200, Clifton Park, NY
-* Phone: (518) 527-2410
-* Email: info@skinklegrp.com
-* Website: http://www.skinklegrp.com/
 * Google rating: 5.0 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66G3H-SHMO (exp. 2028-03-31)
 

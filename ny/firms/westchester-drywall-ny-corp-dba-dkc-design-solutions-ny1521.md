@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/westchester-drywall-ny-corp-dba-dkc-d
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rye Brook, NY (Westchester County)
 * Address: 6 Boxwood Pl, Rye Brook, NY
-* Phone: (914) 400-4979
 * Mold Assessment Contractor License (SH125) #24-63HKD-SHMO (exp. 2026-12-31)
 * Mold Remediation Contractor License (SH126) #24-63HKN-SHMO (exp. 2026-12-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-building-solutions-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 494 8th Ave Suite 1403, New York, NY
-* Phone: (516) 238-9452
-* Email: info@codegreen.com
-* Website: http://www.ebsllcnyc.com/
 * Mold Assessment Contractor License (SH125) #25-6IOS3-SHMO (exp. 2027-10-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

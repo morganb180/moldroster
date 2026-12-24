@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/nurzia-construction-corporation-ny100
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fishkill, NY (Dutchess County)
 * Address: 1348 Route 52, Fishkill, NY
-* Phone: (845) 897-9400
-* Website: http://www.nurziaconstruction.com/
 * Google rating: 4.5 from 52 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TMX4-SHMO (exp. 2027-05-31)
 

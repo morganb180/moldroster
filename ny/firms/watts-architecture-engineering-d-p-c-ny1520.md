@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/watts-architecture-engineering-d-p-c-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 95 Perry St, Suite 300, Buffalo, NY
-* Phone: (716) 361-0996
-* Website: http://www.watts-ae.com/
 * Google rating: 3.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6L6ZP-SHMO (exp. 2027-10-31)
 

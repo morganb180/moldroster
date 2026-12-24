@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/dimar-restoration-corp-dba-moldmd-sol
 * Licensed by NYS DOL (New York State Department of Labor)
 * Scarsdale, NY (Westchester County)
 * Address: 141 Summerfield St, Scarsdale, NY
-* Phone: (914) 497-3138
-* Website: https://moldmdsolutions.com/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z51B-SHMO (exp. 2028-04-30)
 * Mold Assessment Contractor License (SH125) #26-6Z5T9-SHMO (exp. 2028-03-31)

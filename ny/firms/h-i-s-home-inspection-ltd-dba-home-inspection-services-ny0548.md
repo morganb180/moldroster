@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/h-i-s-home-inspection-ltd-dba-home-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * New City, NY (Rockland County)
 * Address: 32 Long Meadow Dr, New City, NY
-* Phone: (845) 821-4063
-* Website: https://abetheinspector.com/
 * Google rating: 5.0 from 840 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SU8C-SHMO (exp. 2028-02-29)
 

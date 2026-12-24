@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/no-flood-4-me-inc-dba-remex-usa-ny119
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 931 E 23rd St, Brooklyn, NY
-* Phone: (718) 677-3100
-* Website: https://remexusa.com/
 * Google rating: 5.0 from 99 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AR3R-SHMO (exp. 2028-09-30)
 

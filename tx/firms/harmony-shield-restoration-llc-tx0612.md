@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/harmony-shield-restoration-llc-tx0612
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Katy, TX (Harris County)
 * Address: 20423 Wild Berry Dr, Katy, TX
-* Phone: (281) 400-7171
 * Mold Remediation Company #RCO1786 (exp. 2028-04-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0612

@@ -36,7 +36,6 @@ Licensed firm
 
 Grand Central Ave, Horseheads, NY  
 
-🌐 [precisioninspect.com](http://www.precisioninspect.com/)  
 Google rating 4.9 (628 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -66,7 +65,6 @@ Licensed firm
 
 2300 Grand Central Ave, Horseheads, NY  
 
-🌐 [nynextgen.com](http://www.nynextgen.com/)  
 Google rating 5.0 (73 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

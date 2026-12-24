@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/tyme-holdings-company-tx0601/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 15600 Trinity Blvd Suite 108, Fort Worth, TX
-* Phone: (972) 790-6300
 * Mold Remediation Company #RCO1775 (exp. 2028-03-15)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0601

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/enviro-solutions-inc-dba-paola-ny0571
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newburgh, NY (Orange County)
 * Address: 1781 Route 300, Newburgh, NY
-* Phone: (973) 592-5706
 * Mold Assessment Contractor License (SH125) #26-6A7QK-SHMO (exp. 2028-04-30)
 * Mold Remediation Contractor License (SH126) #26-6A9VV-SHMO (exp. 2028-04-30)
 

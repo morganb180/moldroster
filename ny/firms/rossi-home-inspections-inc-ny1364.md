@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rossi-home-inspections-inc-ny1364/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Islip, NY (Suffolk County)
 * Address: 17 Melanni Pl, East Islip, NY
-* Phone: (631) 786-6380
-* Email: rossihomeinspections@gmail.com
-* Website: https://www.rossihomeinspections.com/
 * Google rating: 5.0 from 648 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SGUV-SHMO (exp. 2028-03-31)
 

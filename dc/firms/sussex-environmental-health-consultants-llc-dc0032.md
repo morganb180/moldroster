@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/sussex-environmental-health-consultan
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DE
 * Address: DE
-* Phone: (302) 228-1708
-* Email: susan.white@mchsi.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0032 (goes to Sussex Environmental Health Consultants LLC and up to 2 other nearby licensed pros)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-environmental-analytical-lab
 * Licensed by NYS DOL (New York State Department of Labor)
 * Port Washington, NY (Nassau County)
 * Address: 88 Harbor Rd, Port Washington, NY
-* Phone: (516) 944-9500
 * Mold Assessment Contractor License (SH125) #25-6IDNS-SHMO (exp. 2027-12-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY1066 (goes to New York Environmental & Analytical Lab, Inc and up to 2 other nearby licensed pros)

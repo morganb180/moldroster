@@ -53,7 +53,6 @@ Licensed firm
 
 32 Peppermint Rd, Commack, NY  
 
-🌐 [qualityairtesting.com](https://www.qualityairtesting.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-654NY-SHMO (exp. 2027-06-30)  
@@ -68,7 +67,6 @@ Licensed firm
 
 169 Commack Rd, Commack, NY  
 
-🌐 [qualteckny.com](https://qualteckny.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

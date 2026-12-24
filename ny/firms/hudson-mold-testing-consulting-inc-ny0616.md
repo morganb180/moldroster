@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hudson-mold-testing-consulting-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yorktown Heights, NY (Westchester County)
 * Address: 349 Columbine Ct, Yorktown Heights, NY
-* Phone: (914) 314-1385
-* Email: gh@hudsonmold.com
-* Website: http://www.hudsonmold.com/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-631S7-SHMO (exp. 2026-11-30)
 

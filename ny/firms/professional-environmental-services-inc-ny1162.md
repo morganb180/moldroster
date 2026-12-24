@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/professional-environmental-services-i
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 3092 Hull Ave Suite 1, Bronx, NY
-* Phone: (212) 403-6137
-* Website: http://pesenviro.org/index.html
 * Mold Assessment Contractor License (SH125) #26-6Z8EU-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

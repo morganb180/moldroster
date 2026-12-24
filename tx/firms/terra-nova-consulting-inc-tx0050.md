@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/terra-nova-consulting-inc-tx0050/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Katy, TX (Harris County)
 * Address: 6725 S Fry Rd Pmb 700-345, Katy, TX
-* Phone: (713) 482-8787
-* Email: info@ternov.com
-* Website: http://www.ternov.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1062 (exp. 2028-08-19)
 

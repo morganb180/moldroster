@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/royal-plus-inc-tx0246/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Snow Hill, MD
 * Address: 201 Belt St, Snow Hill, MD
-* Phone: (410) 677-3473
-* Website: http://www.royalplus.com/
 * Google rating: 3.8 from 67 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1038 (exp. 2028-10-14)
 

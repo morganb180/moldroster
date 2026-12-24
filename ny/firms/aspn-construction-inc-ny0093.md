@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/aspn-construction-inc-ny0093/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albertson, NY (Nassau County)
 * Address: 21 Searingtown Rd, Albertson, NY
-* Phone: (646) 510-2600
 * Mold Remediation Contractor License (SH126) #24-64N3R-SHMO (exp. 2026-12-31)
 * Mold Assessment Contractor License (SH125) #24-64N3F-SHMO (exp. 2026-12-31)
 

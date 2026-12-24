@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/professional-mold-inspections-llc-dc0
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 613-8434
-* Email: michelleg@professionalmoldinspections.org
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0068 (goes to Professional Mold Inspections, LLC and up to 2 other nearby licensed pros)
 

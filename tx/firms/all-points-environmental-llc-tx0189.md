@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/all-points-environmental-llc-tx0189/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Beaumont, TX (Jefferson County)
 * Address: 1245 W Cardinal Dr, Beaumont, TX
-* Phone: (409) 842-4094
-* Website: https://allpointsenviro.com/contact-us
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1311 (exp. 2028-03-29)
 

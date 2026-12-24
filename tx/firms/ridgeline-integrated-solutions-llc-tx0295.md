@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/ridgeline-integrated-solutions-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 1408 N Riverfront Blvd # 138, Dallas, TX
-* Phone: (254) 466-3368
-* Email: jdukes@goridgeline.com
-* Website: http://www.goridgeline.com/
 * Google rating: 5.0 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1286 (exp. 2027-02-07)
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/atmos-solutions-inc-dc0129/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 543-0644
-* Email: nbustillo@atmossolutionsinc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0129 (goes to Atmos Solutions, Inc and up to 2 other nearby licensed pros)
 

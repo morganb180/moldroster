@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/steam-care-inc-tx0630/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 12010 Woodworth Dr, Cypress, TX
-* Phone: (281) 256-8508
-* Website: http://steamcareinc.com/
 * Google rating: 4.7 from 75 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1804 (exp. 2028-06-21)
 

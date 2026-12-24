@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/buildingology-inc-dba-building-enviro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Dolgeville, NY (Herkimer County)
 * Address: 6968 State Hwy 29, Dolgeville, NY
-* Phone: (518) 533-4888
-* Website: http://www.buildingenvironmentservice.com/
 * Google rating: 5.0 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVR-SHMO (exp. 2028-03-31)
 

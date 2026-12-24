@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/black-hawk-restoration-inc-ny0074/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ridgewood, NY (Queens County)
 * Address: 1746 Summerfield St, Ridgewood, NY
-* Phone: (347) 691-6661
 * Mold Assessment Contractor License (SH125) #25-6UGJO-SHMO (exp. 2027-07-31)
 * Mold Remediation Contractor License (SH126) #25-6UGJ8-SHMO (exp. 2027-07-31)
 

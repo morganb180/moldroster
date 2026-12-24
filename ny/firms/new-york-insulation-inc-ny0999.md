@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-insulation-inc-ny0999/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Maspeth, NY (Queens County)
 * Address: 51-05 Flushing Ave Suite 405, Maspeth, NY
-* Phone: (718) 326-0125
-* Email: reception@nyinsulates.com
-* Website: http://www.nyinsulates.com/
 * Google rating: 4.2 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZE64-SHMO (exp. 2028-03-31)
 

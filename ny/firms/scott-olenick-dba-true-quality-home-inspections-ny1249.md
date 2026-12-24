@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/scott-olenick-dba-true-quality-home-i
 * Licensed by NYS DOL (New York State Department of Labor)
 * Holbrook, NY (Suffolk County)
 * Address: 142 Ave B, Holbrook, NY
-* Phone: (631) 375-2919
-* Website: http://www.truequalityhomeinspections.com/
 * Mold Assessment Contractor License (SH125) #26-6ASUE-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

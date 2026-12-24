@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/qualis-workforce-llc-ny1166/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 39 State St Unit B Ext, Rochester, NY
-* Phone: (585) 270-0855
-* Email: jmendez@qualisworkforce.com
-* Website: https://qualisworkforce.com/
 * Mold Remediation Contractor License (SH126) #26-69V5E-SHMO (exp. 2028-07-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/auar-enterprises-inc-dba-colello-air-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Watertown, NY (Jefferson County)
 * Address: 123 Coleman Ave, Watertown, NY
-* Phone: (315) 778-9403
-* Email: colelloairtechnologies@gmail.com
-* Website: https://www.colelloairtechnologies.com/
 * Google rating: 4.9 from 40 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-66LA1-SHMO (exp. 2028-04-30)
 * Mold Remediation Contractor License (SH126) #26-6ZPFO-SHMO (exp. 2028-04-30)

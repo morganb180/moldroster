@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/athenica-environmental-services-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 31-33 31 St 2FL, Astoria, NY
-* Phone: (718) 784-7490
-* Email: info@athenica.com
-* Website: http://athenica.com/
 * Google rating: 4.1 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-644P4-SHMO (exp. 2027-02-28)
 

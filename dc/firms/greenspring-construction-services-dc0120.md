@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/greenspring-construction-services-dc0
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 769-7990
-* Email: getintouch@greenspringconst.com
-* Website: http://greenspringconst.com/
 * Google rating: 4.4 from 27 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

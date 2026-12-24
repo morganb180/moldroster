@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/global-disaster-services-llc-tx0363/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Humble, TX (Harris County)
 * Address: 5990 N Sam Houston Pkwy E Suite A602, Humble, TX
-* Phone: (504) 400-6013
 * Mold Remediation Company #RCO1447 (exp. 2027-03-07)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0363

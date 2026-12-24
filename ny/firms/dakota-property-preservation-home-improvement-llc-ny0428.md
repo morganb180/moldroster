@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/dakota-property-preservation-home-imp
 * Licensed by NYS DOL (New York State Department of Labor)
 * Central Islip, NY (Suffolk County)
 * Address: 15 E Cherry St, Central Islip, NY
-* Phone: (631) 350-5227
-* Website: https://www.dakotapropertypreservation.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6tq3b-shmo (exp. 2027-05-31)
 

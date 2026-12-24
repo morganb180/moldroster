@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/upstate-drainage-and-mold-llc-ny1296/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 172 Alexander St, Rochester, NY
-* Phone: (315) 576-6050
 * Mold Remediation Contractor License (SH126) #25-6LSPP-SHMO (exp. 2027-12-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1296

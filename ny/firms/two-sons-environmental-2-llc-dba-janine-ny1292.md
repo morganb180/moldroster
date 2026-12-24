@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/two-sons-environmental-2-llc-dba-jani
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brewster, NY (Putnam County)
 * Address: 141 Salmons Hollow Rd, Brewster, NY
-* Phone: (203) 312-3092
 * Mold Remediation Contractor License (SH126) #26-698PP-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-69VRA-SHMO (exp. 2028-06-30)
 

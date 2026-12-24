@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/allen-analytical-laboratories-inc-dba
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Rockwall, TX
 * Address: 709B W Rusk St Suite 580, Rockwall, TX
-* Phone: (972) 567-7298
 * Mold Assessment Company #ACO1083 (exp. 2028-04-02)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0058

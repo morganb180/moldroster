@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/building-abatement-demolition-company
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Leander, TX (Williamson County)
 * Address: 1621 County Rd 269, Leander, TX
-* Phone: (512) 778-6069
-* Email: info@badcompany-inc.com
-* Website: https://badcompany-inc.com/contact-us/
 * Mold Remediation Company #RCO1302 (exp. 2027-08-21)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

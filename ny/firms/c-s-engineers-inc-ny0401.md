@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-s-engineers-inc-ny0401/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 499 Col. Eileen Collins Blvd, Syracuse, NY
-* Phone: (315) 455-2000
 * Mold Assessment Contractor License (SH125) #25-6LENO-SHMO (exp. 2027-10-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0401 (goes to C & S Engineers, Inc. and up to 2 other nearby licensed pros)

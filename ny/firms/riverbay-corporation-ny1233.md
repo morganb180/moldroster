@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/riverbay-corporation-ny1233/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 2049 Bartow Ave Suite 24, Bronx, NY
-* Phone: (718) 320-3300
-* Website: http://www.riverbaycorp.com/
 * Google rating: 3.4 from 105 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69XLP-SHMO (exp. 2028-07-31)
 * Mold Assessment Contractor License (SH125) #25-6UQT1-SHMO (exp. 2027-07-31)

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/southwest-abatement-inc-tx0238/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 5256 Tetons Dr, El Paso, TX
-* Phone: (915) 757-9808
 * Mold Remediation Company #RCO0256 (exp. 2028-07-07)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0238

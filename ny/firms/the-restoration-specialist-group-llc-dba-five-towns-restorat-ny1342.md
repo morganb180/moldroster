@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-restoration-specialist-group-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cedarhurst, NY (Nassau County)
 * Address: 540 Willow Ave Suite A, Cedarhurst, NY
-* Phone: (888) 705-6653
-* Email: office@5trestoration.com
-* Website: https://5trestoration.com/
 * Google rating: 5.0 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AXJZ-SHMO (exp. 2028-06-30)
 

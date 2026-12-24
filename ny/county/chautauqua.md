@@ -36,7 +36,6 @@ Licensed firm
 
 111 Cheney St, Jamestown, NY  
 
-🌐 [delete86.com](https://delete86.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -53,7 +52,6 @@ Licensed firm
 
 5889 Magnolia Stedman Rd, Mayville, NY  
 
-🌐 [empiredevinc.com](http://empiredevinc.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -73,7 +71,6 @@ Licensed firm
 
 3749 E Main Rd, Fredonia, NY  
 
-🌐 [aholdofmold.com](https://aholdofmold.com/)  
 Google rating 5.0 (43 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

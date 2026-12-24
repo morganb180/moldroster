@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/total-carpet-cleaning-service-inc-dba
 * Licensed by NYS DOL (New York State Department of Labor)
 * Medford, NY (Suffolk County)
 * Address: 950-4 Old Medford Ave, Medford, NY
-* Phone: (631) 698-4754
-* Email: info@jandbcleaning.com
-* Website: https://jandbcleaning.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-63HYE-SHMO (exp. 2027-09-30)
 

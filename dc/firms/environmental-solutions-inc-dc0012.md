@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/environmental-solutions-inc-dc0012/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 641-5627
-* Email: jeff@esi4u.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0012 (goes to Environmental Solutions Inc. and up to 2 other nearby licensed pros)
 

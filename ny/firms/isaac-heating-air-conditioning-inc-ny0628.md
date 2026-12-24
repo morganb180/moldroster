@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/isaac-heating-air-conditioning-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 50 Holleder Pkwy, Rochester, NY
-* Phone: (585) 546-1400
-* Website: https://www.isaacheating.com/
 * Google rating: 4.8 from 6845 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6I8IQ-SHMO (exp. 2027-10-31)
 

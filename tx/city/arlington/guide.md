@@ -45,7 +45,6 @@ Licensed firm
 
 330 Loch'n Green Trail, Arlington, TX  
 
-🌐 [aflab.com](http://aflab.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -61,7 +60,6 @@ Licensed firm
 
 1218 W Arkansas Ln Suite D, Arlington, TX  
 
-🌐 [dtechit.net](http://www.dtechit.net/)  
 Google rating 4.9 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -77,7 +75,6 @@ Licensed firm
 
 835 E Lamar Blvd Suite 274, Arlington, TX  
 
-🌐 [primerapsg.com](http://primerapsg.com)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0201 (exp. 2028-08-13)  
@@ -92,7 +89,6 @@ Licensed firm
 
 2901 Galleria Dr, Arlington, TX  
 
-🌐 [americanwaterdamage.com](https://americanwaterdamage.com/dfw)  
 Google rating 4.4 (1,376 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -41,7 +41,6 @@ Licensed firm
 
 4402 Centergate St, San Antonio, TX  
 
-🌐 [aehs-sa.com](http://www.aehs-sa.com/)  
 Google rating 4.6 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -93,7 +92,6 @@ Licensed firm
 
 2900 Nacogdoches Rd, San Antonio, TX  
 
-🌐 [alamo1.com](https://www.alamo1.com/contact.html)  
 Google rating 3.6 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -109,7 +107,6 @@ Licensed firm
 
 4712 Broom St, San Antonio, TX  
 
-🌐 [astrestoration.com](https://astrestoration.com/service-areas/san-antonio/)  
 Google rating 4.9 (920 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

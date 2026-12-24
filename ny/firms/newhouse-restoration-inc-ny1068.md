@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/newhouse-restoration-inc-ny1068/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Patchogue, NY (Suffolk County)
 * Address: 15 Litt St, East Patchogue, NY
-* Phone: (631) 604-8590
-* Email: josh@newhouserestoration.com
-* Website: https://newhouserestoration.com/
 * Google rating: 5.0 from 113 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HNF7-SHMO (exp. 2027-07-31)
 

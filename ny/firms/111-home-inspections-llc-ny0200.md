@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/111-home-inspections-llc-ny0200/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1123 86th St, Brooklyn, NY
-* Phone: (347) 622-0208
-* Email: info@111homeinspections.com
-* Website: http://111homeinspections.com/
 * Google rating: 5.0 from 209 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZIVR-SHMO (exp. 2028-03-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/pve-llc-ny1147/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Sewickley, PA (Allegheny County)
 * Address: 2000 Georgetown Dr Suite 101, Sewickley, PA
-* Phone: (724) 444-1100
 * Mold Assessment Contractor License (SH125) #25-6LTTU-SHMO (exp. 2027-10-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY1147 (goes to Pve, LLC and up to 2 other nearby licensed pros)

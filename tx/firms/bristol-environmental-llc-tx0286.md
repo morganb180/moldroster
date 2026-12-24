@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/bristol-environmental-llc-tx0286/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Bristol, PA
 * Address: 1123 Beaver St, Bristol, PA
-* Phone: (215) 788-6040
-* Website: http://www.beigroup.com/
 * Google rating: 3.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1260 (exp. 2028-07-12)
 

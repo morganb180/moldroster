@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/elite-technical-consulting-llc-dc0026
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 322-2127
-* Email: pidoway@yahoo.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0026 (goes to Elite Technical Consulting  LLC and up to 2 other nearby licensed pros)
 

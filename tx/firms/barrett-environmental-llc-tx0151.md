@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/barrett-environmental-llc-tx0151/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * McKinney, TX (Collin County)
 * Address: 2209 Saint Andrews, McKinney, TX
-* Phone: (806) 570-0943
 * Mold Assessment Company #ACO1273 (exp. 2027-04-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0151

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/p-c-i-services-inc-ny1015/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 701-8 Koehler Ave, Ronkonkoma, NY
-* Phone: (631) 738-6900
-* Website: http://www.pci-services.com/
 * Google rating: 4.5 from 32 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LS8G-SHMO (exp. 2027-12-31)
 

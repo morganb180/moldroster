@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/east-coast-environmental-restoration-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Farmingdale, NY (Nassau County)
 * Address: 136 Allen Blvd, Farmingdale, NY
-* Phone: (631) 600-2000
-* Email: vendorrelations@ecerestoration.com
-* Website: http://ecerestoration.com/
 * Google rating: 4.7 from 26 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVX-SHMO (exp. 2028-02-29)
 

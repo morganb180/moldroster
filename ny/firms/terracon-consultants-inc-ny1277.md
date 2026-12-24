@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/terracon-consultants-inc-ny1277/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 70 Vantage Point Dr Suite 1, Rochester, NY
-* Phone: (913) 599-6886
-* Email: corporate@terracon.com
-* Website: http://terracon.com/
 * Google rating: 3.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z8CX-SHMO (exp. 2028-03-31)
 

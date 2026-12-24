@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/blueline-disaster-solutions-inc-ny026
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hartford, NY (Oneida County)
 * Address: 1 Ora Ave, New Hartford, NY
-* Phone: (315) 507-2140
-* Email: info@bluelinesolutions.net
-* Website: https://bluelinesolutions.net/
 * Google rating: 4.8 from 84 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6L7O9-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #26-6ZIKT-SHMO (exp. 2028-04-30)

@@ -28,7 +28,6 @@ Licensed firm
 
 950-7 Old Medford Ave, Medford, NY  
 
-🌐 [allislandcleaning.com](http://allislandcleaning.com/)  
 Google rating 4.0 (18 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -44,7 +43,6 @@ Licensed firm
 
 22 B Industrial Blvd, Medford, NY  
 
-🌐 [servicemasterbyar.com](https://www.servicemasterbyar.com/)  
 Google rating 4.9 (43 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -96,7 +94,6 @@ Licensed firm
 
 3090 Route 112, Medford, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-medford)  
 Google rating 4.8 (54 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -136,7 +133,6 @@ Licensed firm
 
 950-4 Old Medford Ave, Medford, NY  
 
-🌐 [jandbcleaning.com](https://jandbcleaning.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

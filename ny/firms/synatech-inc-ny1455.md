@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/synatech-inc-ny1455/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Little Egg Harbor, NJ (Ocean County)
 * Address: 1432 Route 539 Unit 2, Little Egg Harbor, NJ
-* Phone: (609) 296-6916
-* Website: https://www.synatechinc.net/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z8RZ-SHMO (exp. 2028-03-31)
 

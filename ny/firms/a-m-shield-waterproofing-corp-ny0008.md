@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-m-shield-waterproofing-corp-ny0008/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albertson, NY (Nassau County)
 * Address: 33 Albertson Ave, Albertson, NY
-* Phone: (516) 294-8400
-* Email: office@amshieldcorp.com
-* Website: https://amshieldcorp.com/
 * Google rating: 5.0 from 222 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HTFU-SHMO (exp. 2027-08-31)
 

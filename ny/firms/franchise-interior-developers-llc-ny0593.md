@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/franchise-interior-developers-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Purchase, NY (Westchester County)
 * Address: 2795 Westchester Ave, Purchase, NY
-* Phone: (914) 784-0050
-* Website: https://franchisecontractors.com/contact/
 * Mold Remediation Contractor License (SH126) #26-638TI-SHMO (exp. 2028-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

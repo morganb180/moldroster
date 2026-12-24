@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/safe-t-klean-environmental-inc-ny1237
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 82 St Stephens Pl, Staten Island, NY
-* Phone: (718) 974-0317
 * Mold Remediation Contractor License (SH126) #26-66XRS-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-66QLZ-SHMO (exp. 2028-03-31)
 

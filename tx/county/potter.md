@@ -24,7 +24,6 @@ Licensed firm
 
 211 S E 17th Ave, Amarillo, TX  
 
-🌐 [asbestosamarillo.com](http://asbestosamarillo.com/)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -70,7 +69,6 @@ Licensed firm
 
 8700 N US Hwy 287, Amarillo, TX  
 
-🌐 [arloenv.com](http://www.arloenv.com/)  
 Google rating 4.7 (31 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

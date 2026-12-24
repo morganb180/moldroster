@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/lighthouse-restoration-and-constructi
 * Licensed by NYS DOL (New York State Department of Labor)
 * Farmingdale, NY (Nassau County)
 * Address: 27 Grand Ave, Farmingdale, NY
-* Phone: (516) 531-2468
-* Website: https://lrccontractors.com/
 * Google rating: 5.0 from 40 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-64GB6-SHMO (exp. 2026-12-31)
 

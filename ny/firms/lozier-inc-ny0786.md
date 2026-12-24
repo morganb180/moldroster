@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/lozier-inc-ny0786/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Whitestone, NY (Queens County)
 * Address: 150-48 14th Ave, Whitestone, NY
-* Phone: (718) 767-0484
-* Website: https://www.lozierinc.com/
 * Google rating: 3.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6ugjn-shmo (exp. 2027-02-28)
 

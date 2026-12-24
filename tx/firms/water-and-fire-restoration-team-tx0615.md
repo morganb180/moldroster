@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/water-and-fire-restoration-team-tx061
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 5627 University Hts Suite 201, San Antonio, TX
-* Phone: (726) 224-2000
-* Website: https://www.waterandfirerestorationteam.com/
 * Google rating: 4.9 from 138 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1789 (exp. 2028-04-15)
 

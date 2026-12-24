@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/commissioned-community-llc-tx0336/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * League City, TX (Galveston County)
 * Address: 2925 Gulf Fwy S Suite B257, League City, TX
-* Phone: (832) 226-5656
 * Mold Remediation Company #RCO1388 (exp. 2027-10-08)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0336

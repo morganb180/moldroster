@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/coyote-restoration-llc-tx0534/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * North Richland Hills, TX (Tarrant County)
 * Address: 5750 Rufe Snow Dr Suite 100, North Richland Hills, TX
-* Phone: (682) 758-1624
-* Email: info@coyoterestoration.com
-* Website: https://coyoterestoration.com/
 * Google rating: 4.7 from 62 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1706 (exp. 2027-06-29)
 

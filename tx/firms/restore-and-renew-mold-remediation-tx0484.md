@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/restore-and-renew-mold-remediation-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Missouri City, TX (Fort Bend County)
 * Address: 1306 Fm 1092 Rd Suite 509, Missouri City, TX
-* Phone: (281) 559-0501
-* Email: hello@restorerenew.co
-* Website: http://www.restorerenew.co/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1652 (exp. 2028-09-09)
 

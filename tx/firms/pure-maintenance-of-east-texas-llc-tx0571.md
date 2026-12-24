@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/pure-maintenance-of-east-texas-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Kilgore, TX (Gregg County)
 * Address: 104 Steven St, Kilgore, TX
-* Phone: (903) 557-9032
-* Email: info@puremaintofeasttexasllc.com
-* Website: https://www.puremaintofeasttexasllc.com/
 * Google rating: 4.9 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1744 (exp. 2027-12-07)
 

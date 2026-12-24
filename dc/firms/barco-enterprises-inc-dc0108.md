@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/barco-enterprises-inc-dc0108/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (410) 335-0660
-* Email: OSMAR@BARCOENT.COM
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0108 (goes to Barco Enterprises Inc. and up to 2 other nearby licensed pros)
 

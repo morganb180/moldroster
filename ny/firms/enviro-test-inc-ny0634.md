@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/enviro-test-inc-ny0634/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Amityville, NY (Suffolk County)
 * Address: 77 Broadway Suite A, Amityville, NY
-* Phone: (631) 774-5296
-* Website: https://www.envirotestinc.com/
 * Google rating: 4.6 from 37 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZGCA-SHMO (exp. 2028-03-31)
 

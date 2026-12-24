@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/esp-land-development-corp-dba-certins
 * Licensed by NYS DOL (New York State Department of Labor)
 * Highland, NY (Ulster County)
 * Address: 171 Vineyard Ave, Highland, NY
-* Phone: (845) 849-5696
-* Email: scsaso@gmail.com
-* Website: http://www.certinspectors.com/
 * Google rating: 4.9 from 197 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65NDS-SHMO (exp. 2027-03-31)
 

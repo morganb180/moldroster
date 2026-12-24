@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ec-abatement-inc-ny0496/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Springfield Gardens, NY (Queens County)
 * Address: 219-81 141st Ave, Springfield Gardens, NY
-* Phone: (718) 978-3800
-* Email: asbestos202@aol.com
-* Website: https://www.asbestosremovalamerica.com/
 * Google rating: 4.6 from 40 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HDJP-SHMO (exp. 2027-07-31)
 

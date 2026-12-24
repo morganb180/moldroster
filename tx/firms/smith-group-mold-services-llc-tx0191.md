@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/smith-group-mold-services-llc-tx0191/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 12327 Summer Lake Ranch Dr, Houston, TX
-* Phone: (281) 734-3118
 * Mold Assessment Company #ACO1313 (exp. 2028-04-19)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0191

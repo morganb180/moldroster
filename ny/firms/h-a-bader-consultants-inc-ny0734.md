@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/h-a-bader-consultants-inc-ny0734/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 88 Bleecker St, Suite #4E, New York, NY
-* Phone: (212) 475-4122
-* Website: https://www.habader.net/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64J5H-SHMO (exp. 2027-02-28)
 

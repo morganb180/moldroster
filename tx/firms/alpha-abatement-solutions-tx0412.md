@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/alpha-abatement-solutions-tx0412/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Denton County)
 * Address: 3323 Sam Rayburn Run, Carrollton, TX
-* Phone: (469) 892-6008
-* Website: http://alphaabatementsolutions.net/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1543 (exp. 2028-08-28)
 

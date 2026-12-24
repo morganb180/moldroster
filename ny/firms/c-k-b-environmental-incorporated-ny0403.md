@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-k-b-environmental-incorporated-ny04
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ridgewood, NY (Queens County)
 * Address: 1728 Putnam Ave, Ridgewood, NY
-* Phone: (718) 388-8070
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z16V-SHMO (exp. 2028-02-29)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/airwater-environmental-llc-ny0102/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bolton Landing, NY (Columbia County)
 * Address: 36 Brook St, Bolton Landing, NY
-* Phone: (518) 376-7345
-* Email: airwaterenvironmental@gmail.com
-* Website: https://www.airwaterenv.com/
 * Mold Remediation Contractor License (SH126) #26-6ZXG5-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6ZXG4-SHMO (exp. 2028-03-31)
 

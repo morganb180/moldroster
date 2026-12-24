@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/royal-restoration-inc-dc0055/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 394-8969
-* Email: info@royalrestorationdmv.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0055 (goes to Royal Restoration Inc and up to 2 other nearby licensed pros)
 

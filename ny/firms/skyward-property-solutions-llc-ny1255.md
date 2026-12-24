@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/skyward-property-solutions-llc-ny1255
 * Licensed by NYS DOL (New York State Department of Labor)
 * Woodside, NY (Queens County)
 * Address: 4706 46th St F1, Woodside, NY
-* Phone: (929) 712-0216
 * Mold Remediation Contractor License (SH126) #25-64V9T-SHMO (exp. 2027-01-31)
 * Mold Assessment Contractor License (SH125) #25-64V9X-SHMO (exp. 2027-01-31)
 

@@ -79,7 +79,6 @@ Licensed firm
 
 26 Cain Dr, Brentwood, NY  
 
-🌐 [smfireandwatercleanup.com](http://www.smfireandwatercleanup.com/)  
 Google rating 5.0 (49 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

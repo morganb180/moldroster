@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mhv-restoration-llc-dba-paul-davis-re
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 188 Cottage St Suite 1, Poughkeepsie, NY
-* Phone: (847) 251-2100
-* Website: http://midhudsonvalley.pauldavis.com/
 * Google rating: 4.8 from 23 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63VP9-SHMO (exp. 2028-10-31)
 

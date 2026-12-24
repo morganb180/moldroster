@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/sasser-companies-llc-tx0360/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 5304 Sun Valley Dr, Fort Worth, TX
-* Phone: (336) 449-1144
-* Website: https://sasser247.com/
 * Google rating: 4.5 from 54 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1443 (exp. 2026-12-14)
 

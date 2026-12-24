@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/armstrong-forensic-laboratory-inc-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 330 Loch'n Green Trail, Arlington, TX
-* Phone: (817) 275-2691
-* Email: info@aflab.com
-* Website: http://aflab.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1318 (exp. 2028-07-16)
 

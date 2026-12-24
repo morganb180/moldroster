@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bnf-consulting-inc-ny0130/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Somers, NY (Westchester County)
 * Address: 15 Lincoln Ave, Somers, NY
-* Phone: (914) 297-8335
-* Email: support@askbnf.com
-* Website: https://www.askbnf.com/westchester-county-ny
 * Google rating: 5.0 from 105 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-61VEK-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6IHT8-SHMO (exp. 2027-12-31)

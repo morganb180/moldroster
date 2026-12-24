@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/zen-rustic-home-design-llc-dba-insigh
 * Licensed by NYS DOL (New York State Department of Labor)
 * Red Hook, NY (Dutchess County)
 * Address: 24 Aspinwall Rd, Red Hook, NY
-* Phone: (845) 407-0079
 * Mold Assessment Contractor License (SH125) #24-63VG8-SHMO (exp. 2026-10-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1538

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/its-environmental-services-inc-ny0622
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yaphank, NY (Suffolk County)
 * Address: 78 Horse Block Rd Unit #7, Yaphank, NY
-* Phone: (855) 862-7474
-* Website: https://www.itsenvironmentalservices.com/
 * Google rating: 5.0 from 26 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63BKO-SHMO (exp. 2028-06-30)
 

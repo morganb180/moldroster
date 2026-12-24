@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/howard-environmental-llc-tx0142/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 3503 E K Ln, Austin, TX
-* Phone: (512) 560-2428
-* Email: william@howardenvironmental.com
-* Website: https://www.howardenvironmental.com/
 * Google rating: 5.0 from 138 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1264 (exp. 2026-11-07)
 

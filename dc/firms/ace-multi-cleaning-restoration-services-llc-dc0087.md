@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/ace-multi-cleaning-restoration-servic
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 246-1159
-* Email: Acemulticlean@Gmail.com
-* Website: http://acemulti6.com/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/raining-kate-s-flood-and-fire-restora
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 11610 Quarter Horse Trl, Austin, TX
-* Phone: (512) 772-1394
-* Email: contact@rainingkates.com
-* Website: http://www.rainingkates.com/
 * Google rating: 5.0 from 26 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1636 (exp. 2028-06-05)
 

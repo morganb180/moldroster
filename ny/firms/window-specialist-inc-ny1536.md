@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/window-specialist-inc-ny1536/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lancaster, NY (Erie County)
 * Address: 188 Erie St, Lancaster, NY
-* Phone: (716) 583-2677
-* Email: info@windowspecialistinc.com
-* Website: https://www.windowspecialistinc.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HZI6-SHMO (exp. 2027-09-30)
 

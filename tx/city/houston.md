@@ -65,7 +65,6 @@ Licensed firm
 
 10605 Grant Rd Suite 106, Houston, TX  
 
-🌐 [cypressec.com](https://cypressec.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -81,7 +80,6 @@ Licensed firm
 
 1000 N Post Oak Rd Suite 240, Houston, TX  
 
-🌐 [ecslimited.com](http://www.ecslimited.com/)  
 Google rating 3.9 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -97,7 +95,6 @@ Licensed firm
 
 2000 S Dairy Ashford Rd Suite 600, Houston, TX  
 
-🌐 [efiglobal.com](https://www.efiglobal.com/)  
 Google rating 2.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -113,7 +110,6 @@ Licensed firm
 
 5773 Woodway Dr Suite 310, Houston, TX  
 
-🌐 [ecillcus.com](http://www.ecillcus.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1178 (exp. 2028-10-19)  
@@ -128,7 +124,6 @@ Licensed firm
 
 13831 Northwest Fwy Suite 440, Houston, TX  
 
-🌐 [esi-texas.com](https://www.esi-texas.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -144,7 +139,6 @@ Licensed firm
 
 1017 Blackhaw St, Houston, TX  
 
-🌐 [erc-tx.com](https://erc-tx.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -196,7 +190,6 @@ Licensed firm
 
 14420 W Sylvanfield Dr Suite 200, Houston, TX  
 
-🌐 [honestyenvironmental.com](http://www.honestyenvironmental.com/)  
 Google rating 4.7 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -239,7 +232,6 @@ Licensed firm
 
 9079 Knight Rd, Houston, TX  
 
-🌐 [mecx.net](https://www.mecx.net/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1080 (exp. 2028-03-08)  
@@ -254,7 +246,6 @@ Licensed firm
 
 8275 El Rio St Suite 110, Houston, TX  
 
-🌐 [microbiologyspecialists.com](http://www.microbiologyspecialists.com/)  
 Google rating 4.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -270,7 +261,6 @@ Licensed firm
 
 7457 Hollister St, Houston, TX  
 
-🌐 [moldbadmold.com](http://moldbadmold.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1116 (exp. 2027-03-09)  
@@ -285,7 +275,6 @@ Licensed firm
 
 6101 Maple St, Houston, TX  
 
-🌐 [mundae.com](https://mundae.com/cleaning-restoration-southwest-houston/)  
 Google rating 4.9 (132 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -302,7 +291,6 @@ Licensed firm
 
 5524 Cornish St, Houston, TX  
 
-🌐 [phaseengineering.com](http://www.phaseengineering.com/)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -345,7 +333,6 @@ Licensed firm
 
 1018 Hercules Ave, Houston, TX  
 
-🌐 [redfishinspections.com](https://redfishinspections.com/houston/houston-home-inspection-lsa/)  
 Google rating 4.9 (1,514 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -361,7 +348,6 @@ Licensed firm
 
 12140 Wickchester Ln Suite 300, Houston, TX  
 
-🌐 [rimkus.com](https://rimkus.com/locations/san-antonio)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0115 (exp. 2027-10-29)  
@@ -388,7 +374,6 @@ Licensed firm
 
 11707 S Sam Houston Pkwy W Suite A, Houston, TX  
 
-🌐 [sitexsolutions.com](https://sitexsolutions.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0164 (exp. 2028-03-10)  
@@ -451,7 +436,6 @@ Licensed firm
 
 8048 Northcourt Rd, Houston, TX  
 
-🌐 [tgeresources.com](https://tgeresources.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -467,7 +451,6 @@ Licensed firm
 
 1431 Wirt Rd, Houston, TX  
 
-🌐 [tmicec.com](http://tmicec.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -495,7 +478,6 @@ Licensed firm
 
 1322 Space Park Dr Suite A155, Houston, TX  
 
-🌐 [turnstoneehs.net](https://www.turnstoneehs.net/)  
 Google rating 3.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -511,7 +493,6 @@ Licensed firm
 
 14731 Pebble Bend Dr, Houston, TX  
 
-🌐 [teamues.com](https://www.teamues.com/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -543,7 +524,6 @@ Licensed firm
 
 1626 Oak Tree Dr Suite A, Houston, TX  
 
-🌐 [247restorationspecialists.com](https://247restorationspecialists.com/)  
 Google rating 4.9 (44 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -571,7 +551,6 @@ Licensed firm
 
 1106 Carby Rd, Houston, TX  
 
-🌐 [abcrestoration.com](https://www.abcrestoration.com/)  
 Google rating 4.7 (130 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -587,7 +566,6 @@ Licensed firm
 
 6640 Signat Signat Dr, Houston, TX  
 
-🌐 [aarinc.net](http://www.aarinc.net/)  
 Google rating 3.9 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -603,7 +581,6 @@ Licensed firm
 
 1421 Upland Dr, Houston, TX  
 
-🌐 [abatementspecialists.com](http://www.abatementspecialists.com/)  
 Google rating 1.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -643,7 +620,6 @@ Licensed firm
 
 8701 Gulf Fwy, Houston, TX  
 
-🌐 [amxenvironmental.com](http://www.amxenvironmental.com/)  
 Google rating 4.7 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -659,7 +635,6 @@ Licensed firm
 
 250 Assay St Suite 500, Houston, TX  
 
-🌐 [apacheip.com](http://www.apacheip.com/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -682,7 +657,6 @@ Licensed firm
 
 11811 N Freeway Suite 480, Houston, TX  
 
-🌐 [arrowsvs.net](http://www.arrowsvs.net/)  
 Google rating 3.9 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -710,7 +684,6 @@ Licensed firm
 
 777 N Eldridge Pkwy Suite 900, Houston, TX  
 
-🌐 [brockgroup.com](http://www.brockgroup.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -726,7 +699,6 @@ Licensed firm
 
 9809 Harwin Dr Suite J, Houston, TX  
 
-🌐 [buffalohomeremodelingtx.com](https://buffalohomeremodelingtx.com/)  
 Google rating 4.8 (246 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -742,7 +714,6 @@ Licensed firm
 
 1123 Witte Rd Suite B, Houston, TX  
 
-🌐 [capdsus.com](https://www.capdsus.com/)  
 Google rating 4.8 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -782,7 +753,6 @@ Licensed firm
 
 6730 Windfern Rd, Houston, TX  
 
-🌐 [compass-svcs.com](http://www.compass-svcs.com/)  
 Google rating 4.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -834,7 +804,6 @@ Licensed firm
 
 16011 Hollister St Suite C, Houston, TX  
 
-🌐 [1strestore.com](https://www.1strestore.com/water-damage-restoration-houston-tx)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -850,7 +819,6 @@ Licensed firm
 
 10205 Windfern Rd, Houston, TX  
 
-🌐 [frontlinerestores.com](https://www.frontlinerestores.com/)  
 Google rating 5.0 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -916,7 +884,6 @@ Licensed firm
 
 16011 Hollister St Suite D, Houston, TX  
 
-🌐 [h20rsco.com](https://www.h20rsco.com/)  
 Google rating 4.8 (70 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -980,7 +947,6 @@ Licensed firm
 
 3635 Willowbend Blvd Suite 318, Houston, TX  
 
-🌐 [puroclean.com](https://www.puroclean.com/houston-tx-puroclean-central-southwest-houston)  
 Google rating 4.7 (289 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1032,7 +998,6 @@ Licensed firm
 
 550 Post Oak Blvd Suite #414, Houston, TX  
 
-🌐 [qualityairductcleaninghouston.com](https://qualityairductcleaninghouston.com/)  
 Google rating 5.0 (255 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1060,7 +1025,6 @@ Licensed firm
 
 1330 Sherwood Forest, Houston, TX  
 
-🌐 [rapidresponse-remediation.com](https://rapidresponse-remediation.com/)  
 Google rating 4.9 (166 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1076,7 +1040,6 @@ Licensed firm
 
 2611 Arabelle St, Houston, TX  
 
-🌐 [regalgc.com](http://regalgc.com/)  
 Google rating 4.8 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1152,7 +1115,6 @@ Licensed firm
 
 2500 Fairway Park Dr, Houston, TX  
 
-🌐 [strategicfiltration.com](http://www.strategicfiltration.com/)  
 Google rating 3.4 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1192,7 +1154,6 @@ Licensed firm
 
 4601 S Wayside Dr, Houston, TX  
 
-🌐 [texasgeneral.com](https://www.texasgeneral.com/)  
 Google rating 4.9 (50 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1220,7 +1181,6 @@ Licensed firm
 
 1655 Townhurst Dr Suite 150, Houston, TX  
 
-🌐 [xxlconstruction.com](https://www.xxlconstruction.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/empire-building-diagnostics-inc-ny062
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lackawanna, NY (Erie County)
 * Address: 400 Ingham Ave, Lackawanna, NY
-* Phone: (716) 685-4588
-* Email: busdev@ebdinc.com
-* Website: http://www.ebdinc.com/
 * Google rating: 3.8 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6tops-shmo (exp. 2027-05-31)
 

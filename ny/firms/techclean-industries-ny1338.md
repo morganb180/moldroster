@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/techclean-industries-ny1338/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 145COMAC St, Ronkonkoma, NY
-* Phone: (631) 454-9595
-* Email: info@techclean.com
-* Website: https://www.techclean.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUSL-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-6ZZS4-SHMO (exp. 2028-04-30)

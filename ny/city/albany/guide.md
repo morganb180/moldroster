@@ -57,7 +57,6 @@ Licensed firm
 
 438 New Karner Rd Alpine Env., Albany, NY  
 
-🌐 [alpineenv.com](http://www.alpineenv.com/)  
 Google rating 4.4 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -73,7 +72,6 @@ Licensed firm
 
 828 Washington Ave, Albany, NY  
 
-🌐 [ambient-env.com](http://www.ambient-env.com/)  
 Google rating 4.3 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -101,7 +99,6 @@ Licensed firm
 
 1971 Western Ave #318, Albany, NY  
 
-🌐 [almaenv.com](https://almaenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-9YNU7-SHMO (exp. 2028-09-30)  
@@ -116,7 +113,6 @@ Licensed firm
 
 8 Cramond St, Albany, NY  
 
-🌐 [avizassuperclean.com](https://www.avizassuperclean.com/)  
 Google rating 4.6 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

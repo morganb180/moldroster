@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/mse-environmental-dallas-llc-tx0147/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Bedford, TX (Tarrant County)
 * Address: 405 Airport Fwy Unit 104, Bedford, TX
-* Phone: (469) 799-0911
 * Mold Assessment Company #ACO1269 (exp. 2027-01-27)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0147 (goes to Mse Environmental Dallas LLC and up to 2 other nearby licensed pros)

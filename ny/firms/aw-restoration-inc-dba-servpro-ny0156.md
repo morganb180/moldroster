@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/aw-restoration-inc-dba-servpro-ny0156
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oceanside, NY (Nassau County)
 * Address: 112 Mott St, Oceanside, NY
-* Phone: (516) 536-1801
-* Website: https://www.servpro.com/locations/ny/servpro-of-long-beach-oceanside
 * Google rating: 4.7 from 35 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LJC1-SHMO (exp. 2027-12-31)
 

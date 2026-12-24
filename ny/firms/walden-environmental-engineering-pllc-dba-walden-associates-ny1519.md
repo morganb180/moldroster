@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/walden-environmental-engineering-pllc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oyster Bay, NY (Nassau County)
 * Address: 16 Spring St, Oyster Bay, NY
-* Phone: (516) 624-7200
-* Website: https://waldenenvironmentalengineering.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZZEU-SHMO (exp. 2028-04-30)
 

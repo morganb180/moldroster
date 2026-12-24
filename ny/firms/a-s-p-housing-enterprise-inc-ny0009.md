@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-s-p-housing-enterprise-inc-ny0009/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Maspeth, NY (Queens County)
 * Address: 55-10 68th St 2nd Floor, Maspeth, NY
-* Phone: (718) 608-7073
 * Mold Assessment Contractor License (SH125) #25-6HU41-SHMO (exp. 2027-09-30)
 * Mold Remediation Contractor License (SH126) #25-6HU4U-SHMO (exp. 2027-09-30)
 

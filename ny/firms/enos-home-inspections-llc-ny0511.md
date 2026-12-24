@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/enos-home-inspections-llc-ny0511/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 1A Concord Dr, Schenectady, NY
-* Phone: (518) 365-7211
-* Email: info@enoshomeinspections.com
-* Website: https://enoshomeinspections.com/
 * Google rating: 4.9 from 64 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6I863-SHMO (exp. 2027-12-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/northern-energy-services-and-training
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bolivar, NY (Allegany County)
 * Address: 7727COUNTY Rd 40, Bolivar, NY
-* Phone: (585) 928-1709
-* Website: http://saveheat.org/contact-us.html
 * Google rating: 2.7 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65TEH-SHMO (exp. 2027-05-31)
 

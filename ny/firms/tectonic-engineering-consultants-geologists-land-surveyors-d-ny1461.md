@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tectonic-engineering-consultants-geol
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mountainville, NY (Orange County)
 * Address: 70 Pleasant Hill Rd, Mountainville, NY
-* Phone: (845) 534-5959
-* Email: marketing@tectonicengineering.com
-* Website: https://www.tectonicengineering.com/
 * Google rating: 4.8 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65FSA-SHMO (exp. 2027-03-31)
 

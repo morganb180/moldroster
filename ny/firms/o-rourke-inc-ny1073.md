@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/o-rourke-inc-ny1073/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Owego, NY (Tioga County)
 * Address: 193 Sulphur Springs Rd, Owego, NY
-* Phone: (607) 687-7434
-* Website: http://www.orourkeinc.com/contact.htm
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AC1Q-SHMO (exp. 2028-02-29)
 

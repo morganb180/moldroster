@@ -125,7 +125,6 @@ Licensed firm
 
 1975 Hempstead Turnpike 408, East Meadow, NY  
 
-🌐 [2safeconsulting.com](https://www.2safeconsulting.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -141,7 +140,6 @@ Licensed firm
 
 2387 Cooper Dr, East Meadow, NY  
 
-🌐 [butlerhomeinspection.com](http://butlerhomeinspection.com/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -193,7 +191,6 @@ Licensed firm
 
 1389 Hempstead Tpke, Elmont, NY  
 
-🌐 [crossislandfs.com](http://crossislandfs.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -210,7 +207,6 @@ Licensed firm
 
 1471 Hempstead Tpke, Elmont, NY  
 
-🌐 [filtriteny.com](https://filtriteny.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ZCUQ-SHMO (exp. 2028-03-31)  
@@ -261,7 +257,6 @@ Licensed firm
 
 130A Jericho Turnpike, Floral Park, NY
 
-🌐 [taylorenvironmental.com](http://taylorenvironmental.com/)  
 Google rating 4.8 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -277,7 +272,6 @@ Licensed firm
 
 4 New Hyde Park Rd, Franklin Square, NY  
 
-🌐 [fullyinspected.com](https://fullyinspected.com/)  
 Google rating 5.0 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -306,7 +300,6 @@ Licensed firm
 
 2417 Jericho Turnpike, Garden City Park, NY  
 
-🌐 [inspectro.com](http://www.inspectro.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -359,7 +352,6 @@ Licensed firm
 
 185 Great Neck Rd 40G, Great Neck, NY  
 
-🌐 [firstchoicemoldinspection.com](https://firstchoicemoldinspection.com/locations/new-york/long-island/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -399,7 +391,6 @@ Licensed firm
 
 287 E Rockaway Rd, Hewlett, NY  
 
-🌐 [homexpertinc.com](https://www.homexpertinc.com/contact)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -428,7 +419,6 @@ Licensed firm
 
 50 Jericho Quadrangle, Suite 117, Jericho, NY  
 
-🌐 [jsheld.com](https://jsheld.com/)  
 Google rating 3.2 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -444,7 +434,6 @@ Licensed firm
 
 471 N Broadway #308, Jericho, NY  
 
-🌐 [twosonsenv.com](http://www.twosonsenv.com/index.php?option=com_qcontacts&view=contact&id=1&Itemid=176)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -461,7 +450,6 @@ Licensed firm
 
 1983 Marcus Ave Suite 109, Lake Success, NY  
 
-🌐 [epmco.com](http://www.epmco.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -501,7 +489,6 @@ Licensed firm
 
 1 Irwin Ct, Lynbrook, NY  
 
-🌐 [exitmoldny.com](https://exitmoldny.com/)  
 Google rating 4.9 (256 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -554,7 +541,6 @@ Licensed firm
 
 5680 Merrick Rd, Massapequa, NY  
 
-🌐 [northeastrestorationny.com](http://www.northeastrestorationny.com/)  
 Google rating 5.0 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -595,7 +581,6 @@ Licensed firm
 
 2003 Jericho Turnpike, New Hyde Park, NY  
 
-🌐 [mjengineers.com](https://mjengineers.com/)  
 Google rating 4.6 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -623,7 +608,6 @@ Licensed firm
 
 323 Merrick Ave, North Merrick, NY  
 
-🌐 [preferredenv.com](http://www.preferredenv.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -639,7 +623,6 @@ Licensed firm
 
 170 Carlou Ct, Oceanside, NY  
 
-🌐 [newyorkhouseinspectors.com](http://newyorkhouseinspectors.com/)  
 Google rating 5.0 (278 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -668,7 +651,6 @@ Licensed firm
 
 16 Spring St, Oyster Bay, NY  
 
-🌐 [waldenenvironmentalengineering.com](https://waldenenvironmentalengineering.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -696,7 +678,6 @@ Licensed firm
 
 208 Newtown Rd, Plainview, NY  
 
-🌐 [cnsenviro.com](http://www.cnsenviro.com/)  
 Google rating 4.9 (697 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -712,7 +693,6 @@ Licensed firm
 
 156 Shore Rd, Port Washington, NY  
 
-🌐 [epafirm.com](https://epafirm.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -765,7 +745,6 @@ Licensed firm
 
 30 Hempstead Ave, S4, Rockville Centre, NY  
 
-🌐 [angstrommold.com](https://angstrommold.com/locations/rockville-center-ny-11570/)  
 Google rating 5.0 (47 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -781,7 +760,6 @@ Licensed firm
 
 69 Smith St, Roosevelt, NY  
 
-🌐 [aglenvironmatal.com](http://www.aglenvironmatal.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6LZN5-SHMO (exp. 2027-09-30)  
@@ -873,7 +851,6 @@ Licensed firm
 
 3770 Merrick Rd, Seaford, NY  
 
-🌐 [testingmechanics.com](http://www.testingmechanics.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -889,7 +866,6 @@ Licensed firm
 
 6800 Jericho Tunrpike Suite 120W, Syosset, NY  
 
-🌐 [futureenvironmentdesigns.com](https://futureenvironmentdesigns.com/)  
 Google rating 5.0 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -997,7 +973,6 @@ Licensed firm
 
 160 Hicks St, Westbury, NY  
 
-🌐 [allcityrestoration.com](http://allcityrestoration.com/)  
 Google rating 4.7 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1044,7 +1019,6 @@ Licensed firm
 
 33 Albertson Ave, Albertson, NY  
 
-🌐 [amshieldcorp.com](https://amshieldcorp.com/)  
 Google rating 5.0 (222 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1096,7 +1070,6 @@ Licensed firm
 
 540 Willow Ave Suite A, Cedarhurst, NY  
 
-🌐 [5trestoration.com](https://5trestoration.com/)  
 Google rating 5.0 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1124,7 +1097,6 @@ Licensed firm
 
 136 Allen Blvd, Farmingdale, NY  
 
-🌐 [ecerestoration.com](http://ecerestoration.com/)  
 Google rating 4.7 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1166,7 +1138,6 @@ Licensed firm
 
 191 Melville Rd, Farmingdale, NY  
 
-🌐 [islandedrestoration.com](http://www.islandedrestoration.com/)  
 Google rating 5.0 (45 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1182,7 +1153,6 @@ Licensed firm
 
 27 Grand Ave, Farmingdale, NY  
 
-🌐 [lrccontractors.com](https://lrccontractors.com/)  
 Google rating 5.0 (40 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1210,7 +1180,6 @@ Licensed firm
 
 176-8 Central Ave, Farmingdale, NY  
 
-🌐 [zavzaseal.com](https://zavzaseal.com/)  
 Google rating 4.9 (121 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1250,7 +1219,6 @@ Licensed firm
 
 108 W Merrick Rd, Freeport, NY  
 
-🌐 [gothambuildersofnewyork.com](https://www.gothambuildersofnewyork.com/)  
 Google rating 4.7 (94 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1266,7 +1234,6 @@ Licensed firm
 
 41 Hanse Ave, Freeport, NY
 
-🌐 [milro.com](https://www.milro.com/)  
 Google rating 4.8 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1282,7 +1249,6 @@ Licensed firm
 
 46 Pell Ter, Garden City, NY  
 
-🌐 [andersoncontractingco.com](https://www.andersoncontractingco.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1298,7 +1264,6 @@ Licensed firm
 
 734 Franklin Ave, # 275, Garden City, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-garden-city-hempstead)  
 Google rating 4.9 (36 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1314,7 +1279,6 @@ Licensed firm
 
 168 Broadway, Garden City Park, NY  
 
-🌐 [bocciabros.com](https://www.bocciabros.com/)  
 Google rating 4.8 (134 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1330,7 +1294,6 @@ Licensed firm
 
 46 Titus Rd, Glen Cove, NY  
 
-🌐 [gpagroup.nyc](https://gpagroup.nyc/contact/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1358,7 +1321,6 @@ Licensed firm
 
 61 Glen Head Rd, Glen Head, NY  
 
-🌐 [victoryrestorationandcleaning.com](http://www.victoryrestorationandcleaning.com/)  
 Google rating 3.9 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1374,7 +1336,6 @@ Licensed firm
 
 1 Plaza Rd Ll1, Greenvale, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/manhasset?cid=LSTL_RBW000202)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1426,7 +1387,6 @@ Licensed firm
 
 160 Engineers Dr, Hicksville, NY  
 
-🌐 [1800waterdamage.com](https://www.1800waterdamage.com/nassau-county/)  
 Google rating 5.0 (106 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1478,7 +1438,6 @@ Licensed firm
 
 163 Davis Ave, Inwood, NY  
 
-🌐 [healthyhomeservicesny.com](https://healthyhomeservicesny.com/)  
 Google rating 5.0 (44 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1566,7 +1525,6 @@ Licensed firm
 
 37 Barnes St, Long Beach, NY  
 
-🌐 [theluckyduct.com](https://www.theluckyduct.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1582,7 +1540,6 @@ Licensed firm
 
 185 Merrick Rd Suite Lla, Lynbrook, NY  
 
-🌐 [alphaenvs.com](https://alphaenvs.com/about-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6HIGI-SHMO (exp. 2027-09-30)  
@@ -1597,7 +1554,6 @@ Licensed firm
 
 303 Merrick Rd, Lynbrook, NY  
 
-🌐 [puroclean.com](https://www.puroclean.com/baldwin-ny/)  
 Google rating 5.0 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1673,7 +1629,6 @@ Licensed firm
 
 1208 Jericho Turnpike, New Hyde Park, NY  
 
-🌐 [restorationmastersny.com](https://restorationmastersny.com/)  
 Google rating 5.0 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1689,7 +1644,6 @@ Licensed firm
 
 900 3rd Ave, New Hyde park, NY  
 
-🌐 [nesco.cc](http://www.nesco.cc/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1705,7 +1659,6 @@ Licensed firm
 
 112 Mott St, Oceanside, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-long-beach-oceanside)  
 Google rating 4.7 (35 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1733,7 +1686,6 @@ Licensed firm
 
 3670 W Oceanside Rd, Oceanside, NY  
 
-🌐 [justrightrestoration.com](http://justrightrestoration.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1773,7 +1725,6 @@ Licensed firm
 
 39 Werman Ct, Plainview, NY  
 
-🌐 [americanrestorationsolutions.com](http://americanrestorationsolutions.com/)  
 Google rating 4.9 (95 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1828,7 +1779,6 @@ Licensed firm
 
 1 Crooker Pl, Port Washington, NY  
 
-🌐 [taraenterprises.com](https://www.taraenterprises.com/)  
 Google rating 4.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1844,7 +1794,6 @@ Licensed firm
 
 250 Merrick Rd #1050, Rockville Centre, NY  
 
-🌐 [bigasolutionsnyc.com](http://www.bigasolutionsnyc.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1884,7 +1833,6 @@ Licensed firm
 
 400 Glen Cove Ave, Sea Cliff, NY  
 
-🌐 [certacleanrestoration.com](http://certacleanrestoration.com/)  
 Google rating 5.0 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1900,7 +1848,6 @@ Licensed firm
 
 160 Eileen Way, Syosset, NY  
 
-🌐 [totalresto.com](https://www.totalresto.com/)  
 Google rating 4.8 (109 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1916,7 +1863,6 @@ Licensed firm
 
 333 W Merrick Rd, Unit B, Valley Stream, NY  
 
-🌐 [servicemasterbygbs.com](http://www.servicemasterbygbs.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #24-64YLV-SHMO (exp. 2026-12-31)  
@@ -1955,7 +1901,6 @@ Licensed firm
 
 202 Gibson Blvd, Valley Stream, NY  
 
-🌐 [mercyconstructioninc.com](https://mercyconstructioninc.com/)  
 Google rating 4.2 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -2031,7 +1976,6 @@ Licensed firm
 
 3000 Burns Ave, Wantagh, NY  
 
-🌐 [gramercyusa.com](https://gramercyusa.com/)  
 Google rating 4.5 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -2047,7 +1991,6 @@ Licensed firm
 
 3300 Merrick Rd, Wantagh, NY  
 
-🌐 [trutekconstruction.com](http://trutekconstruction.com/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -2099,7 +2042,6 @@ Licensed firm
 
 558 Union Ave, Westbury, NY  
 
-🌐 [usenvironmentalabatement.com](https://www.usenvironmentalabatement.com/contact-us.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6I9CK-SHMO (exp. 2028-02-29)  

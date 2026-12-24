@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/total-quality-environmental-inc-ny134
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 116 Bay 19th St, Brooklyn, NY
-* Phone: (718) 873-1411
-* Email: info@totalqualityenvironmental.com
-* Website: http://totalqualityenvironmental.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63OHR-SHMO (exp. 2028-11-30)
 

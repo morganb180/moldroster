@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/lead-paint-inspection-tx0096/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 6919 Pine Vista Ln, Houston, TX
-* Phone: (832) 840-7887
 * Google rating: 4.2 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1179 (exp. 2026-10-29)
 

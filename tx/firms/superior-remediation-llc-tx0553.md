@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/superior-remediation-llc-tx0553/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 2508 Charla Cir, Austin, TX
-* Phone: (512) 988-4284
-* Website: http://www.superiorremediation.com/
 * Google rating: 5.0 from 9 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1726 (exp. 2027-09-18)
 

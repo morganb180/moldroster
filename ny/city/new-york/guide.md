@@ -41,7 +41,6 @@ Licensed firm
 
 104 E 25th St, New York, NY  
 
-🌐 [atcassociates.com](http://www.atcassociates.com/)  
 Google rating 3.9 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 506 W 146th St # 1A, New York, NY  
 
-🌐 [24plusconstruction.com](https://24plusconstruction.com/)  
 Google rating 5.0 (18 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +98,6 @@ Licensed firm
 
 240 W 52nd St, New York, NY  
 
-🌐 [albaelectric.net](http://www.albaelectric.net/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

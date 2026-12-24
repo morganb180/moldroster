@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/b-b-mold-consulting-llc-dba-five-boro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 394 Marcy Ave 1L, Brooklyn, NY
-* Phone: (718) 677-6653
-* Email: info@fiveboromold.com
-* Website: https://www.fiveboromold.com/
 * Google rating: 4.6 from 57 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZE9L-SHMO (exp. 2028-02-29)
 

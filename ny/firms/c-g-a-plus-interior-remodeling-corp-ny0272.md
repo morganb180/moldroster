@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-g-a-plus-interior-remodeling-corp-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Corona, NY (Queens County)
 * Address: 5042 102nd St Suite A, Corona, NY
-* Phone: (917) 740-5633
 * Mold Remediation Contractor License (SH126) #26-6ZOQG-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6ZOQJ-SHMO (exp. 2028-03-31)
 

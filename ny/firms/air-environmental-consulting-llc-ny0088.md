@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/air-environmental-consulting-llc-ny00
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 3 Neptune Rd, Suite A29, Poughkeepsie, NY
-* Phone: (845) 462-0200
-* Website: http://www.airenv.com/
 * Google rating: 4.7 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UJ59-SHMO (exp. 2027-07-31)
 

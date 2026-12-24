@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/joes-landscaping-home-improvements-in
 * Licensed by NYS DOL (New York State Department of Labor)
 * Spring Valley, NY (Rockland County)
 * Address: 6 Karnell St, Spring Valley, NY
-* Phone: (845) 425-4750
-* Email: joe-slandscaping@hotmail.com
-* Website: https://www.joelandscapingnj.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6SVRR-SHMO (exp. 2027-06-30)
 * Mold Remediation Contractor License (SH126) #25-6L5FN-SHMO (exp. 2027-06-30)

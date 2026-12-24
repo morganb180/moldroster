@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ripple-restoration-llc-dba-servpro-of
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fresh Meadows, NY (Queens County)
 * Address: 65-22 Fresh Meadow Ln, Fresh Meadows, NY
-* Phone: (914) 469-2839
-* Website: https://www.servpro.com/locations/ny/servpro-of-corona
 * Google rating: 4.7 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UTFU-SHMO (exp. 2027-06-30)
 

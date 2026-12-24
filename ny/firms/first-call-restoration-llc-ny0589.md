@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/first-call-restoration-llc-ny0589/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 67 Page Park Dr, Poughkeepsie, NY
-* Phone: (845) 226-0868
-* Website: https://www.firstcallny.com/
 * Google rating: 4.9 from 253 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TTG8-SHMO (exp. 2027-04-30)
 

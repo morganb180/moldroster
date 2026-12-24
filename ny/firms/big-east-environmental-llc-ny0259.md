@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/big-east-environmental-llc-ny0259/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Norwalk, CT (Western Connecticut County)
 * Address: 57 Chestnut St Unit 10, Norwalk, CT
-* Phone: (203) 354-4955
-* Email: contact@bigeastlabs.com
-* Website: http://bigeastlabs.com/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6A59X-SHMO (exp. 2028-07-31)
 

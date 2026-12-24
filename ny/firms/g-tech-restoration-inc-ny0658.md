@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/g-tech-restoration-inc-ny0658/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 230 Knickerbocker Ave, Suite E, Bohemia, NY
-* Phone: (631) 372-5433
-* Email: info@gtechrestorationincny.com
-* Website: https://www.gtechrestorationincny.com/
 * Google rating: 4.7 from 57 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63AVO-SHMO (exp. 2026-11-30)
 

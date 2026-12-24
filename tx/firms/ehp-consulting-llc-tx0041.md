@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/ehp-consulting-llc-tx0041/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 10455 N Central Expy Suite 109, Dallas, TX
-* Phone: (214) 417-9280
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1029 (exp. 2027-06-18)
 

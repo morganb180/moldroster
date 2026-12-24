@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/nova-environmental-group-llc-ny1194/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 447 Broadway 2nd Floor #810, New York, NY
-* Phone: (917) 426-9944
-* Website: https://novaenvironmentalgroup.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HDYG-SHMO (exp. 2027-07-31)
 

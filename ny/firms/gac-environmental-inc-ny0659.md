@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/gac-environmental-inc-ny0659/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 155 W 72 St 605, New York, NY
-* Phone: (212) 875-9506
-* Email: gac@team.gacenvironmental.net
-* Website: http://gacenvironmental.net/
 * Google rating: 5.0 from 36 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IZFK-SHMO (exp. 2028-03-31)
 

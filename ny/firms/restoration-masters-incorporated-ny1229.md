@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/restoration-masters-incorporated-ny12
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hyde Park, NY (Nassau County)
 * Address: 1208 Jericho Turnpike, New Hyde Park, NY
-* Phone: (347) 265-1191
-* Email: info@restorationmastersny.com
-* Website: https://restorationmastersny.com/
 * Google rating: 5.0 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63X19-SHMO (exp. 2026-10-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/applied-technology-services-inc-ny024
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mamaroneck, NY (Westchester County)
 * Address: 614 Cortlandt Ave, Mamaroneck, NY
-* Phone: (914) 654-0080
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SV59-SHMO (exp. 2028-07-31)
 

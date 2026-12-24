@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/legacy-property-restoration-llc-tx060
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Waco, TX (McLennan County)
 * Address: 6175 N State Hwy 6, Waco, TX
-* Phone: (254) 709-7654
-* Email: info@lprpros.com
-* Website: https://www.lprpros.com/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1781 (exp. 2028-03-29)
 

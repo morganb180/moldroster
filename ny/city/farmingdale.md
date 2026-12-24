@@ -42,7 +42,6 @@ Licensed firm
 
 136 Allen Blvd, Farmingdale, NY  
 
-🌐 [ecerestoration.com](http://ecerestoration.com/)  
 Google rating 4.7 (26 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -84,7 +83,6 @@ Licensed firm
 
 191 Melville Rd, Farmingdale, NY  
 
-🌐 [islandedrestoration.com](http://www.islandedrestoration.com/)  
 Google rating 5.0 (45 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -100,7 +98,6 @@ Licensed firm
 
 27 Grand Ave, Farmingdale, NY  
 
-🌐 [lrccontractors.com](https://lrccontractors.com/)  
 Google rating 5.0 (40 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -128,7 +125,6 @@ Licensed firm
 
 176-8 Central Ave, Farmingdale, NY  
 
-🌐 [zavzaseal.com](https://zavzaseal.com/)  
 Google rating 4.9 (121 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

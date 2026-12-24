@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/quality-environmental-solutions-techn
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wappingers Falls, NY (Dutchess County)
 * Address: 1376 Route 9, Wappingers Falls, NY
-* Phone: (845) 298-6031
-* Email: info@qualityenv.com
-* Website: http://www.qualityenv.com/
 * Google rating: 4.9 from 10 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-648BS-SHMO (exp. 2026-12-31)
 

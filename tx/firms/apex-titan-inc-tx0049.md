@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/apex-titan-inc-tx0049/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Dallas County)
 * Address: 2121 Midway Rd Suite 100, Carrollton, TX
-* Phone: (469) 365-1100
-* Email: info@apexcos.com
-* Website: https://apexcos.com/
 * Google rating: 4.5 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1061 (exp. 2028-04-16)
 

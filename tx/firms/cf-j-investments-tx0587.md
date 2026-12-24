@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/cf-j-investments-tx0587/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 25 Creek Wood Cir, Richardson, TX
-* Phone: (469) 233-0144
 * Mold Remediation Company #RCO1761 (exp. 2028-02-09)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0587

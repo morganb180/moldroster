@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/protect-the-investment-llc-dc0122/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 422-3821
-* Email: pti@ptienviro.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0122 (goes to Protect the Investment, LLC and up to 2 other nearby licensed pros)
 

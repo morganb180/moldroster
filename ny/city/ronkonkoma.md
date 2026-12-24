@@ -52,7 +52,6 @@ Licensed firm
 
 2150 Smithtown Ave Suite 3, Ronkonkoma, NY  
 
-🌐 [enviroscienceconsultants.com](https://enviroscienceconsultants.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -93,7 +92,6 @@ Licensed firm
 
 22231-28 Fifth Ave, Ronkonkoma, NY  
 
-🌐 [lipremier.net](https://www.lipremier.net/)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -122,7 +120,6 @@ Licensed firm
 
 145COMAC St, Ronkonkoma, NY  
 
-🌐 [techclean.com](https://www.techclean.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -141,7 +138,6 @@ Licensed firm
 
 2099 9th Ave, Ronkonkoma, NY  
 
-🌐 [branchservicesinc.com](https://www.branchservicesinc.com/)  
 Google rating 4.6 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -157,7 +153,6 @@ Licensed firm
 
 845 Marconi Ave, Ronkonkoma, NY  
 
-🌐 [acerestorationservice.com](https://acerestorationservice.com/)  
 Google rating 4.8 (87 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -197,7 +192,6 @@ Licensed firm
 
 60 Raynor Ave, Ronkonkoma, NY  
 
-🌐 [belfor.com](https://www.belfor.com/us/en/belfor-long-island/)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -225,7 +219,6 @@ Licensed firm
 
 140 Gary Way, Ronkonkoma, NY  
 
-🌐 [iacpros.com](http://iacpros.com/)  
 Google rating 5.0 (309 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -241,7 +234,6 @@ Licensed firm
 
 701-8 Koehler Ave, Ronkonkoma, NY  
 
-🌐 [pci-services.com](http://www.pci-services.com/)  
 Google rating 4.5 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -257,7 +249,6 @@ Licensed firm
 
 205 RonKonKoma Ave, Ronkonkoma, NY
 
-🌐 [restorationexperts.com](https://restorationexperts.com/)  
 Google rating 4.7 (86 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

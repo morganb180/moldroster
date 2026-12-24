@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rochester-mold-remediation-llc-ny1234
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Chili, NY (Monroe County)
 * Address: 4411 Buffalo Rd, North Chili, NY
-* Phone: (585) 734-0353
-* Email: cory@rochestermold.com
-* Website: https://rochestermold.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJK3-SHMO (exp. 2027-02-28)
 

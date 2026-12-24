@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/snyder-home-buyers-llc-ny1257/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton Park, NY (Saratoga County)
 * Address: 9 Belvedere Pl, Clifton Park, NY
-* Phone: (518) 588-0784
-* Email: bill@snyderhomebuyers.com
-* Website: https://www.snyderhomebuyers.com/
 * Google rating: 4.8 from 136 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6LQBN-SHMO (exp. 2028-02-29)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/taylor-environmental-group-inc-ny1275
 * Licensed by NYS DOL (New York State Department of Labor)
 * Floral Park, NY (Nassau County)
 * Address: 130A Jericho Turnpike, Floral Park, NY
-* Phone: (516) 358-2955
-* Email: info@taylorenvironmental.com
-* Website: http://taylorenvironmental.com/
 * Google rating: 4.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IGRO-SHMO (exp. 2027-12-31)
 

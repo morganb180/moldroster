@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/arric-corp-ny0119/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Depew, NY (Erie County)
 * Address: 5033 Transit Rd, Depew, NY
-* Phone: (716) 681-3535
-* Email: arriccorp@yahoo.com
-* Website: https://www.arriccorporation.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63RYV-SHMO (exp. 2028-09-30)
 

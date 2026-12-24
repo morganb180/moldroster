@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/onterris-inc-dba-onterris-response-an
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * North Little Rock, AR
 * Address: 5120 Northshore Dr, North Little Rock, AR
-* Phone: (501) 801-8500
-* Website: https://www.onterris.com/who-we-are/cteh-is-now-onterris
 * Google rating: 3.7 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1258 (exp. 2028-08-25)
 

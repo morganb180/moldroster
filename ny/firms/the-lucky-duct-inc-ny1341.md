@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-lucky-duct-inc-ny1341/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Beach, NY (Nassau County)
 * Address: 37 Barnes St, Long Beach, NY
-* Phone: (516) 889-3828
-* Email: chrisjones625@theluckyduct.com
-* Website: https://www.theluckyduct.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-6358P-SHMO (exp. 2026-12-31)
 

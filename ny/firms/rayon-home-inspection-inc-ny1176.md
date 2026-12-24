@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/rayon-home-inspection-inc-ny1176/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 262 Slater Blvd, Staten Island, NY
-* Phone: (347) 309-8681
 * Mold Remediation Contractor License (SH126) #26-66B9E-SHMO (exp. 2028-02-29)
 * Mold Assessment Contractor License (SH125) #26-66FXA-SHMO (exp. 2028-02-29)
 

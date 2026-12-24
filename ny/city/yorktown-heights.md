@@ -40,7 +40,6 @@ Licensed firm
 
 170 Loder Rd, Yorktown Heights, NY  
 
-🌐 [geoenv.us](https://www.geoenv.us/)  
 Google rating 5.0 (38 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -56,7 +55,6 @@ Licensed firm
 
 349 Columbine Ct, Yorktown Heights, NY  
 
-🌐 [hudsonmold.com](http://www.hudsonmold.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -72,7 +70,6 @@ Licensed firm
 
 225 Underhill Ave, Yorktown Heights, NY  
 
-🌐 [najoconsulting.com](https://najoconsulting.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +85,6 @@ Licensed firm
 
 2020 Maple Hill St Unit 373, Yorktown Heights, NY  
 
-🌐 [sites.google.com](https://sites.google.com/view/stonehomeinspections/home)  
 Google rating 5.0 (1,269 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

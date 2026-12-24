@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/kmh-remediation-clearing-services-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Canton, NY (St. Lawrence County)
 * Address: PO Box 224, Canton, NY
-* Phone: (315) 386-8144
-* Website: https://kmhremediation.com/
 * Google rating: 4.9 from 17 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63TLI-SHMO (exp. 2026-10-31)
 

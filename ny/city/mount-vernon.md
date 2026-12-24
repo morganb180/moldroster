@@ -42,7 +42,6 @@ Licensed firm
 
 40W Sandford Blvd, Mount Vernon, NY  
 
-🌐 [kleenuprestoration.com](https://kleenuprestoration.com/contact/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +57,6 @@ Licensed firm
 
 501 N McQuesten Pkwy, Mt Vernon NY 1055, Mount Vernon, NY  
 
-🌐 [magnadrycleaningandrestoration.com](https://www.magnadrycleaningandrestoration.com/)  
 Google rating 4.9 (94 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -74,7 +72,6 @@ Licensed firm
 
 122 E Third St, Mount Vernon, NY  
 
-🌐 [nscabatementservices.com](http://nscabatementservices.com/)  
 Google rating 3.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

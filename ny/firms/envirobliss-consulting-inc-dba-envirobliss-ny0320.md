@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/envirobliss-consulting-inc-dba-enviro
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1481 E 33rd St, Brooklyn, NY
-* Phone: (917) 755-8387
 * Mold Remediation Contractor License (SH126) #26-6IE98-SHMO (exp. 2027-12-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0320 (goes to Envirobliss Consulting Inc. (dba ENVIROBLISS) and up to 2 other nearby licensed pros)

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/restorenow-holdings-limited-tx0422/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Nevada, TX (Collin County)
 * Address: PO Box 488, Nevada, TX
-* Phone: (855) 737-8671
 * Mold Remediation Company #RCO1560 (exp. 2027-01-25)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0422

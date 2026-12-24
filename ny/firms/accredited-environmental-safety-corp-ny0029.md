@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/accredited-environmental-safety-corp-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Maspeth, NY (Queens County)
 * Address: 66-47 Grand Ave 2nd Floor, Maspeth, NY
-* Phone: (929) 418-5281
-* Website: https://aesnys.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63BB8-SHMO (exp. 2028-07-31)
 * Mold Assessment Contractor License (SH125) #26-63BY7-SHMO (exp. 2028-07-31)

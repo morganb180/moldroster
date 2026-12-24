@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/smart-choice-inc-dc0072/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 763-1883
-* Email: valliidd@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0072 (goes to Smart choice inc and up to 2 other nearby licensed pros)
 

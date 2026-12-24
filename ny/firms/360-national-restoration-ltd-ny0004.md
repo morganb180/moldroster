@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/360-national-restoration-ltd-ny0004/
 * Licensed by NYS DOL (New York State Department of Labor)
 * E Rutherford, NJ (Bergen County)
 * Address: 405 Railroad Ave, E Rutherford, NJ
-* Phone: (201) 460-4701
-* Website: http://www.360national.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVY-SHMO (exp. 2028-05-31)
 

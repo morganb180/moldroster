@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/lead-by-example-environmental-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 656 Putnam Ave - 1, Brooklyn, NY
-* Phone: (917) 982-9417
-* Email: info@lbeenvironmental.com
-* Website: http://www.lbeenvironmental.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63XGX-SHMO (exp. 2026-10-31)
 * Mold Remediation Contractor License (SH126) #24-63XFO-SHMO (exp. 2026-10-31)

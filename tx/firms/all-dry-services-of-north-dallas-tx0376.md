@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/all-dry-services-of-north-dallas-tx03
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Plano, TX (Collin County)
 * Address: 800 Fulgham Rd Suite 27, Plano, TX
-* Phone: (469) 588-8889
-* Website: https://www.myalldry.com/north-dallas-texas/
 * Google rating: 5.0 from 40 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1474 (exp. 2027-08-25)
 

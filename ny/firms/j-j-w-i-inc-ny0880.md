@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/j-j-w-i-inc-ny0880/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Springfield Gardens, NY (Queens County)
 * Address: 143-24 184th St, Springfield Gardens, NY
-* Phone: (347) 552-9928
-* Email: jjwi.inc@gmail.com
-* Website: https://www.jjwihomeimprovement.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S7AE-SHMO (exp. 2028-03-31)
 

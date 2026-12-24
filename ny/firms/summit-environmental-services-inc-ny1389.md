@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/summit-environmental-services-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Syracuse, NY (Onondaga County)
 * Address: 6075 Corporate Dr, East Syracuse, NY
-* Phone: (315) 437-1418
-* Website: http://summitenvironmentalcny.com/
 * Google rating: 4.9 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LVX7-SHMO (exp. 2027-09-30)
 

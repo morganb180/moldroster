@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/globe-restoration-construction-llc-db
 * Licensed by NYS DOL (New York State Department of Labor)
 * Farmingdale, NY (Nassau County)
 * Address: 1 Rome St, Farmingdale, NY
-* Phone: (516) 524-3782
 * Mold Remediation Contractor License (SH126) #25-6SIKK-SHMO (exp. 2027-12-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

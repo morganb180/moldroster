@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/airborne-contamination-identification
 * Licensed by NYS DOL (New York State Department of Labor)
 * York, PA
 * Address: 3430 Woodbridge Cir, York, PA
-* Phone: (717) 767-1850
-* Website: https://acia-ltd.com/
 * Google rating: 4.9 from 47 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-64JKQ-SHMO (exp. 2026-12-31)
 

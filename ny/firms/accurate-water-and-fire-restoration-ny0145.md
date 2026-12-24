@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/accurate-water-and-fire-restoration-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 1161 Curry Rd, Schenectady, NY
-* Phone: (518) 387-9900
-* Email: services@accuratewaterandfire.com
-* Website: https://accuratewaterandfire.com/
 * Google rating: 5.0 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z6HD-SHMO (exp. 2028-03-31)
 

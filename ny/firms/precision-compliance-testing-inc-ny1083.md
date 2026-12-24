@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/precision-compliance-testing-inc-ny10
 * Licensed by NYS DOL (New York State Department of Labor)
 * Flushing, NY (Queens County)
 * Address: 4820 206th St 4820 206th St, Flushing, NY
-* Phone: (347) 267-4755
-* Email: precisioncompliancetesting@gmail.com
-* Website: https://nycleadtestnyc.com/
 * Mold Assessment Contractor License (SH125) #26-693PX-SHMO (exp. 2028-08-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

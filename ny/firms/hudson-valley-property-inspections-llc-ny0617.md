@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hudson-valley-property-inspections-ll
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saugerties, NY (Ulster County)
 * Address: 19 Roming Ln, Saugerties, NY
-* Phone: (845) 399-3983
-* Email: kevin@hudsonvalleypropertyinspections.com
-* Website: http://hudsonvalleypropertyinspections.com/
 * Google rating: 5.0 from 113 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXCT-SHMO (exp. 2028-03-31)
 

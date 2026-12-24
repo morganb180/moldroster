@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/entech-engineering-pc-ny0569/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 17 State St 36th Fl, New York, NY
-* Phone: (646) 722-0000
-* Website: http://entech.nyc/
 * Google rating: 4.4 from 16 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6T89U-SHMO (exp. 2027-06-30)
 

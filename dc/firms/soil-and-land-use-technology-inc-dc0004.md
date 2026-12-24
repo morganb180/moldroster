@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/soil-and-land-use-technology-inc-dc00
 * Mold assessment, Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (808) 639-9238
-* Email: abandaranayake@salutinc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0004 (goes to Soil And Land Use Technology, INC and up to 2 other nearby licensed pros)
 

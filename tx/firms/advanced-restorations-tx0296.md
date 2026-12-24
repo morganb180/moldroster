@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/advanced-restorations-tx0296/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Euless, TX (Tarrant County)
 * Address: 1630 W Euless Blvd, Euless, TX
-* Phone: (817) 267-5555
-* Website: http://www.servicemasterrestore.com/servicemaster-advanced-restorations
 * Google rating: 4.6 from 85 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1288 (exp. 2027-03-14)
 

@@ -64,7 +64,6 @@ Licensed firm
 
 715 Waterbury Hill Rd, Lagrangeville, NY  
 
-🌐 [independentinspect.com](http://www.independentinspect.com/)  
 Google rating 3.9 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -116,7 +115,6 @@ Licensed firm
 
 3 Neptune Rd, Suite A29, Poughkeepsie, NY  
 
-🌐 [airenv.com](http://www.airenv.com/)  
 Google rating 4.7 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -169,7 +167,6 @@ Licensed firm
 
 3 Neptune Rd, Suite A-18e, Poughkeepsie, NY  
 
-🌐 [paradigmenv.com](http://www.paradigmenv.com/)  
 Google rating 4.9 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -185,7 +182,6 @@ Licensed firm
 
 3 Neptune Rd N13, Poughkeepsie, NY  
 
-🌐 [verifyhomeinspection-ny.com](https://www.verifyhomeinspection-ny.com/)  
 Google rating 5.0 (136 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -201,7 +197,6 @@ Licensed firm
 
 2522 S Rd #1032, Poughkeepsie, NY  
 
-🌐 [worthexpro.com](http://worthexpro.com/)  
 Google rating 5.0 (201 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -265,7 +260,6 @@ Licensed firm
 
 1376 Route 9, Wappingers Falls, NY  
 
-🌐 [qualityenv.com](http://www.qualityenv.com/)  
 Google rating 4.9 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -297,7 +291,6 @@ Licensed firm
 
 1348 Route 52, Fishkill, NY  
 
-🌐 [nurziaconstruction.com](http://www.nurziaconstruction.com/)  
 Google rating 4.5 (52 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -313,7 +306,6 @@ Licensed firm
 
 164 Old Route 9, Fishkill, NY  
 
-🌐 [peakconstruction.biz](https://www.peakconstruction.biz/)  
 Google rating 4.5 (118 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -329,7 +321,6 @@ Licensed firm
 
 5 Madonna Dr, LaGrangeville, NY  
 
-🌐 [rdmmove.com](http://www.rdmmove.com/)  
 Google rating 4.9 (99 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -345,7 +336,6 @@ Licensed firm
 
 65 S Ave, Pleasant Valley, NY  
 
-🌐 [chefalocontracting.com](http://chefalocontracting.com/)  
 Google rating 4.6 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -373,7 +363,6 @@ Licensed firm
 
 95 N Clinton St, Poughkeepsie, NY  
 
-🌐 [efgrestoration.com](https://efgrestoration.com/)  
 Google rating 4.9 (156 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -389,7 +378,6 @@ Licensed firm
 
 67 Page Park Dr, Poughkeepsie, NY  
 
-🌐 [firstcallny.com](https://www.firstcallny.com/)  
 Google rating 4.9 (253 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -417,7 +405,6 @@ Licensed firm
 
 188 Cottage St Suite 1, Poughkeepsie, NY  
 
-🌐 [midhudsonvalley.pauldavis.com](http://midhudsonvalley.pauldavis.com/)  
 Google rating 4.8 (23 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

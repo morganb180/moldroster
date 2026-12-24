@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/k-rupasinghe-dc0088/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 326-3271
-* Email: krupasingheiei@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0088 (goes to K. Rupasinghe and up to 2 other nearby licensed pros)
 

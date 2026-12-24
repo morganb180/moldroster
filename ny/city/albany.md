@@ -40,7 +40,6 @@ Licensed firm
 
 438 New Karner Rd Alpine Env., Albany, NY  
 
-🌐 [alpineenv.com](http://www.alpineenv.com/)  
 Google rating 4.4 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -56,7 +55,6 @@ Licensed firm
 
 828 Washington Ave, Albany, NY  
 
-🌐 [ambient-env.com](http://www.ambient-env.com/)  
 Google rating 4.3 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -72,7 +70,6 @@ Licensed firm
 
 3 Winners Cir, Albany, NY  
 
-🌐 [chasolutions.com](http://www.chasolutions.com/)  
 Google rating 4.8 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +85,6 @@ Licensed firm
 
 110 Wolf Rd, Albany, NY  
 
-🌐 [acehomeny.com](https://acehomeny.com/)  
 Google rating 4.9 (883 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -116,7 +112,6 @@ Licensed firm
 
 799 Park Ave, Albany, NY  
 
-🌐 [efexenviro.com](https://www.efexenviro.com/index.php?route=list&menu_type_name=contact&menu_id=197)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6SIC9-SHMO (exp. 2028-01-31)  
@@ -168,7 +163,6 @@ Licensed firm
 
 45 Parkwood St, Albany, NY  
 
-🌐 [shieldguardinspections.com](http://www.shieldguardinspections.com/)  
 Google rating 5.0 (268 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -234,7 +228,6 @@ Licensed firm
 
 1971 Western Ave #318, Albany, NY  
 
-🌐 [almaenv.com](https://almaenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-9YNU7-SHMO (exp. 2028-09-30)  
@@ -249,7 +242,6 @@ Licensed firm
 
 8 Cramond St, Albany, NY  
 
-🌐 [avizassuperclean.com](https://www.avizassuperclean.com/)  
 Google rating 4.6 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -265,7 +257,6 @@ Licensed firm
 
 20 Regent St, Albany, NY  
 
-🌐 [boldmoldeliminators.com](http://www.boldmoldeliminators.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -281,7 +272,6 @@ Licensed firm
 
 6 Simmons Ln, Albany, NY  
 
-🌐 [ccunlimitedinc.com](https://ccunlimitedinc.com/contact/)  
 Google rating 4.5 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -309,7 +299,6 @@ Licensed firm
 
 8D Petra Ln, Albany, NY  
 
-🌐 [oriondes.com](https://www.oriondes.com/)  
 Google rating 4.8 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -325,7 +314,6 @@ Licensed firm
 
 65 Mcalpin St, Albany, NY  
 
-🌐 [qualitymoldremediation.com](https://qualitymoldremediation.com/)  
 Google rating 5.0 (88 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -341,7 +329,6 @@ Licensed firm
 
 2 Caroline St, Albany, NY  
 
-🌐 [prcapreg.com](https://prcapreg.com/)  
 Google rating 5.0 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

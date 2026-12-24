@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/scott-hart-inc-tx0250/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Sugar Land, TX (Fort Bend County)
 * Address: 740 Industrial Blvd, Sugar Land, TX
-* Phone: (281) 313-1338
 * Mold Remediation Company #RCO1059 (exp. 2027-03-03)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0250

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rtk-environmental-group-llc-ny1048/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Stamford, CT (Western Connecticut County)
 * Address: 29 Bank St, Stamford, CT
-* Phone: (800) 392-6468
-* Email: welcome@rtkenvironmental.com
-* Website: http://www.rtkenvironmental.com/
 * Google rating: 5.0 from 257 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6I4XV-SHMO (exp. 2028-01-31)
 

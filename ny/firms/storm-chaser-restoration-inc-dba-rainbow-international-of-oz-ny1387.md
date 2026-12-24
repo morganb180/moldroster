@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/storm-chaser-restoration-inc-dba-rain
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ozone Park, NY (Queens County)
 * Address: 106-08 101st Ave, Ozone Park, NY
-* Phone: (929) 335-5300
-* Website: https://rainbowrestores.com/ozone-park?cid=LSTL_RBW000202
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LDX3-SHMO (exp. 2027-11-30)
 

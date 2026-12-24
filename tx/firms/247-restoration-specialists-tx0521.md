@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/247-restoration-specialists-tx0521/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1626 Oak Tree Dr Suite A, Houston, TX
-* Phone: (281) 262-9500
-* Website: https://247restorationspecialists.com/
 * Google rating: 4.9 from 44 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1693 (exp. 2027-05-12)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-d-close-enterprises-inc-dba-service
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Syracuse, NY (Onondaga County)
 * Address: 7447 Thompson Rd, North Syracuse, NY
-* Phone: (315) 458-3355
-* Website: https://www.servicemasterrestore.com/servicemaster-recovery-by-close-syracuse/
 * Google rating: 4.7 from 210 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I9CQ-SHMO (exp. 2028-01-31)
 

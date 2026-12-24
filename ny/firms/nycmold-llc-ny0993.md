@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nycmold-llc-ny0993/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Roslyn Heights, NY (Nassau County)
 * Address: 66 Mineola Ave #458, Roslyn Heights, NY
-* Phone: (917) 686-2250
 * Mold Remediation Contractor License (SH126) #26-67H4S-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #26-6SGHF-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kraus-maintenance-inc-ny0955/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 33-01 Vernon Blvd, Long Island City, NY
-* Phone: (718) 274-5000
-* Email: info@krausinc.com
-* Website: http://www.krausinc.com/
 * Google rating: 3.3 from 57 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6LLAZ-SHMO (exp. 2027-12-31)
 

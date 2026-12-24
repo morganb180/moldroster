@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/belfor-long-island-llc-ny0070/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 60 Raynor Ave, Ronkonkoma, NY
-* Phone: (631) 964-8900
-* Website: https://www.belfor.com/us/en/belfor-long-island/
 * Google rating: 4.7 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-64BBG-SHMO (exp. 2026-12-31)
 

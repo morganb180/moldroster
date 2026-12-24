@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/atko-construction-corp-ny0184/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 550 E 21 St Apt 2G, Brooklyn, NY
-* Phone: (917) 873-2243
 * Mold Remediation Contractor License (SH126) #25-6UNP9-SHMO (exp. 2027-08-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/dynamic-gc-corp-dba-servpro-of-south-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 191 Willow Ave, Bronx, NY
-* Phone: (347) 590-9902
-* Website: https://www.servpro.com/locations/ny/servpro-of-south-bronx
 * Google rating: 4.9 from 101 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TKME-SHMO (exp. 2027-04-30)
 * Mold Remediation Contractor License (SH126) #24-6TK87-SHMO (exp. 2026-12-31)

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/unitech-services-group-inc-ny1414/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bay Shore, NY (Suffolk County)
 * Address: 241 N Fehr Way Suite 4, Bay Shore, NY
-* Phone: (631) 242-7215
-* Email: info@unitechservicesgroup.com
-* Website: https://www.unitechservicesgroup.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVP-SHMO (exp. 2028-03-31)
 

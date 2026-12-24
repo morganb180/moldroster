@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/fibertech-environmental-services-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lancaster, NY (Erie County)
 * Address: 149 Gunnville Rd, Lancaster, NY
-* Phone: (716) 876-4080
-* Website: http://www.fibertechenv.com/
 * Google rating: 2.6 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65JO7-SHMO (exp. 2027-04-30)
 

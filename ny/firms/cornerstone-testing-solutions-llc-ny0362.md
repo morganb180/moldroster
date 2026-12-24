@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cornerstone-testing-solutions-llc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jackson Heights, NY (Queens County)
 * Address: 82-11 37th Ave Suite Ll19, Jackson Heights, NY
-* Phone: (929) 500-9310
-* Email: contracts@cstonetests.com
-* Website: https://www.cstonetests.com/
 * Mold Assessment Contractor License (SH125) #26-667KP-SHMO (exp. 2028-05-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

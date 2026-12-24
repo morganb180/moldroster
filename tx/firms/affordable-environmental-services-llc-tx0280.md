@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/affordable-environmental-services-llc
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Garland, TX (Dallas County)
 * Address: 3821 Dividend Dr, Garland, TX
-* Phone: (469) 338-7229
-* Website: http://www.aescompanies.com/
 * Google rating: 4.9 from 32 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1245 (exp. 2028-01-14)
 

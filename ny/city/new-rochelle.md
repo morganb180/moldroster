@@ -65,7 +65,6 @@ Licensed firm
 
 51 Highland Ave, New Rochelle, NY  
 
-🌐 [procyonrestoration.net](https://procyonrestoration.net/)  
 Google rating 4.6 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -96,7 +95,6 @@ Licensed firm
 
 41 Columbus Ave, New Rochelle, NY  
 
-🌐 [servicemasterwhiteplains.com](http://www.servicemasterwhiteplains.com/)  
 Google rating 5.0 (28 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -112,7 +110,6 @@ Licensed firm
 
 34 First St, New Rochelle, NY  
 
-🌐 [westfairrestoration.com](http://www.westfairrestoration.com/)  
 Google rating 5.0 (96 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -128,7 +125,6 @@ Licensed firm
 
 20 Burling Ln Floor 4 Office 3, New Rochelle, NY  
 
-🌐 [ifloodedrestoration.com](https://ifloodedrestoration.com/locations/ny/water-damage-restoration-westchester/)  
 Google rating 5.0 (35 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

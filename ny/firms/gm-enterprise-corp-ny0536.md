@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/gm-enterprise-corp-ny0536/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wallington, NJ (Bergen County)
 * Address: 33 Curie Ave, Wallington, NJ
-* Phone: (973) 343-5799
-* Email: gmoffice@gmenterprisecorp.com
-* Website: https://gmenterprisecorp.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AZDZ-SHMO (exp. 2028-07-31)
 

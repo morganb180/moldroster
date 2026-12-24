@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/classic-environmental-inc-ny0349/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Latham, NY (Albany County)
 * Address: 112 Wade Rd, Latham, NY
-* Phone: (518) 857-7696
-* Website: https://www.classicenvironmental.com/contact
 * Mold Remediation Contractor License (SH126) #25-6SDEE-SHMO (exp. 2028-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

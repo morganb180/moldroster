@@ -57,7 +57,6 @@ Licensed firm
 
 46 Northern Dr, Troy, NY  
 
-🌐 [maxwellhomeinspections.com](https://www.maxwellhomeinspections.com/contact-home-inspector)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +87,6 @@ Licensed firm
 
 30 Brunswick Rd, Troy, NY  
 
-🌐 [earthsafellc.com](https://www.earthsafellc.com/)  
 Google rating 4.2 (33 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

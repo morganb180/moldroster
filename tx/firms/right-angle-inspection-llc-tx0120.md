@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/right-angle-inspection-llc-tx0120/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Canyon Lake, TX (Comal County)
 * Address: 793 Eastview Dr, Canyon Lake, TX
-* Phone: (830) 387-8115
-* Email: rightangleinspectionllc@gmail.com
-* Website: https://rightangleinspectionllc.com/contact-us/
 * Mold Assessment Company #ACO1231 (exp. 2027-05-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

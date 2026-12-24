@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/indoor-remediation-services-llc-ny062
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 719 E 135 St, Bronx, NY
-* Phone: (954) 204-9613
-* Email: info@indoorremediation.com
-* Website: https://indoorremediation.com/contact/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63U9U-SHMO (exp. 2028-10-31)
 

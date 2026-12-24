@@ -45,7 +45,6 @@ Licensed firm
 
 4923 Franklin Ave, Waco, TX  
 
-🌐 [brazosenvironmental.com](https://brazosenvironmental.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0185 (exp. 2028-03-30)  
@@ -72,7 +71,6 @@ Licensed firm
 
 6175 N State Hwy 6, Waco, TX  
 
-🌐 [lprpros.com](https://www.lprpros.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +86,6 @@ Licensed firm
 
 6906 Old McGregor Rd, Waco, TX  
 
-🌐 [specialtyrestorationoftexas.com](http://www.specialtyrestorationoftexas.com/)  
 Google rating 4.3 (46 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

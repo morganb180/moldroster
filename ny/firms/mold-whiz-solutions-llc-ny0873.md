@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-whiz-solutions-llc-ny0873/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 375 86th St Apt 19, Brooklyn, NY
-* Phone: (347) 884-2742
-* Email: moldwhiz@gmail.com
-* Website: https://www.moldwhiz.com/
 * Google rating: 5.0 from 23 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65AHT-SHMO (exp. 2027-05-31)
 

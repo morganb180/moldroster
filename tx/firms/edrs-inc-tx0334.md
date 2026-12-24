@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/edrs-inc-tx0334/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Denton County)
 * Address: 4912 Dozier Rd, Carrollton, TX
-* Phone: (972) 492-3417
-* Email: joboers@earthlink.net
-* Website: http://www.edrs-inc.com/
 * Google rating: 4.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1385 (exp. 2027-05-07)
 

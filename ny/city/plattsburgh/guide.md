@@ -44,7 +44,6 @@ Licensed firm
 
 13 Latour Ave, Suite 204, Plattsburgh, NY  
 
-🌐 [kas-consulting.com](https://www.kas-consulting.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -60,7 +59,6 @@ Licensed firm
 
 1080 Military Turnpike, Plattsburgh, NY  
 
-🌐 [mp-env.net](http://www.mp-env.net/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -88,7 +86,6 @@ Licensed firm
 
 4424 Route 22, Plattsburgh, NY  
 
-🌐 [pmlearyrestoration.com](https://pmlearyrestoration.com/)  
 Google rating 4.3 (31 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

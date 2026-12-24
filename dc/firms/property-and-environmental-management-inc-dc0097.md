@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/property-and-environmental-management
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 526-0773
-* Email: shehanpem@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0097 (goes to Property and Environmental Management Inc and up to 2 other nearby licensed pros)
 

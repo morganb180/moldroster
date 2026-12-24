@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/g-star-enterprises-inc-ny0596/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 140 58th St, Building B Suite 6C, Brooklyn, NY
-* Phone: (718) 327-0919
-* Website: https://www.gstarenterprises.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZZK3-SHMO (exp. 2028-02-29)
 

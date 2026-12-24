@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/international-property-developments-l
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Port Neches, TX (Jefferson County)
 * Address: 346 Twin City Hwy, Port Neches, TX
-* Phone: (409) 729-3929
 * Mold Remediation Company #RCO1628 (exp. 2028-04-28)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0467

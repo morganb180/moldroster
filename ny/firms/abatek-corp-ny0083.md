@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/abatek-corp-ny0083/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Middle Village, NY (Queens County)
 * Address: 63-32 78th St, Middle Village, NY
-* Phone: (718) 326-4757
-* Email: abatekcorp@yahoo.com
-* Website: https://abateknewyork.com/
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6I8N8-SHMO (exp. 2027-05-31)
 

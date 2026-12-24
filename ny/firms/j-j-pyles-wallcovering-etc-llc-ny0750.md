@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/j-j-pyles-wallcovering-etc-llc-ny0750
 * Licensed by NYS DOL (New York State Department of Labor)
 * Newfoundland, NJ (Passaic County)
 * Address: 46 Sugar Maple Ave, Newfoundland, NJ
-* Phone: (301) 801-4130
 * Mold Assessment Contractor License (SH125) #25-67ULR-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-6HHB6-SHMO (exp. 2027-10-31)
 

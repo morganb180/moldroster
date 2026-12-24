@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cpr-restoration-consultant-llc-dba-pu
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lynbrook, NY (Nassau County)
 * Address: 303 Merrick Rd, Lynbrook, NY
-* Phone: (516) 200-1416
-* Email: nadinecudjoe@puroclean.com
-* Website: https://www.puroclean.com/baldwin-ny/
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67DA5-SHMO (exp. 2027-10-31)
 

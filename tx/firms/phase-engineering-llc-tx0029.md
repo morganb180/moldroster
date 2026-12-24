@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/phase-engineering-llc-tx0029/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 5524 Cornish St, Houston, TX
-* Phone: (713) 476-9844
-* Website: http://www.phaseengineering.com/
 * Google rating: 4.7 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0192 (exp. 2027-04-07)
 

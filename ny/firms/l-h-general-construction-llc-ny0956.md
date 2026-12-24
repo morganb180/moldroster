@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/l-h-general-construction-llc-ny0956/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 812 N Broadway, Yonkers, NY
-* Phone: (646) 578-9151
-* Email: albert@lhgeneralconstruction.com
-* Website: http://www.lhgeneralconstruction.com/
 * Google rating: 5.0 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66G4Z-SHMO (exp. 2028-03-31)
 

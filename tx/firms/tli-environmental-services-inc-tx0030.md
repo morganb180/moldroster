@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/tli-environmental-services-inc-tx0030
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Kempner, TX (Lampasas County)
 * Address: PO Box 482, Kempner, TX
-* Phone: (512) 932-2405
-* Email: tli@tlienv.com
-* Website: http://www.tlienv.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0194 (exp. 2027-04-20)
 * Mold Remediation Company #RCO0216 (exp. 2028-02-03)

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/acs-environmental-services-inc-ny0210
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2081 Homecrest Ave, Suite 2B, Brooklyn, NY
-* Phone: (718) 339-1984
 * Mold Assessment Contractor License (SH125) #25-6LEG1-SHMO (exp. 2027-10-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0210

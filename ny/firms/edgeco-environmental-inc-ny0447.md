@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/edgeco-environmental-inc-ny0447/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cohoes, NY (Albany County)
 * Address: 136 Columbia St, Cohoes, NY
-* Phone: (518) 235-5687
-* Website: http://edgecoenvironmental.com/
 * Google rating: 3.4 from 21 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IK4T-SHMO (exp. 2027-12-31)
 

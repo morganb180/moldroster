@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/cleannyc-lead-and-mold-solutions-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 841 Knickerbocker Ave, Brooklyn, NY
-* Phone: (212) 381-6001
-* Email: info@cleannyclmd.com
-* Website: https://www.cleannyclmd.com/
 * Google rating: 5.0 from 147 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ACF3-SHMO (exp. 2028-07-31)
 

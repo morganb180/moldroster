@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stv-incorporated-ny1434/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 350 5th Ave 10th Floor, New York, NY
-* Phone: (212) 777-4400
-* Website: http://www.stvinc.com/
 * Google rating: 4.5 from 28 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63NEU-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/beam-enterprises-inc-ny0194/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Chester, NY (Orange County)
 * Address: 3 Contorino Way Bldg 2, Chester, NY
-* Phone: (914) 617-7699
-* Website: https://www.beamenterprisesinc.com/about-2
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65RZ8-SHMO (exp. 2027-03-31)
 

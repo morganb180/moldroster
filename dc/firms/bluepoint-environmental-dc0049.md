@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/bluepoint-environmental-dc0049/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (315) 299-2467
-* Email: matthew@bluepointenvironmental.com
-* Website: https://www.bluepointenvironmental.com/contact
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

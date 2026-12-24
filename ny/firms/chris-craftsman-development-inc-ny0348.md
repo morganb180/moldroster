@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/chris-craftsman-development-inc-ny034
 * Licensed by NYS DOL (New York State Department of Labor)
 * Waccabuc, NY (Westchester County)
 * Address: 223 N Salem Rd, Waccabuc, NY
-* Phone: (914) 636-5950
-* Email: chris@chriscraftsman.com
-* Website: http://www.chriscraftsman.com/
 * Google rating: 4.9 from 81 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-653TZ-SHMO (exp. 2027-06-30)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/prime-mold-removal-inc-ny1158/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 2461 E 3rd St, Brooklyn, NY
-* Phone: (929) 732-4244
-* Website: https://www.primemoldremovalbrooklyn.com/
 * Google rating: 4.9 from 107 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZRKI-SHMO (exp. 2028-02-29)
 * Mold Remediation Contractor License (SH126) #26-6ZRKX-SHMO (exp. 2028-02-29)

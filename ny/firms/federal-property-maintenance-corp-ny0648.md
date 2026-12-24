@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/federal-property-maintenance-corp-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Harrison, NY (Westchester County)
 * Address: 40 Crystal St, Harrison, NY
-* Phone: (914) 490-4416
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJJT-SHMO (exp. 2027-11-30)
 

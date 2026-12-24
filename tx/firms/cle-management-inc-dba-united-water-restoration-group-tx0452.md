@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/cle-management-inc-dba-united-water-r
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 1008 W Harris Rd Suite 100, Arlington, TX
-* Phone: (817) 489-9500
 * Google rating: 5.0 from 114 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1603 (exp. 2027-11-14)
 

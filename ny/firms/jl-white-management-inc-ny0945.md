@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/jl-white-management-inc-ny0945/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Scarsdale, NY (Westchester County)
 * Address: 119 Montgomery Ave, Scarsdale, NY
-* Phone: (914) 874-5424
-* Email: lauren@whitemgmt.com
-* Website: http://whitemgmt.com/
 * Google rating: 3.5 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65O7A-SHMO (exp. 2027-04-30)
 

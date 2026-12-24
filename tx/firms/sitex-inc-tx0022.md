@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/sitex-inc-tx0022/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 11707 S Sam Houston Pkwy W Suite A, Houston, TX
-* Phone: (713) 782-4411
-* Website: https://sitexsolutions.com/
 * Mold Assessment Company #ACO0164 (exp. 2028-03-10)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

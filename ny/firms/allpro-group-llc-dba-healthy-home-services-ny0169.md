@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/allpro-group-llc-dba-healthy-home-ser
 * Licensed by NYS DOL (New York State Department of Labor)
 * Inwood, NY (Nassau County)
 * Address: 163 Davis Ave, Inwood, NY
-* Phone: (516) 206-1600
-* Website: https://healthyhomeservicesny.com/
 * Google rating: 5.0 from 44 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-644CR-SHMO (exp. 2027-02-28)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stanley-steemer-intl-inc-ny1433/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Port Chester, NY (Westchester County)
 * Address: 320 Boston Post Rd, Port Chester, NY
-* Phone: (914) 229-1053
-* Website: https://www.stanleysteemer.com/locations/NY/Yonkers/604
 * Google rating: 4.8 from 2804 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66TYG-SHMO (exp. 2028-04-30)
 

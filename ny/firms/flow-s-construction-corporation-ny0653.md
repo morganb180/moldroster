@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/flow-s-construction-corporation-ny065
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 17 Dulancey Ct, Staten Island, NY
-* Phone: (718) 675-6445
 * Mold Remediation Contractor License (SH126) #25-67NRT-SHMO (exp. 2027-10-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0653

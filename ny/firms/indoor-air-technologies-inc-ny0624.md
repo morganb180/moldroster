@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/indoor-air-technologies-inc-ny0624/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Victor, NY (Ontario County)
 * Address: 61 School St Suite B, Victor, NY
-* Phone: (585) 924-2010
-* Website: http://www.indoorairtechnologies.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-61E4Z-SHMO (exp. 2027-09-30)
 

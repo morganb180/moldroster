@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/orion-demolition-environmental-servic
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 8D Petra Ln, Albany, NY
-* Phone: (518) 250-5658
-* Website: https://www.oriondes.com/
 * Google rating: 4.8 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AAIS-SHMO (exp. 2028-07-31)
 

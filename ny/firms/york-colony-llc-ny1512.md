@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/york-colony-llc-ny1512/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ballston Lake, NY (Saratoga County)
 * Address: 22 Charlyle Ct, Ballston Lake, NY
-* Phone: (802) 272-0591
 * Mold Assessment Contractor License (SH125) #25-65UDX-SHMO (exp. 2027-05-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1512

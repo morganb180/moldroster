@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/primera-professional-services-group-l
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 835 E Lamar Blvd Suite 274, Arlington, TX
-* Phone: (682) 227-8585
-* Website: http://primerapsg.com
 * Mold Assessment Company #ACO0201 (exp. 2028-08-13)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

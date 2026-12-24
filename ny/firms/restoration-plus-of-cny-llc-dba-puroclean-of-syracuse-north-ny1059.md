@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/restoration-plus-of-cny-llc-dba-puroc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Liverpool, NY (Onondaga County)
 * Address: 250 Commerce Blvd, Liverpool, NY
-* Phone: (315) 715-7412
-* Email: psnny@puroclean.com
-* Website: https://www.puroclean.com/liverpool-ny-puroclean-syracuse-north
 * Google rating: 4.9 from 78 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6tqkm-shmo (exp. 2027-01-31)
 

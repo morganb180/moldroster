@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/pro-spec-home-inspection-inc-ny1160/
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Seneca, NY (Erie County)
 * Address: 34 Meadowdale Ln, West Seneca, NY
-* Phone: (716) 868-5712
-* Website: https://prospechomeinspection.com/
 * Google rating: 5.0 from 86 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ACXA-SHMO (exp. 2028-07-31)
 

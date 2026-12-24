@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/alpha-labs-llc-ny0170/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 14-26 28th Ave, Astoria, NY
-* Phone: (718) 482-7525
 * Google rating: 5.0 from 8 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IPD3-SHMO (exp. 2028-01-31)
 

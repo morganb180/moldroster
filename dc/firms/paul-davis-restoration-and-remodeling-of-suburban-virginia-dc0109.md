@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/paul-davis-restoration-and-remodeling
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 335-2424
-* Email: chad.leahy@pauldavis.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0109 (goes to Paul Davis Restoration and Remodeling of Suburban Virginia and up to 2 other nearby licensed pros)
 

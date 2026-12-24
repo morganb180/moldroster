@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/cavalry-construction-company-llc-tx03
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 3690 Highpoint, San Antonio, TX
-* Phone: (210) 821-1777
 * Mold Remediation Company #RCO1483 (exp. 2027-10-13)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0383 (goes to Cavalry Construction Company, LLC and up to 2 other nearby licensed pros)

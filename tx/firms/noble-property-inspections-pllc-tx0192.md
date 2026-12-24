@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/noble-property-inspections-pllc-tx019
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Missouri City, TX (Fort Bend County)
 * Address: 3107 Meadowcreek Dr, Missouri City, TX
-* Phone: (832) 551-1397
-* Website: http://www.noble1inspection.com/
 * Google rating: 5.0 from 8 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1314 (exp. 2028-04-20)
 

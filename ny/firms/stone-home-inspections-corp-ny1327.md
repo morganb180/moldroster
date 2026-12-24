@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/stone-home-inspections-corp-ny1327/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yorktown Heights, NY (Westchester County)
 * Address: 2020 Maple Hill St Unit 373, Yorktown Heights, NY
-* Phone: (914) 642-5277
-* Email: stonehomeinspections1@gmail.com
-* Website: https://sites.google.com/view/stonehomeinspections/home
 * Google rating: 5.0 from 1269 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64TZR-SHMO (exp. 2027-01-31)
 

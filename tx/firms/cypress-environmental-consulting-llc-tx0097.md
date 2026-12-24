@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/cypress-environmental-consulting-llc-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 10605 Grant Rd Suite 106, Houston, TX
-* Phone: (281) 640-4475
-* Website: https://cypressec.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1181 (exp. 2026-12-21)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/maypole-environmental-inspections-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 299 Broadway Suite 1320, New York, NY
-* Phone: (646) 713-0347
-* Email: hello@maypoleinspections.com
-* Website: http://www.maypoleinspections.com/
 * Google rating: 4.2 from 20 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZULR-SHMO (exp. 2028-04-30)
 

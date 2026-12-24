@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/mcdelejams-technical-services-llc-dc0
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (202) 413-7488
-* Email: mcdelejams@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0071 (goes to McDelejams Technical Services, LLC and up to 2 other nearby licensed pros)
 

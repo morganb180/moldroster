@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/rightway-restoration-llc-ny1424/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 83 19th St, Brooklyn, NY
-* Phone: (917) 331-4057
-* Website: https://rightwayrestoration.net/
 * Mold Remediation Contractor License (SH126) #25-65I6Z-SHMO (exp. 2027-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

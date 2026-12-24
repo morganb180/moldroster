@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gp-rochester-inc-dba-paul-davis-resto
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 1075 Buffalo Rd Suite 100, Rochester, NY
-* Phone: (585) 749-5634
-* Website: https://greater-rochester.pauldavis.com/
 * Google rating: 4.9 from 482 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TKJ7-SHMO (exp. 2027-12-31)
 

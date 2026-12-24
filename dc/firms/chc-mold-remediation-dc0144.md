@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/chc-mold-remediation-dc0144/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 367-7644
-* Email: CHCremediation@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0144 (goes to CHC MOLD REMEDIATION and up to 2 other nearby licensed pros)
 

@@ -64,7 +64,6 @@ Licensed firm
 
 106-08 101st Ave, Ozone Park, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/ozone-park?cid=LSTL_RBW000202)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

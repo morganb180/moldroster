@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/gold-eagle-services-tx0609/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 4208 Wyldwood Rd, Austin, TX
-* Phone: (512) 489-4653
-* Email: service@goldeagleservices.com
-* Website: https://goldeagleservices.com/
 * Google rating: 4.8 from 439 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1783 (exp. 2028-04-06)
 

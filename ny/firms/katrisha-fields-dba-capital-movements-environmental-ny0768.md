@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/katrisha-fields-dba-capital-movements
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 3 Cuthbert St, Schenectady, NY
-* Phone: (518) 917-2245
 * Mold Remediation Contractor License (SH126) #25-64JTJ-SHMO (exp. 2027-01-31)
 * Mold Assessment Contractor License (SH125) #25-64JTE-SHMO (exp. 2027-01-31)
 

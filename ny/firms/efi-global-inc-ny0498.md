@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/efi-global-inc-ny0498/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Secaucus, NJ (Essex County)
 * Address: 701 Penhorn Ave Suite 4, Secaucus, NJ
-* Phone: (732) 629-7930
-* Email: marketing@efiglobal.com
-* Website: http://www.efiglobal.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z6RR-SHMO (exp. 2028-04-30)
 

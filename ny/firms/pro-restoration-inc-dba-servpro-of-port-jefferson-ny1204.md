@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/pro-restoration-inc-dba-servpro-of-po
 * Licensed by NYS DOL (New York State Department of Labor)
 * Coram, NY (Suffolk County)
 * Address: 501 Middle Country Rd, Coram, NY
-* Phone: (631) 476-5300
-* Website: https://www.servpro.com/locations/ny/servpro-of-port-jefferson
 * Google rating: 4.9 from 225 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZIYI-SHMO (exp. 2028-03-31)
 

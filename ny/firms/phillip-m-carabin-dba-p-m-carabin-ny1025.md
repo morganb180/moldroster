@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/phillip-m-carabin-dba-p-m-carabin-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hartford, NY (Oneida County)
 * Address: 42 Wadsworth Rd, New Hartford, NY
-* Phone: (315) 534-1277
 * Mold Assessment Contractor License (SH125) #26-6Z8Y3-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-6Z8YX-SHMO (exp. 2028-03-31)
 

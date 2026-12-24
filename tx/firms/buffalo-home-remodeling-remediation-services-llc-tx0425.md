@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/buffalo-home-remodeling-remediation-s
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 9809 Harwin Dr Suite J, Houston, TX
-* Phone: (832) 329-6041
-* Website: https://buffalohomeremodelingtx.com/
 * Google rating: 4.8 from 246 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1563 (exp. 2027-03-01)
 

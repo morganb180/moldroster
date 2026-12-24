@@ -26,7 +26,6 @@ Licensed firm
 
 6309 Indiana Ave Suite D, Lubbock, TX  
 
-🌐 [etechenv.com](http://etechenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1149 (exp. 2027-01-14)  
@@ -41,7 +40,6 @@ Licensed firm
 
 5121 69th St Suite B 711, Lubbock, TX  
 
-🌐 [edeneq.com](http://www.edeneq.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -57,7 +55,6 @@ Licensed firm
 
 1205 E 46th St, Lubbock, TX  
 
-🌐 [kingcompanies.net](http://kingcompanies.net/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -241,7 +238,6 @@ Licensed firm
 
 7717 Milwaukee Ave Unit E 246, Lubbock, TX  
 
-🌐 [goldstandardres.com](https://www.goldstandardres.com/)  
 Google rating 4.9 (18 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -257,7 +253,6 @@ Licensed firm
 
 610 County Rd 7700, Lubbock, TX  
 
-🌐 [lubbocksteamer.com](https://www.lubbocksteamer.com/)  
 Google rating 4.6 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

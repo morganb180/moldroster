@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/andate-construction-corporation-ny017
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saint James, NY (Suffolk County)
 * Address: 932 Middle Country Rd, Saint James, NY
-* Phone: (631) 656-9493
-* Email: andateconstruction@outlook.com
-* Website: https://andateconstruction.com/
 * Google rating: 4.8 from 112 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64IJH-SHMO (exp. 2027-02-28)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/vista-construction-environmental-grou
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 60 E 106th St 1F, New York, NY
-* Phone: (718) 219-9929
 * Mold Assessment Contractor License (SH125) #26-6U1QA-SHMO (exp. 2028-02-29)
 * Mold Remediation Contractor License (SH126) #26-6T8GE-SHMO (exp. 2028-02-29)
 

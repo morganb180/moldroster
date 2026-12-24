@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-maintenance-contractors
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mount Kisco, NY (Westchester County)
 * Address: 333 Lexington Ave, Mount Kisco, NY
-* Phone: (914) 232-7355
-* Website: http://enviromain.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IZI5-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6IZL9-SHMO (exp. 2027-12-31)

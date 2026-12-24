@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/reality-home-inspections-llc-dba-a-te
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monroe, NY (Orange County)
 * Address: 76 Bonney Ct, Monroe, NY
-* Phone: (914) 610-8224
 * Mold Assessment Contractor License (SH125) #24-63T4K-SHMO (exp. 2026-11-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY1054

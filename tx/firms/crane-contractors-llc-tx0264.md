@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/crane-contractors-llc-tx0264/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Hutto, TX (Williamson County)
 * Address: 101 Tradesmen Dr, Hutto, TX
-* Phone: (512) 733-0600
-* Website: https://contractorsinc.com/
 * Google rating: 4.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1158 (exp. 2026-11-14)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/propel-home-services-tx0404/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 1500 Northpark Dr Suite 126, Fort Worth, TX
-* Phone: (713) 201-8511
 * Mold Remediation Company #RCO1529 (exp. 2028-06-27)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0404

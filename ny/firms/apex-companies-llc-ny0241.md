@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/apex-companies-llc-ny0241/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rockville, MD (Montgomery County)
 * Address: 2101 Gaither Rd, Suite 500, Rockville, MD
-* Phone: (301) 417-0200
-* Email: info@apexcos.com
-* Website: https://apexcos.com/
 * Google rating: 3.5 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZUEC-SHMO (exp. 2028-03-31)
 

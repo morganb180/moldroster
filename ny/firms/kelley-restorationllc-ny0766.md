@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/kelley-restorationllc-ny0766/
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Cape May, NJ
 * Address: 610 Atlantic Ave, North Cape May, NJ
-* Phone: (718) 400-8991
 * Mold Assessment Contractor License (SH125) #26-69LR4-SHMO (exp. 2028-07-31)
 * Mold Remediation Contractor License (SH126) #26-69LRH-SHMO (exp. 2028-07-31)
 

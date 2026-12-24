@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/texas-general-contractors-inc-tx0258/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 4601 S Wayside Dr, Houston, TX
-* Phone: (713) 640-2025
-* Email: tgc@texasgeneral.com
-* Website: https://www.texasgeneral.com/
 * Google rating: 4.9 from 50 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1115 (exp. 2027-06-03)
 

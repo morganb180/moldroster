@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/b-n-k-restoration-co-inc-ny0061/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Clifton, NJ (Passaic County)
 * Address: 223 Randolph Ave, Clifton, NJ
-* Phone: (973) 478-4681
-* Email: bnkrestoration@yahoo.com
-* Website: https://www.njsda.gov/SDA_Business/vendor/info?vendorCode=22267420000
 * Mold Remediation Contractor License (SH126) #25-6UPW3-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

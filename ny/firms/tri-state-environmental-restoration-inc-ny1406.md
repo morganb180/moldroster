@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/tri-state-environmental-restoration-i
 * Licensed by NYS DOL (New York State Department of Labor)
 * Corona, NY (Queens County)
 * Address: 110-15 Northern Blvd, Corona, NY
-* Phone: (347) 322-6409
-* Website: https://www.tristateenvironmentalinc.net/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJ1P-SHMO (exp. 2027-10-31)
 

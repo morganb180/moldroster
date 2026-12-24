@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/dtk-construction-corp-ny0371/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Park Ridge, NJ (Bergen County)
 * Address: 6 Frederick Ct, Park Ridge, NJ
-* Phone: (646) 982-4346
-* Website: https://www.dtk-construction-corp.com/
 * Mold Remediation Contractor License (SH126) #26-6ZTFC-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/brav-industries-llc-dba-servicemaster
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monsey, NY (Rockland County)
 * Address: 382 Route 59, Suite 280, Monsey, NY
-* Phone: (845) 517-5644
-* Website: http://servicemasterbyqr.com/
 * Google rating: 4.7 from 46 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LI8Z-SHMO (exp. 2027-12-31)
 

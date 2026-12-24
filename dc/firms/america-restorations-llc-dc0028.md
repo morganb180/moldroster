@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/america-restorations-llc-dc0028/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 412-2578
-* Email: wilson.germain@americarestorations.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0028 (goes to America Restorations , LLC and up to 2 other nearby licensed pros)
 

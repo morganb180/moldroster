@@ -41,7 +41,6 @@ Licensed firm
 
 1970 Walton Ave Apt 4A, Bronx, NY  
 
-🌐 [aplimitless.com](http://aplimitless.com/)  
 Google rating 5.0 (39 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +68,6 @@ Licensed firm
 
 740 E 243rd St Apt 2F, Bronx, NY  
 
-🌐 [asapenv.com](https://asapenv.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -161,7 +159,6 @@ Licensed firm
 
 191 Willow Ave, Bronx, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-south-bronx)  
 Google rating 4.9 (101 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -190,7 +187,6 @@ Licensed firm
 
 2800 Webster Ave, Bronx, NY  
 
-🌐 [jesllc.com](https://jesllc.com/)  
 Google rating 3.3 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -256,7 +252,6 @@ Licensed firm
 
 111 E 210th St, Bronx, NY
 
-🌐 [montefiore.org](http://www.montefiore.org/)  
 Google rating 3.0 (762 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -285,7 +280,6 @@ Licensed firm
 
 3092 Hull Ave Suite 1, Bronx, NY  
 
-🌐 [pesenviro.org](http://pesenviro.org/index.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6Z8EU-SHMO (exp. 2028-03-31)  
@@ -325,7 +319,6 @@ Licensed firm
 
 2049 Bartow Ave Suite 24, Bronx, NY  
 
-🌐 [riverbaycorp.com](http://www.riverbaycorp.com/)  
 Google rating 3.4 (105 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -368,7 +361,6 @@ Licensed firm
 
 1029 E 218 St, Bronx, NY  
 
-🌐 [sevnecenvironmental.com](http://www.sevnecenvironmental.com/)  
 Google rating 5.0 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -425,7 +417,6 @@ Licensed firm
 
 4332 Bullard Ave, Bronx, NY  
 
-🌐 [abatementunltd.com](http://www.abatementunltd.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -441,7 +432,6 @@ Licensed firm
 
 3434BOLLER Ave, Bronx, NY  
 
-🌐 [abate-pro.com](https://abate-pro.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -469,7 +459,6 @@ Licensed firm
 
 601 Wales Ave, Bronx, NY  
 
-🌐 [berwencontracting.com](http://www.berwencontracting.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -545,7 +534,6 @@ Licensed firm
 
 719 E 135 St, Bronx, NY  
 
-🌐 [indoorremediation.com](https://indoorremediation.com/contact/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -633,7 +621,6 @@ Licensed firm
 
 169 Lincoln Ave Suite 204, Bronx, NY  
 
-🌐 [prestigedsinc.com](http://www.prestigedsinc.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -661,7 +648,6 @@ Licensed firm
 
 2701 Webb Ave St6, Bronx, NY  
 
-🌐 [reoleadsolutions.com](http://www.reoleadsolutions.com/)  
 Google rating 4.9 (94 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -701,7 +687,6 @@ Licensed firm
 
 3734 Laconia Ave Apt #1, Bronx, NY  
 
-🌐 [thepumahomerepair.com](http://www.thepumahomerepair.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -717,7 +702,6 @@ Licensed firm
 
 2144 Bronx Park E Apt 5K, Brooklyn, NY  
 
-🌐 [blueusaconstruction.com](http://www.blueusaconstruction.com/)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

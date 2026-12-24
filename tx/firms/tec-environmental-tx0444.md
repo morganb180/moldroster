@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/tec-environmental-tx0444/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Terrell, TX (Kaufman County)
 * Address: 201 Northview Dr, Terrell, TX
-* Phone: (972) 524-9966
 * Mold Remediation Company #RCO1590 (exp. 2027-10-05)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0444

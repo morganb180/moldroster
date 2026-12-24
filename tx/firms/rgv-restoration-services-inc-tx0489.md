@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/rgv-restoration-services-inc-tx0489/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Alton, TX (Hidalgo County)
 * Address: 310 E Main Ave Pmb 166, Alton, TX
-* Phone: (956) 584-5968
 * Mold Remediation Company #RCO1661 (exp. 2028-10-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0489

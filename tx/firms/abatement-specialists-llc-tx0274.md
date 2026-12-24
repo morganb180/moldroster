@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/abatement-specialists-llc-tx0274/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1421 Upland Dr, Houston, TX
-* Phone: (832) 230-4293
-* Email: joe@abatementspecialists.com
-* Website: http://www.abatementspecialists.com/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1214 (exp. 2028-11-09)
 

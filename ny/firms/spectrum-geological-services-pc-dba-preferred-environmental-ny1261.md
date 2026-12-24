@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/spectrum-geological-services-pc-dba-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Merrick, NY (Nassau County)
 * Address: 323 Merrick Ave, North Merrick, NY
-* Phone: (516) 546-1100
-* Website: http://www.preferredenv.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63p3n-shmo (exp. 2028-10-31)
 

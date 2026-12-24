@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/turner-specialty-services-l-l-c-tx053
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Baton Rouge, LA (Out of State/unknown County)
 * Address: 8687 United Plaza Blvd, Baton Rouge, LA
-* Phone: (225) 922-5050
 * Mold Remediation Company #RCO1705 (exp. 2027-06-24)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0533

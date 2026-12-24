@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mk-cleaning-inc-dba-servpro-of-garden
 * Licensed by NYS DOL (New York State Department of Labor)
 * Garden City, NY (Nassau County)
 * Address: 734 Franklin Ave, # 275, Garden City, NY
-* Phone: (917) 543-6828
-* Website: https://www.servpro.com/locations/ny/servpro-of-garden-city-hempstead
 * Google rating: 4.9 from 36 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6387Q-shmo (exp. 2027-12-31)
 

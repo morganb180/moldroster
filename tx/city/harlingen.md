@@ -28,7 +28,6 @@ Licensed firm
 
 1327 E Washington Ave Suite 242, Harlingen, TX  
 
-🌐 [aamecctx.com](https://aamecctx.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1073 (exp. 2027-07-30)  

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/deemold-inc-ny0302/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monsey, NY (Rockland County)
 * Address: 7 Hybrid Rd, Monsey, NY
-* Phone: (845) 828-9307
-* Website: https://deemold.com/
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-675S7-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #26-673GY-SHMO (exp. 2028-01-31)

@@ -44,7 +44,6 @@ Licensed firm
 
 443 Electronics Pkwy, Liverpool, NY  
 
-🌐 [bartonandloguidice.com](http://www.bartonandloguidice.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -60,7 +59,6 @@ Licensed firm
 
 250 Commerce Blvd, Liverpool, NY  
 
-🌐 [puroclean.com](https://www.puroclean.com/liverpool-ny-puroclean-syracuse-north)  
 Google rating 4.9 (78 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -76,7 +74,6 @@ Licensed firm
 
 4655 Crossroads Park Dr, Liverpool, NY  
 
-🌐 [sunenvironmentalcorp.com](https://sunenvironmentalcorp.com/contact/liverpool-ny/)  
 Google rating 3.9 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -92,7 +89,6 @@ Licensed firm
 
 7709 Maltlage Dr, Liverpool, NY  
 
-🌐 [tpmgc.com](http://www.tpmgc.com/)  
 Google rating 4.5 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

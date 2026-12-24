@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/simonis-enterprises-llc-tx0347/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 5212 Heath Rd, San Antonio, TX
-* Phone: (210) 267-2159
 * Mold Remediation Company #RCO1417 (exp. 2028-04-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0347

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mindful-solutions-ny-llc-ny0812/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 208 Meserole St 2, Brooklyn, NY
-* Phone: (646) 496-7039
-* Email: info@mindfulsolutionsny.com
-* Website: https://www.mindfulsolutionsny.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67GIE-SHMO (exp. 2027-11-30)
 * Mold Remediation Contractor License (SH126) #26-66G4O-SHMO (exp. 2028-03-31)

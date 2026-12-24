@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/olson-restoration-htx-llc-tx0388/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 33550 Pinehurst Loop, Magnolia, TX
-* Phone: (281) 701-5371
 * Mold Remediation Company #RCO1497 (exp. 2027-12-19)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0388

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-i-general-contractors-llc-ny0206/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 703 Yonkers Ave, Yonkers, NY
-* Phone: (914) 613-8871
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZJTU-SHMO (exp. 2028-02-29)
 

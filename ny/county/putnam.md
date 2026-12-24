@@ -26,7 +26,6 @@ Licensed firm
 
 1511 Rte 22 Suite C24, Brewster, NY
 
-🌐 [adelaidellc.com](http://adelaidellc.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -80,7 +79,6 @@ Licensed firm
 
 59 Concord Rd, Carmel, NY  
 
-🌐 [mymoldfinder.com](https://www.mymoldfinder.com/)  
 Google rating 5.0 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -156,7 +154,6 @@ Licensed firm
 
 70 Pigott Rd, Mahopac, NY  
 
-🌐 [propertyinspectionshq.com](http://www.propertyinspectionshq.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

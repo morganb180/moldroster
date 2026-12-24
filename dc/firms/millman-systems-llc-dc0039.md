@@ -10,9 +10,6 @@ canonical: https://moldroster.com/dc/firms/millman-systems-llc-dc0039/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 261-4935
-* Email: ahawkins@millmansystems.com
-* Website: https://www.millmansystems.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/cj-environmental-consulting-llc-tx007
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: PO Box 160895, San Antonio, TX
-* Phone: (210) 788-7330
-* Website: http://www.cjenviro.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1121 (exp. 2027-06-28)
 

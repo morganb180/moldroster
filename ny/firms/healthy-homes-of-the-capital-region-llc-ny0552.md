@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/healthy-homes-of-the-capital-region-l
 * Licensed by NYS DOL (New York State Department of Labor)
 * Saratoga Springs, NY
 * Address: 240 Excelsior Ave, Saratoga Springs, NY
-* Phone: (518) 545-0688
-* Website: http://www.healthyhomescapitalregion.com/
 * Google rating: 4.3 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z18Z-SHMO (exp. 2028-03-31)
 

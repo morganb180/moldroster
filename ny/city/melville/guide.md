@@ -45,7 +45,6 @@ Licensed firm
 
 538 Broad Hollow Rd 3rd Floor, Melville, NY  
 
-🌐 [fairfieldproperties.com](https://fairfieldproperties.com/)  
 Google rating 1.5 (82 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -61,7 +60,6 @@ Licensed firm
 
 538 Broadhollow Rd, 4th Floor East, Melville, NY
 
-🌐 [h2m.com](http://www.h2m.com/)  
 Google rating 4.8 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -77,7 +75,6 @@ Licensed firm
 
 4 Sleepy Ln, Melville, NY  
 
-🌐 [kalnikgc.com](https://kalnikgc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-67QOD-SHMO (exp. 2027-12-31)  
@@ -93,7 +90,6 @@ Licensed firm
 
 105 Maxess Rd Suite N206, Melville, NY  
 
-🌐 [atcocontracting.com](http://www.atcocontracting.com/)  
 Google rating 4.4 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -39,7 +39,6 @@ Licensed firm
 
 829-2 Lincoln Ave, Bohemia, NY  
 
-🌐 [targetrestorationny.com](https://targetrestorationny.com/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -80,7 +79,6 @@ Licensed firm
 
 217 Knickerbocker Ave, Bohemia, NY  
 
-🌐 [customcareny.com](http://customcareny.com/)  
 Google rating 4.8 (21 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -96,7 +94,6 @@ Licensed firm
 
 1556 Ocean Ave, Bohemia, NY  
 
-🌐 [4disasters.com](http://4disasters.com/)  
 Google rating 5.0 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

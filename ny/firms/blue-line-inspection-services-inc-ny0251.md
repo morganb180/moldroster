@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/blue-line-inspection-services-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Seaford, NY (Nassau County)
 * Address: 3836 Park Ave, Seaford, NY
-* Phone: (516) 362-1785
 * Google rating: 5.0 from 410 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65X7O-SHMO (exp. 2027-04-30)
 

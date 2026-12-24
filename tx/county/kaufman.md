@@ -70,7 +70,6 @@ Licensed firm
 
 406 N 2nd St, Crandall, TX  
 
-🌐 [firstclass-dfw.com](http://firstclass-dfw.com/)  
 Google rating 5.0 (102 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -98,7 +97,6 @@ Licensed firm
 
 PO Box 12, Crandall, TX  
 
-🌐 [persistencees.com](https://www.persistencees.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -114,7 +112,6 @@ Licensed firm
 
 102 E Broad St Unit 2421, Forney, TX  
 
-🌐 [iaqm.com](http://www.iaqm.com/)  
 Google rating 4.6 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

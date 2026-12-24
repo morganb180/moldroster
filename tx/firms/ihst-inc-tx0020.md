@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/ihst-inc-tx0020/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Carrollton, TX (Dallas County)
 * Address: 2235 Keller Way, Carrollton, TX
-* Phone: (972) 478-7415
-* Email: info@ihst.com
-* Website: https://www.ihst.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0161 (exp. 2028-03-10)
 

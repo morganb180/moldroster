@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/provision-general-contracting-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brentwood, NY (Suffolk County)
 * Address: 11 Glenmore Ave, Brentwood, NY
-* Phone: (631) 715-9158
 * Mold Remediation Contractor License (SH126) #26-661PT-SHMO (exp. 2028-04-30)
 * Mold Assessment Contractor License (SH125) #26-661PX-SHMO (exp. 2028-04-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/myground-llc-dba-rdm-restoration-ny09
 * Licensed by NYS DOL (New York State Department of Labor)
 * LaGrangeville, NY (Dutchess County)
 * Address: 5 Madonna Dr, LaGrangeville, NY
-* Phone: (914) 245-3100
-* Email: info@rdmmove.com
-* Website: http://www.rdmmove.com/
 * Google rating: 4.9 from 99 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z4ZO-SHMO (exp. 2028-03-31)
 

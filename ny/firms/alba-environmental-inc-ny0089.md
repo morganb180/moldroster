@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/alba-environmental-inc-ny0089/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 240 W 52nd St, New York, NY
-* Phone: (212) 643-6936
-* Website: http://www.albaelectric.net/
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63P1K-SHMO (exp. 2026-10-31)
 

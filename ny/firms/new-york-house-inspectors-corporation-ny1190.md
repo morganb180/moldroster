@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-york-house-inspectors-corporation
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oceanside, NY (Nassau County)
 * Address: 170 Carlou Ct, Oceanside, NY
-* Phone: (516) 551-2422
-* Email: kyle@newyorkhouseinspectors.com
-* Website: http://newyorkhouseinspectors.com/
 * Google rating: 5.0 from 278 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZAJY-SHMO (exp. 2028-02-29)
 

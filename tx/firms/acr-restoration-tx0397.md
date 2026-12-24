@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/acr-restoration-tx0397/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Mansfield, TX (Tarrant County)
 * Address: 1836 Lone Star Rd Bldg 2, Mansfield, TX
-* Phone: (817) 269-8000
 * Mold Remediation Company #RCO1517 (exp. 2028-05-01)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0397

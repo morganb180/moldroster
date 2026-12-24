@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/aamecc-llc-tx0053/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Harlingen, TX (Cameron County)
 * Address: 1327 E Washington Ave Suite 242, Harlingen, TX
-* Phone: (956) 357-4269
-* Website: https://aamecctx.com/
 * Mold Assessment Company #ACO1073 (exp. 2027-07-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

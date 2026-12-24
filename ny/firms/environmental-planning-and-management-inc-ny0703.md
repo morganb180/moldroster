@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-planning-and-management
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lake Success, NY (Nassau County)
 * Address: 1983 Marcus Ave Suite 109, Lake Success, NY
-* Phone: (516) 672-0051
-* Email: info@epmco.com
-* Website: http://www.epmco.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6lu6e-shmo (exp. 2028-01-31)
 

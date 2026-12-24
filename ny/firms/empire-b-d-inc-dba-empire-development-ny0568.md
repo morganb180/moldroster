@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/empire-b-d-inc-dba-empire-development
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mayville, NY (Chautauqua County)
 * Address: 5889 Magnolia Stedman Rd, Mayville, NY
-* Phone: (716) 789-2097
-* Website: http://empiredevinc.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZPKK-SHMO (exp. 2028-01-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/smikeharpo-iaq-corp-dba-green-home-so
 * Licensed by NYS DOL (New York State Department of Labor)
 * Briarcliff Manor, NY (Westchester County)
 * Address: 6 Elizabeth Ct, Briarcliff Manor, NY
-* Phone: (914) 552-6864
 * Mold Remediation Contractor License (SH126) #26-6643H-SHMO (exp. 2028-05-31)
 * Mold Assessment Contractor License (SH125) #26-665NS-SHMO (exp. 2028-05-31)
 

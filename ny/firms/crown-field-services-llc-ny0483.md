@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/crown-field-services-llc-ny0483/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 800 Broadway Floor 3, Brooklyn, NY
-* Phone: (347) 772-6008
-* Email: office@crownfieldservices.net
-* Website: http://www.crownfieldservices.net/
 * Google rating: 4.8 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-633TS-SHMO (exp. 2026-12-31)
 

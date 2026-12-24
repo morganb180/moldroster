@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/north-texas-environmental-and-demolit
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 9913 Silver Meadow Dr, Dallas, TX
-* Phone: (469) 579-6022
-* Website: http://www.ntedservices.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1574 (exp. 2027-06-28)
 

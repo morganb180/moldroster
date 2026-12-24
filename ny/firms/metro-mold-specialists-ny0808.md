@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/metro-mold-specialists-ny0808/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1755 E 14 St, Brooklyn, NY
-* Phone: (347) 255-6501
 * Mold Assessment Contractor License (SH125) #26-6751U-SHMO (exp. 2028-01-31)
 * Mold Remediation Contractor License (SH126) #26-67511-SHMO (exp. 2028-01-31)
 

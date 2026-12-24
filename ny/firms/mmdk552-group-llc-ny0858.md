@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/mmdk552-group-llc-ny0858/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hyde Park, NY (Nassau County)
 * Address: 650 Hillside Ave, New Hyde Park, NY
-* Phone: (516) 328-6600
 * Mold Assessment Contractor License (SH125) #25-647VK-SHMO (exp. 2027-02-28)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0858

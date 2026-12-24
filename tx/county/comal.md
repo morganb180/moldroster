@@ -24,7 +24,6 @@ Licensed firm
 
 793 Eastview Dr, Canyon Lake, TX  
 
-🌐 [rightangleinspectionllc.com](https://rightangleinspectionllc.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1231 (exp. 2027-05-31)  
@@ -195,7 +194,6 @@ Licensed firm
 
 5130 S Ih 35, New Braunfels, TX  
 
-🌐 [radroof.com](https://radroof.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -211,7 +209,6 @@ Licensed firm
 
 9329 Schoenthal Rd Suite 2, San Antonio, TX  
 
-🌐 [restoration1texashillcountry.com](https://restoration1texashillcountry.com/)  
 Google rating 4.9 (286 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

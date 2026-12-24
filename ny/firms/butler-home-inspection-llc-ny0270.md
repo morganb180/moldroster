@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/butler-home-inspection-llc-ny0270/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Meadow, NY (Nassau County)
 * Address: 2387 Cooper Dr, East Meadow, NY
-* Phone: (516) 589-2617
-* Email: bhillc23@yahoo.com
-* Website: http://butlerhomeinspection.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HAHK-SHMO (exp. 2027-09-30)
 

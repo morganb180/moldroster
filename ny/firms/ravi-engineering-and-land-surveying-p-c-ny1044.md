@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ravi-engineering-and-land-surveying-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 2110 S Clinton Ave, Rochester, NY
-* Phone: (585) 223-3660
-* Email: info@ravieng.com
-* Website: http://www.ravieng.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-61X5D-SHMO (exp. 2027-10-31)
 

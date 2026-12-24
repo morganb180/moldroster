@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/roux-associates-inc-ny1236/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Islandia, NY (Suffolk County)
 * Address: 209 Shafter St, Islandia, NY
-* Phone: (631) 232-2600
-* Website: https://www.rouxinc.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63VOA-SHMO (exp. 2026-10-31)
 

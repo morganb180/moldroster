@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/va-water-damage-llc-dba-restoration-d
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 629-0790
-* Email: Shyon@restorationdoctors.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0139 (goes to VA Water Damage LLC DBA Restoration Doctor and up to 2 other nearby licensed pros)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/deluca-maintenance-company-llc-ny0430
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 1133 Westchester Ave, White Plains, NY
-* Phone: (917) 807-3935
 * Mold Remediation Contractor License (SH126) #26-63GZZ-SHMO (exp. 2028-09-30)
 * Mold Assessment Contractor License (SH125) #26-63GZI-SHMO (exp. 2028-09-30)
 

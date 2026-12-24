@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-vac-environmental-inc-ny0042/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cornwall, NY (Orange County)
 * Address: 2558 Route US 9W, Cornwall, NY
-* Phone: (845) 641-7851
-* Email: dean@allvacenviro.com
-* Website: https://www.allvacenviro.com/contact-environmental-cleanup
 * Mold Remediation Contractor License (SH126) #26-6Z5J8-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

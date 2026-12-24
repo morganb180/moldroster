@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/abc-environmental-llc-ny0084/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1548 E 2nd St, Brooklyn, NY
-* Phone: (929) 581-3300
-* Website: https://tryabcenvironmental.com/
 * Mold Assessment Contractor License (SH125) #26-69LUX-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #25-6UPIY-SHMO (exp. 2027-08-31)
 

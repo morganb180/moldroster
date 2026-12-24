@@ -26,7 +26,6 @@ Licensed firm
 
 15851 Dallas Pkwy Suite 600, Addison, TX  
 
-🌐 [vantage-environmental.com](https://vantage-environmental.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1069 (exp. 2028-10-17)  
@@ -41,7 +40,6 @@ Licensed firm
 
 2121 Midway Rd Suite 100, Carrollton, TX  
 
-🌐 [apexcos.com](https://apexcos.com/)  
 Google rating 4.5 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +67,6 @@ Licensed firm
 
 2235 Keller Way, Carrollton, TX  
 
-🌐 [ihst.com](https://www.ihst.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -85,7 +82,6 @@ Licensed firm
 
 3333 Earhart Dr Suite 210, Carrollton, TX  
 
-🌐 [targusassociates.com](https://www.targusassociates.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -101,7 +97,6 @@ Licensed firm
 
 2999 Olympus Blvd Suite 165, Coppell, TX  
 
-🌐 [langan.com](http://www.langan.com/)  
 Google rating 4.7 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -117,7 +112,6 @@ Licensed firm
 
 5445 LA Sierra Dr Suite 450, Dallas, TX  
 
-🌐 [abacusenvironment.com](https://www.abacusenvironment.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -133,7 +127,6 @@ Licensed firm
 
 3626 N Hall St Suite 610, Dallas, TX  
 
-🌐 [airmd.com](https://airmd.com/areas-served/texas/dallas/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1294 (exp. 2027-09-08)  
@@ -148,7 +141,6 @@ Licensed firm
 
 PO Box 619428 Annex A Environmental, Dallas, TX  
 
-🌐 [dfwairport.com](https://www.dfwairport.com/)  
 Google rating 4.1 (63,920 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -179,7 +171,6 @@ Licensed firm
 
 8330 Lbj Fwy Suite 830, Dallas, TX  
 
-🌐 [ensolum.com](http://www.ensolum.com/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -195,7 +186,6 @@ Licensed firm
 
 4350 Alpha Rd Suite 130, Dallas, TX  
 
-🌐 [texas.envirocheck.com](https://texas.envirocheck.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1293 (exp. 2027-09-08)  
@@ -222,7 +212,6 @@ Licensed firm
 
 PO Box 29469, Dallas, TX  
 
-🌐 [lcaenvironmental.com](http://lcaenvironmental.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -250,7 +239,6 @@ Licensed firm
 
 1910 Pacific Ave, Suite 6060, Dallas, TX  
 
-🌐 [progeaglobal.com](http://www.progeaglobal.com/)  
 Google rating 4.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -315,7 +303,6 @@ Licensed firm
 
 211 W Pleasant Run, Lancaster, TX  
 
-🌐 [dcgenvironmental.com](https://dcgenvironmental.com/)  
 Google rating 5.0 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -331,7 +318,6 @@ Licensed firm
 
 280 W Renner Rd 3513, Richardson, TX  
 
-🌐 [iesafespace.com](https://www.iesafespace.com/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1586,7 +1572,6 @@ Licensed firm
 
 1408 N Riverfront Blvd Suite 364, Dallas, TX  
 
-🌐 [excellenceecoservices.com](http://www.excellenceecoservices.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1626,7 +1611,6 @@ Licensed firm
 
 9913 Silver Meadow Dr, Dallas, TX  
 
-🌐 [ntedservices.com](http://www.ntedservices.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1654,7 +1638,6 @@ Licensed firm
 
 1408 N Riverfront Blvd # 138, Dallas, TX  
 
-🌐 [goridgeline.com](http://www.goridgeline.com/)  
 Google rating 5.0 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1706,7 +1689,6 @@ Licensed firm
 
 1203 Crestdell Dr, Duncanville, TX  
 
-🌐 [fastsolutionsenvironmentaltx.com](https://www.fastsolutionsenvironmentaltx.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1328 (exp. 2028-02-23)  
@@ -1721,7 +1703,6 @@ Licensed firm
 
 3821 Dividend Dr, Garland, TX  
 
-🌐 [aescompanies.com](http://www.aescompanies.com/)  
 Google rating 4.9 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1773,7 +1754,6 @@ Licensed firm
 
 3637 Marquis Dr Suite 109, Garland, TX  
 
-🌐 [impact-environmental.com](https://impact-environmental.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1813,7 +1793,6 @@ Licensed firm
 
 310 E Trinity Blvd Suite 800, Grand Prairie, TX  
 
-🌐 [hpenvirovision.com](https://www.hpenvirovision.com/)  
 Google rating 4.5 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1865,7 +1844,6 @@ Licensed firm
 
 15330 Lyndon B Johnson Fwy Suite 208, Mesquite, TX  
 
-🌐 [allroundrestoration.com](http://www.allroundrestoration.com/)  
 Google rating 4.8 (32 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1881,7 +1859,6 @@ Licensed firm
 
 PO Box 851717, Mesquite, TX  
 
-🌐 [servpro.com](https://www.servpro.com/locations/tx/servpro-of-mesquite)  
 Google rating 4.8 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1897,7 +1874,6 @@ Licensed firm
 
 2143 Gus Thomasson Rd Bldg 1, Mesquite, TX  
 
-🌐 [goskillful.com](http://goskillful.com/)  
 Google rating 3.8 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1925,7 +1901,6 @@ Licensed firm
 
 709 N Glenville Dr Suite 200, Richardson, TX  
 
-🌐 [dwwabatement.com](http://www.dwwabatement.com/)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1941,7 +1916,6 @@ Licensed firm
 
 403 International Pkwy Suite 503, Richardson, TX  
 
-🌐 [ratcliffcompanies.com](https://ratcliffcompanies.com/ratcliff-recovery-services/)  
 Google rating 5.0 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1957,7 +1931,6 @@ Licensed firm
 
 160 Business Pkwy, Richardson, TX  
 
-🌐 [rushdry.com](http://www.rushdry.com/)  
 Google rating 4.8 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -2009,7 +1982,6 @@ Licensed firm
 
 941 Hensley Ln, Wylie, TX  
 
-🌐 [callrescue.com](https://callrescue.com/)  
 Google rating 4.7 (663 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

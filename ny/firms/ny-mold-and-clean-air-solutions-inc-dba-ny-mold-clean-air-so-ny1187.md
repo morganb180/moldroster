@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/ny-mold-and-clean-air-solutions-inc-d
 * Licensed by NYS DOL (New York State Department of Labor)
 * Katonah, NY (Westchester County)
 * Address: 13 Edgewood Dr, Katonah, NY
-* Phone: (914) 215-1699
-* Email: info@nymoldsolution.com
-* Website: https://nymoldsolution.com/
 * Google rating: 5.0 from 50 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HXSN-SHMO (exp. 2027-08-31)
 

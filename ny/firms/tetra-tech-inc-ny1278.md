@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tetra-tech-inc-ny1278/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 498 7th Ave 15th Floor, New York, NY
-* Phone: (212) 615-3600
-* Email: info@tetratech.com
-* Website: http://www.tetratech.com/
 * Google rating: 4.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63SNY-SHMO (exp. 2026-11-30)
 

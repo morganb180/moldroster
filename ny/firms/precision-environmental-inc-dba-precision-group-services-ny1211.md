@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/precision-environmental-inc-dba-preci
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cortlandt Manor, NY (Westchester County)
 * Address: 60 Forest Ave, Cortlandt Manor, NY
-* Phone: (718) 383-2626
-* Email: info@precision-enviro.com
-* Website: http://www.precision-enviro.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IEYU-SHMO (exp. 2027-10-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/consulting-and-testing-services-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 237 W 35th St Suite 1004, New York, NY
-* Phone: (212) 971-7016
-* Email: contactus@ctsiweb.com
-* Website: http://www.ctsiweb.com/
 * Google rating: 4.9 from 8 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXGJ-SHMO (exp. 2028-02-29)
 

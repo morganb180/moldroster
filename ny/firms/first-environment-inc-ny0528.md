@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/first-environment-inc-ny0528/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Butler, NJ (Morris County)
 * Address: 10 Park Pl, Bldg 1A Suite 504, Butler, NJ
-* Phone: (973) 334-0003
-* Website: https://www.firstenvironment.com/
 * Mold Assessment Contractor License (SH125) #25-6UBFO-SHMO (exp. 2027-06-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

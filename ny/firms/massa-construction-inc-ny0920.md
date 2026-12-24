@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/massa-construction-inc-ny0920/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Geneva, NY (Ontario County)
 * Address: 630 Pre-emption Rd, Geneva, NY
-* Phone: (315) 789-8667
-* Website: https://www.massaconstruction.com/
 * Google rating: 3.7 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69I8F-SHMO (exp. 2028-08-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/farmer-environmental-group-llc-tx0028
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Plano, TX (Collin County)
 * Address: 3701 W Plano Pkwy Suite 150, Plano, TX
-* Phone: (972) 390-8014
-* Website: http://www.farmereg.com/
 * Mold Assessment Company #ACO0190 (exp. 2027-04-01)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

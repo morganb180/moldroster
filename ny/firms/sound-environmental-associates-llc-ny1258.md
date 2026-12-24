@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sound-environmental-associates-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Stony Point, NY (Rockland County)
 * Address: 67 Heights Rd, Stony Point, NY
-* Phone: (631) 414-7198
-* Email: nmarsalisi@soundny.com
-* Website: https://soundny.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6Z5TA-SHMO (exp. 2027-12-31)
 

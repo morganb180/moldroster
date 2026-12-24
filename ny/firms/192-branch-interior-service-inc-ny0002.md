@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/192-branch-interior-service-inc-ny000
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ronkonkoma, NY (Suffolk County)
 * Address: 2099 9th Ave, Ronkonkoma, NY
-* Phone: (631) 467-6600
-* Email: info@branchservicesinc.com
-* Website: https://www.branchservicesinc.com/
 * Google rating: 4.6 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I1OF-SHMO (exp. 2028-01-31)
 

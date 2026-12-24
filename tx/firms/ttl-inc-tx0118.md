@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/ttl-inc-tx0118/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 17215 Jones Maltsberger Rd, San Antonio, TX
-* Phone: (210) 888-6100
-* Website: https://www.ttlusa.com/
 * Google rating: 4.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1228 (exp. 2027-03-20)
 

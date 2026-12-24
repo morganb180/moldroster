@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/tdm-mold-inspection-testing-services-
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 542-7922
-* Email: derrickdarnelljohnson@gmail.com
-* Website: http://tdmmoldinspection.com/
 * Google rating: 5.0 from 90 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

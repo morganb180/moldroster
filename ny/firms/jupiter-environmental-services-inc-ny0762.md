@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/jupiter-environmental-services-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pine Brook, NJ (Morris County)
 * Address: 323 Changebridge Rd Suite 100, Pine Brook, NJ
-* Phone: (973) 575-8700
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZEC3-SHMO (exp. 2028-02-29)
 

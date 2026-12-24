@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/alexander-cade-enterprises-inc-dba-un
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Buda, TX (Hays County)
 * Address: 1955 Fm 2001 Suite 500, Buda, TX
-* Phone: (512) 813-0501
-* Website: https://unitedwaterrestoration.com/us/texas/austin
 * Google rating: 5.0 from 49 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1329 (exp. 2028-03-04)
 

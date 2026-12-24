@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/just-right-services-corp-ny0829/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Oceanside, NY (Nassau County)
 * Address: 3670 W Oceanside Rd, Oceanside, NY
-* Phone: (516) 255-0017
-* Website: http://justrightrestoration.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63XTV-SHMO (exp. 2026-10-31)
 

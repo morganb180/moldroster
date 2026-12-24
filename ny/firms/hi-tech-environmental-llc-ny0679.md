@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/hi-tech-environmental-llc-ny0679/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 320 Roebling St #232, Brooklyn, NY
-* Phone: (917) 903-7288
 * Mold Remediation Contractor License (SH126) #26-6ZUKH-SHMO (exp. 2028-02-29)
 * Mold Assessment Contractor License (SH125) #26-6ZUK6-SHMO (exp. 2028-02-29)
 

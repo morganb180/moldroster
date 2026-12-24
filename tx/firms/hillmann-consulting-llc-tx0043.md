@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/hillmann-consulting-llc-tx0043/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Union, NJ (Out of State/unknown County)
 * Address: 1600 Route 22 E Suite 107, Union, NJ
-* Phone: (908) 688-7800
-* Website: http://www.hillmannconsulting.com/
 * Google rating: 4.6 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1040 (exp. 2028-03-07)
 

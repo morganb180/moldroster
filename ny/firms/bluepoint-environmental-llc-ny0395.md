@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bluepoint-environmental-llc-ny0395/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Marcellus, NY (Onondaga County)
 * Address: 3290 Sevier Rd, Marcellus, NY
-* Phone: (315) 299-2467
-* Email: info@bluepointenvironmental.com
-* Website: https://www.bluepointenvironmental.com/contact
 * Mold Assessment Contractor License (SH125) #26-6SYDZ-SHMO (exp. 2028-01-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

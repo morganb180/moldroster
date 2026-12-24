@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/mold-test-company-tx0160/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dawsonville, GA (Out of State/unknown County)
 * Address: 18 Biogenesis Blvd, Dawsonville, GA
-* Phone: (678) 894-2762
 * Mold Assessment Company #ACO1282 (exp. 2027-06-15)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0160

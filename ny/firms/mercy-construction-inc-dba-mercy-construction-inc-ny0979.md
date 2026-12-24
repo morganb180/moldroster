@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mercy-construction-inc-dba-mercy-cons
 * Licensed by NYS DOL (New York State Department of Labor)
 * Valley Stream, NY (Nassau County)
 * Address: 202 Gibson Blvd, Valley Stream, NY
-* Phone: (646) 392-5450
-* Email: partners@mercyconstructioninc.com
-* Website: https://mercyconstructioninc.com/
 * Google rating: 4.2 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-661OD-SHMO (exp. 2028-04-30)
 

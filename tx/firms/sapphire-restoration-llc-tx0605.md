@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/sapphire-restoration-llc-tx0605/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 3030 Fall Crest Dr, San Antonio, TX
-* Phone: (210) 664-0770
-* Website: https://sapphirerestorations.com/
 * Google rating: 5.0 from 117 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1779 (exp. 2028-03-16)
 

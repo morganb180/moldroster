@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sensible-choice-contracting-llc-ny144
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ossining, NY (Westchester County)
 * Address: 2 Sherman Pl, Ossining, NY
-* Phone: (914) 963-5644
-* Email: office@sensible1.com
-* Website: http://www.sensible1.com/
 * Google rating: 4.7 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6afai-shmo (exp. 2028-06-30)
 

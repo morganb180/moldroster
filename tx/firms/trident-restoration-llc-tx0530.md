@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/trident-restoration-llc-tx0530/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Helotes, TX (Bexar County)
 * Address: 13310 Western Oak Dr #200, Helotes, TX
-* Phone: (210) 514-4419
-* Website: https://trident-sa.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1702 (exp. 2027-06-11)
 

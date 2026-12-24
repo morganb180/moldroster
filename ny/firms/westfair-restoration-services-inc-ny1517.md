@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/westfair-restoration-services-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Rochelle, NY (Westchester County)
 * Address: 34 First St, New Rochelle, NY
-* Phone: (914) 741-6660
-* Website: http://www.westfairrestoration.com/
 * Google rating: 5.0 from 96 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LZG4-SHMO (exp. 2027-12-31)
 

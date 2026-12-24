@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/dlmr-group-llc-tx0478/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Corpus Christi, TX (Nueces County)
 * Address: 318 Centaurus St, Corpus Christi, TX
-* Phone: (361) 985-6444
 * Mold Remediation Company #RCO1644 (exp. 2028-06-30)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0478

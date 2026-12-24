@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/joseph-c-lu-engineering-and-land-surv
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 339 E Ave, Suite 200, Rochester, NY
-* Phone: (585) 385-7417
 * Mold Assessment Contractor License (SH125) #25-6TJUW-SHMO (exp. 2027-01-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0826 (goes to Joseph C Lu Engineering and Land Surveying, PC and up to 2 other nearby licensed pros)

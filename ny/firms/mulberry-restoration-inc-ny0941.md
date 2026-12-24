@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mulberry-restoration-inc-ny0941/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 27-05 41st Ave Unit Com-1, Long Island City, NY
-* Phone: (646) 851-0669
-* Email: info@mulberryrestoration.com
-* Website: https://mulberryrestoration.com/
 * Google rating: 5.0 from 17 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZODC-SHMO (exp. 2028-03-31)
 

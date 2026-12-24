@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/u-a-emergency-restoration-services-ll
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Boerne, TX (Kendall County)
 * Address: 26254 I-10west, Suite 135, Boerne, TX
-* Phone: (979) 240-6664
 * Mold Remediation Company #RCO1625 (exp. 2028-04-08)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0466

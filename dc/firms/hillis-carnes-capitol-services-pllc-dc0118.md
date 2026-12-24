@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/hillis-carnes-capitol-services-pllc-d
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (410) 302-1329
-* Email: ajohnson@AJLJLLC.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0118 (goes to Hillis-Carnes Capitol Services, PLLC. and up to 2 other nearby licensed pros)
 

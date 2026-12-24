@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kpm-restoration-inc-ny0767/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mechanicville, NY (Saratoga County)
 * Address: 5 Knabner Rd, Mechanicville, NY
-* Phone: (518) 859-9769
-* Email: info@kpmrestoration.com
-* Website: https://kpmrestoration.com/
 * Google rating: 4.9 from 244 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64ZI3-SHMO (exp. 2027-02-28)
 

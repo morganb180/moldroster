@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/stat-sanitizing-llc-ny1262/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Putnam Valley, NY
 * Address: 509 Peekskill Hollow Rd, Putnam Valley, NY
-* Phone: (914) 205-5989
 * Mold Remediation Contractor License (SH126) #25-6HKF5-SHMO (exp. 2027-07-31)
 * Mold Assessment Contractor License (SH125) #25-61CYO-SHMO (exp. 2027-07-31)
 

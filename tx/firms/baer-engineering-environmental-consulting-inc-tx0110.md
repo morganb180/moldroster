@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/baer-engineering-environmental-consul
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 7756 Northcross Dr Suite 211, Austin, TX
-* Phone: (512) 453-3733
-* Email: info@baereng.com
-* Website: https://baereng.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1203 (exp. 2028-01-03)
 

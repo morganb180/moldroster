@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/gallagher-bassett-services-inc-ny0538
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rolling Meadows, IL (Cook County)
 * Address: 2850 Golf Rd, Rolling Meadows, IL
-* Phone: (212) 631-9000
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LTDU-SHMO (exp. 2027-12-31)
 

@@ -98,7 +98,6 @@ Licensed firm
 
 291 Buell Rd, Rochester, NY  
 
-🌐 [compmold.com](http://www.compmold.com/)  
 Google rating 4.9 (200 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -115,7 +114,6 @@ Licensed firm
 
 695 Elmgrove Rd, Rochester, NY  
 
-🌐 [craftsmanhomeremodeling.com](https://craftsmanhomeremodeling.com/)  
 Google rating 4.8 (103 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -145,7 +143,6 @@ Licensed firm
 
 180 Charlotte St, Rochester, NY  
 
-🌐 [fisherassoc.com](http://www.fisherassoc.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -161,7 +158,6 @@ Licensed firm
 
 750 Lee Rd Suite C, Rochester, NY  
 
-🌐 [myvoda.com](https://myvoda.com/rochester-ny/)  
 Google rating 5.0 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -178,7 +174,6 @@ Licensed firm
 
 806 Linden Ave, Rochester, NY  
 
-🌐 [johnbetlem.com](https://www.johnbetlem.com/)  
 Google rating 4.9 (3,625 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -207,7 +202,6 @@ Licensed firm
 
 300 State St Suite 201, Rochester, NY  
 
-🌐 [labellapc.com](http://www.labellapc.com/)  
 Google rating 5.0 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -223,7 +217,6 @@ Licensed firm
 
 2011 E Main St, Rochester, NY  
 
-🌐 [lozierenv.com](https://www.lozierenv.com/)  
 Google rating 4.8 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -239,7 +232,6 @@ Licensed firm
 
 2171 Monroe Ave Suite 2, Rochester, NY  
 
-🌐 [achiwny.com](http://www.achiwny.com/)  
 Google rating 5.0 (1,358 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -267,7 +259,6 @@ Licensed firm
 
 179 Lake Ave, Rochester, NY  
 
-🌐 [paradigmenv.com](https://paradigmenv.com/)  
 Google rating 4.4 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -295,7 +286,6 @@ Licensed firm
 
 2110 S Clinton Ave, Rochester, NY  
 
-🌐 [ravieng.com](http://www.ravieng.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -311,7 +301,6 @@ Licensed firm
 
 670 Maple St, Rochester, NY  
 
-🌐 [spartanenv.com](http://www.spartanenv.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -340,7 +329,6 @@ Licensed firm
 
 70 Vantage Point Dr Suite 1, Rochester, NY  
 
-🌐 [terracon.com](http://terracon.com/)  
 Google rating 3.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -380,7 +368,6 @@ Licensed firm
 
 42 Main St, Suite #1, Scottsville, NY  
 
-🌐 [canamenv.com](http://canamenv.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6IECS-SHMO (exp. 2027-12-31)  
@@ -407,7 +394,6 @@ Licensed firm
 
 150 Orchard St, Webster, NY  
 
-🌐 [a-cleaner-image.com](https://www.a-cleaner-image.com/)  
 Google rating 4.8 (197 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -476,7 +462,6 @@ Licensed firm
 
 109 Lake Ave Suite 209, Hilton, NY  
 
-🌐 [kasconst.com](https://www.kasconst.com/)  
 Google rating 3.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -504,7 +489,6 @@ Licensed firm
 
 4411 Buffalo Rd, North Chili, NY  
 
-🌐 [rochestermold.com](https://rochestermold.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -532,7 +516,6 @@ Licensed firm
 
 1745 Penfield Rd, Penfield, NY  
 
-🌐 [moldmenenv.com](https://moldmenenv.com/)  
 Google rating 5.0 (145 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -548,7 +531,6 @@ Licensed firm
 
 175 Humboldt St Suite 200, Rochester, NY  
 
-🌐 [aac-contracting.com](http://www.aac-contracting.com/)  
 Google rating 4.3 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -612,7 +594,6 @@ Licensed firm
 
 1075 Buffalo Rd Suite 100, Rochester, NY  
 
-🌐 [greater-rochester.pauldavis.com](https://greater-rochester.pauldavis.com/)  
 Google rating 4.9 (482 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -628,7 +609,6 @@ Licensed firm
 
 50 Holleder Pkwy, Rochester, NY  
 
-🌐 [isaacheating.com](https://www.isaacheating.com/)  
 Google rating 4.8 (6,845 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -680,7 +660,6 @@ Licensed firm
 
 39 State St Unit B Ext, Rochester, NY  
 
-🌐 [qualisworkforce.com](https://qualisworkforce.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-69V5E-SHMO (exp. 2028-07-31)  
@@ -695,7 +674,6 @@ Licensed firm
 
 37 Stonewood Ave, Rochester, NY  
 
-🌐 [themoldchick.com](https://www.themoldchick.com/)  
 Google rating 5.0 (68 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -711,7 +689,6 @@ Licensed firm
 
 1144 Lexington Ave Unit 2, Rochester, NY  
 
-🌐 [rochesterrestoration.com](https://rochesterrestoration.com/)  
 Google rating 5.0 (126 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -763,7 +740,6 @@ Licensed firm
 
 460 Buffalo Rd Suite 70, Rochester, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-central-monroe-county)  
 Google rating 4.9 (128 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -803,7 +779,6 @@ Licensed firm
 
 PO Box 237, Webster, NY  
 
-🌐 [steampolice.com](https://steampolice.com/)  
 Google rating 5.0 (619 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

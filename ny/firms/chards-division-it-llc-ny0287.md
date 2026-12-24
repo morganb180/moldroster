@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/chards-division-it-llc-ny0287/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 300 Cadman Plaza W 12th Floor, Brooklyn, NY
-* Phone: (347) 625-5777
-* Website: https://chardsdivision.com/
 * Google rating: 4.9 from 22 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6UP9I-SHMO (exp. 2028-05-31)
 * Mold Assessment Contractor License (SH125) #26-6uqnf-shmo (exp. 2028-05-31)

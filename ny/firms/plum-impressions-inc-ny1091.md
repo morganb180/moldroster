@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/plum-impressions-inc-ny1091/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 330 Watson St, Buffalo, NY
-* Phone: (716) 335-8105
 * Mold Remediation Contractor License (SH126) #26-6AXHE-SHMO (exp. 2028-05-31)
 * Mold Assessment Contractor License (SH125) #26-663GI-SHMO (exp. 2028-05-31)
 

@@ -51,7 +51,6 @@ Licensed firm
 
 291 Buell Rd, Rochester, NY  
 
-🌐 [compmold.com](http://www.compmold.com/)  
 Google rating 4.9 (200 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -68,7 +67,6 @@ Licensed firm
 
 695 Elmgrove Rd, Rochester, NY  
 
-🌐 [craftsmanhomeremodeling.com](https://craftsmanhomeremodeling.com/)  
 Google rating 4.8 (103 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -85,7 +83,6 @@ Licensed firm
 
 175 Humboldt St Suite 200, Rochester, NY  
 
-🌐 [aac-contracting.com](http://www.aac-contracting.com/)  
 Google rating 4.3 (10 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/van-dyk-solutions-llc-ny1497/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cambridge, NY (Washington County)
 * Address: 22 Academy St, Cambridge, NY
-* Phone: (518) 677-0700
-* Website: http://www.vandyksolutions.com/
 * Google rating: 5.0 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZGIO-SHMO (exp. 2028-04-30)
 

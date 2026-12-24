@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/our-tiny-duct-city-dba-indoor-green-s
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 917-9228
-* Email: support@indoorgreensolutions.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0029 (goes to Our Tiny Duct City DBA Indoor Green Solutions and up to 2 other nearby licensed pros)
 

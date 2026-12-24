@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/island-emergency-disaster-restoration
 * Licensed by NYS DOL (New York State Department of Labor)
 * Farmingdale, NY (Nassau County)
 * Address: 191 Melville Rd, Farmingdale, NY
-* Phone: (718) 690-0567
-* Website: http://www.islandedrestoration.com/
 * Google rating: 5.0 from 45 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64C5R-SHMO (exp. 2026-12-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/case-and-associates-properties-inc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Tulsa, OK (Out of State/unknown County)
 * Address: 4200 E Skelly Dr Sute 800, Tulsa, OK
-* Phone: (405) 905-8704
-* Email: casecares@caseusa.com
-* Website: http://www.caseusa.com/
 * Google rating: 3.9 from 364 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1807 (exp. 2028-06-30)
 

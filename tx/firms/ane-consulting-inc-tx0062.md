@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/ane-consulting-inc-tx0062/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 6595 Strahan, El Paso, TX
-* Phone: (915) 243-7088
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1091 (exp. 2027-08-27)
 

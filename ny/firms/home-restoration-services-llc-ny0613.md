@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/home-restoration-services-llc-ny0613/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hampton Bays, NY (Suffolk County)
 * Address: 99 Lynncliff Rd, Hampton Bays, NY
-* Phone: (631) 833-3904
 * Mold Remediation Contractor License (SH126) #26-66DSU-SHMO (exp. 2028-02-29)
 * Mold Assessment Contractor License (SH125) #26-66DSL-SHMO (exp. 2028-02-29)
 

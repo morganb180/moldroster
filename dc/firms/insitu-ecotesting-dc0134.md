@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/insitu-ecotesting-dc0134/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (240) 554-7431
-* Email: MSOGONOV@GMAIL.COM
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0134 (goes to InSitu EcoTesting and up to 2 other nearby licensed pros)
 

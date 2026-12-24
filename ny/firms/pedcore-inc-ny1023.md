@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/pedcore-inc-ny1023/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monroe, NY (Orange County)
 * Address: 51 Forest Rd, Suite 316-205, Monroe, NY
-* Phone: (845) 774-9791
 * Mold Assessment Contractor License (SH125) #24-63154-SHMO (exp. 2026-11-30)
 * Mold Remediation Contractor License (SH126) #24-6315I-SHMO (exp. 2026-11-30)
 

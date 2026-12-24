@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/phoenix-flood-and-fire-tx0640/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Plano, TX (Collin County)
 * Address: 6600 Chase Oak Blvd, Plano, TX
-* Phone: (972) 945-7444
-* Email: tabitha@phoenixfloodandfires.com
-* Website: https://phoenixfloodandfires.com/
 * Google rating: 5.0 from 87 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1814 (exp. 2028-07-15)
 

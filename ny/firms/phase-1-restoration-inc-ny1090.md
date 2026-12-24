@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/phase-1-restoration-inc-ny1090/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wantagh, NY (Nassau County)
 * Address: 1400 Wantagh Ave Suite 209, Wantagh, NY
-* Phone: (516) 741-1777
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SAV3-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #26-6Z19F-SHMO (exp. 2028-04-30)

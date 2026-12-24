@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/lonch-inc-dc0065/
 * Mold assessment, Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (220) 299-7178
-* Email: ch4lon@verizon.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0065 (goes to LONCH Inc. and up to 2 other nearby licensed pros)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/air-quality-insights-llc-ny0164/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brookhaven, NY (Suffolk County)
 * Address: 5 Saranac St, Brookhaven, NY
-* Phone: (631) 913-8378
-* Website: http://www.airqualityinsights.com/
 * Google rating: 4.9 from 46 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SC8G-SHMO (exp. 2028-02-29)
 

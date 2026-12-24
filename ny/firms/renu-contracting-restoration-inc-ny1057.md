@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/renu-contracting-restoration-inc-ny10
 * Licensed by NYS DOL (New York State Department of Labor)
 * Copiague, NY (Suffolk County)
 * Address: 1215 Sunrise Hwy, Copiague, NY
-* Phone: (631) 683-3905
-* Website: https://www.renuny.com/
 * Google rating: 4.3 from 12 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6A4EI-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #26-69LQ9-SHMO (exp. 2028-08-31)

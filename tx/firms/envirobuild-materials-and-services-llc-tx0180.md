@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/envirobuild-materials-and-services-ll
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * South Houston, TX (Harris County)
 * Address: 1309 Illinois St, South Houston, TX
-* Phone: (346) 747-1563
 * Mold Assessment Company #ACO1302 (exp. 2027-12-18)
 * Mold Remediation Company #RCO1747 (exp. 2027-12-18)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/testing-mechanics-corp-ny1339/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Seaford, NY (Nassau County)
 * Address: 3770 Merrick Rd, Seaford, NY
-* Phone: (631) 480-5792
-* Website: http://www.testingmechanics.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UUHE-SHMO (exp. 2027-08-31)
 

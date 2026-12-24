@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/procyon-inc-ny1035/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Rochelle, NY (Westchester County)
 * Address: 51 Highland Ave, New Rochelle, NY
-* Phone: (914) 918-5440
-* Website: https://procyonrestoration.net/
 * Google rating: 4.6 from 24 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64JTU-SHMO (exp. 2026-12-31)
 * Mold Remediation Contractor License (SH126) #26-6ICUN-SHMO (exp. 2027-12-31)

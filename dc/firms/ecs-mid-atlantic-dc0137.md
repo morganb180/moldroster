@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/ecs-mid-atlantic-dc0137/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 817-6137
-* Email: taigasarg@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0137 (goes to ECS Mid-Atlantic and up to 2 other nearby licensed pros)
 

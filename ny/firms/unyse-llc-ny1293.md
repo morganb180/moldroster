@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/unyse-llc-ny1293/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 346 Austin St, Buffalo, NY
-* Phone: (877) 466-4429
-* Email: info@unyse.net
-* Website: https://unyse.net/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LGZ9-SHMO (exp. 2027-12-31)
 

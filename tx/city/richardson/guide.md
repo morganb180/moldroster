@@ -41,7 +41,6 @@ Licensed firm
 
 280 W Renner Rd 3513, Richardson, TX  
 
-🌐 [iesafespace.com](https://www.iesafespace.com/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -81,7 +80,6 @@ Licensed firm
 
 709 N Glenville Dr Suite 200, Richardson, TX  
 
-🌐 [dwwabatement.com](http://www.dwwabatement.com/)  
 Google rating 4.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -97,7 +95,6 @@ Licensed firm
 
 403 International Pkwy Suite 503, Richardson, TX  
 
-🌐 [ratcliffcompanies.com](https://ratcliffcompanies.com/ratcliff-recovery-services/)  
 Google rating 5.0 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

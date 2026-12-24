@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/kj-integrated-services-llc-tx0145/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Garland, TX (Dallas County)
 * Address: 4906 Crestpoint Ln, Garland, TX
-* Phone: (945) 385-8757
 * Mold Assessment Company #ACO1267 (exp. 2027-01-21)
 * Mold Remediation Company #RCO1413 (exp. 2028-08-15)
 

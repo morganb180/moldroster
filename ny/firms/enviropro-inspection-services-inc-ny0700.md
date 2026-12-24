@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/enviropro-inspection-services-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Babylon, NY (Suffolk County)
 * Address: 43 Linda Ln, North Babylon, NY
-* Phone: (631) 559-5775
-* Email: info@enviropro-ny.com
-* Website: http://enviropro-ny.com/
 * Google rating: 5.0 from 73 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZZUT-SHMO (exp. 2028-01-31)
 

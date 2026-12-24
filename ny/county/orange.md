@@ -26,7 +26,6 @@ Licensed firm
 
 29 Booth Rd, Chester, NY  
 
-🌐 [mpwnyc.com](http://mpwnyc.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -78,7 +77,6 @@ Licensed firm
 
 39 Berwynn Rd Apt B8, Harriman, NY  
 
-🌐 [homeinspectionharriman.com](https://homeinspectionharriman.com/)  
 Google rating 5.0 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -144,7 +142,6 @@ Licensed firm
 
 70 Pleasant Hill Rd, Mountainville, NY  
 
-🌐 [tectonicengineering.com](https://www.tectonicengineering.com/)  
 Google rating 4.8 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -246,7 +243,6 @@ Licensed firm
 
 4 Gunsch Estate Dr, Newburgh, NY  
 
-🌐 [utopiarestoration.com](https://www.utopiarestoration.com/)  
 Google rating 5.0 (66 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -275,7 +271,6 @@ Licensed firm
 
 3 Forester Ave #49, Warwick, NY  
 
-🌐 [emsofny.com](http://emsofny.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -295,7 +290,6 @@ Licensed firm
 
 3 Contorino Way Bldg 2, Chester, NY  
 
-🌐 [beamenterprisesinc.com](https://www.beamenterprisesinc.com/about-2)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -311,7 +305,6 @@ Licensed firm
 
 2558 Route US 9W, Cornwall, NY  
 
-🌐 [allvacenviro.com](https://www.allvacenviro.com/contact-environmental-cleanup)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6Z5J8-SHMO (exp. 2028-03-31)  
@@ -362,7 +355,6 @@ Licensed firm
 
 449 E Main St, Middletown, NY  
 
-🌐 [lightspeedrestoration.com](https://lightspeedrestoration.com/orange-county-ny/)  
 Google rating 5.0 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -390,7 +382,6 @@ Licensed firm
 
 38 Raywood Dr 203, Monroe, NY  
 
-🌐 [envirocleaninginc.com](http://envirocleaninginc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6AS1G-SHMO (exp. 2028-08-31)  
@@ -405,7 +396,6 @@ Licensed firm
 
 2713 Route 17M, New Hampton, NY  
 
-🌐 [advanceddri.com](https://advanceddri.com/areas/new-york)  
 Google rating 4.7 (229 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -421,7 +411,6 @@ Licensed firm
 
 32 Walnut St, New Windsor, NY  
 
-🌐 [midvalleycontractors.com](https://midvalleycontractors.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -449,7 +438,6 @@ Licensed firm
 
 13 Venturi Rd, Slate hill, NY  
 
-🌐 [havenps.com](https://havenps.com/)  
 Google rating 4.3 (21 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -465,7 +453,6 @@ Licensed firm
 
 63 Waterbury Rd, Warwick, NY  
 
-🌐 [groundcontrolexcavatinginc.com](http://www.groundcontrolexcavatinginc.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/martinez-asbestos-and-environmental-c
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Helotes, TX (Bexar County)
 * Address: 9738 Sandie, Helotes, TX
-* Phone: (210) 365-6900
 * Mold Assessment Company #ACO1298 (exp. 2027-10-26)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0176

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/first-class-air-restoration-llc-tx038
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Crandall, TX (Kaufman County)
 * Address: 406 N 2nd St, Crandall, TX
-* Phone: (214) 797-4672
-* Email: info@firstclass-dfw.com
-* Website: http://firstclass-dfw.com/
 * Google rating: 5.0 from 102 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1492 (exp. 2027-11-16)
 

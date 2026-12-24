@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/doiggs-restoration-tx0375/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Royse City, TX (Rockwall County)
 * Address: 3918 Marlin Dr Suite A, Royse City, TX
-* Phone: (972) 771-5771
-* Email: doiggs@doiggs.com
-* Website: https://doiggs.com/
 * Google rating: 5.0 from 250 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1470 (exp. 2027-08-09)
 

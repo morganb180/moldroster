@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/breathepure-llc-ny0398/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 1304 Midland Ave Apt C70, Yonkers, NY
-* Phone: (845) 674-1719
 * Mold Remediation Contractor License (SH126) #25-64IL3-SHMO (exp. 2027-02-28)
 * Mold Assessment Contractor License (SH125) #25-64L76-SHMO (exp. 2027-02-28)
 

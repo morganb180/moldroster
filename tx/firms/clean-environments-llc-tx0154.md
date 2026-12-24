@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/clean-environments-llc-tx0154/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 2800 NE Loop 410 Suite 105, San Antonio, TX
-* Phone: (210) 349-7242
-* Email: cei@cleanenvironments.com
-* Website: http://www.cleanenvironments.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1276 (exp. 2027-04-28)
 

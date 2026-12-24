@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-puma-home-repair-painting-corp-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 3734 Laconia Ave Apt #1, Bronx, NY
-* Phone: (646) 210-6292
-* Website: http://www.thepumahomerepair.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UOYZ-SHMO (exp. 2027-09-30)
 

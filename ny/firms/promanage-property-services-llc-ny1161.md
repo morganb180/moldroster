@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/promanage-property-services-llc-ny116
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ballston Lake, NY (Saratoga County)
 * Address: 20 Hawkwood Ave 20 Hawkwood Ave, Ballston Lake, NY
-* Phone: (518) 860-8393
-* Website: https://promanagepropertyservices.com/
 * Google rating: 5.0 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69U99-SHMO (exp. 2028-07-31)
 

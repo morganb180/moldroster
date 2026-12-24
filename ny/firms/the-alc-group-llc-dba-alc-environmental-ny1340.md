@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-alc-group-llc-dba-alc-environment
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 158 W 27th St New York, New York, NY
-* Phone: (212) 675-5544
-* Email: info@alcenvironmental.com
-* Website: http://www.alcenvironmental.com/
 * Google rating: 3.9 from 9 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IXZO-SHMO (exp. 2028-01-31)
 * Mold Assessment Contractor License (SH125) #25-6IGKR-SHMO (exp. 2028-01-31)

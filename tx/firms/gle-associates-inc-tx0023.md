@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/gle-associates-inc-tx0023/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Tampa, FL
 * Address: 5405 Cypress Center Dr Suite 110 Attn Alexis Perez, Tampa, FL
-* Phone: (813) 241-8350
-* Email: info@gleassociates.com
-* Website: http://www.gleassociates.com/
 * Google rating: 3.8 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0166 (exp. 2028-04-14)
 

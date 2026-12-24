@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gbs-restoration-services-corp-dba-ser
 * Licensed by NYS DOL (New York State Department of Labor)
 * Valley Stream, NY (Nassau County)
 * Address: 333 W Merrick Rd, Unit B, Valley Stream, NY
-* Phone: (718) 553-7768
-* Website: http://www.servicemasterbygbs.com/
 * Mold Remediation Contractor License (SH126) #24-64YLV-SHMO (exp. 2026-12-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

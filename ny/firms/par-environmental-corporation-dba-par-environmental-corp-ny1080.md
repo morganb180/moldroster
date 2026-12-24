@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/par-environmental-corporation-dba-par
 * Licensed by NYS DOL (New York State Department of Labor)
 * Suffern, NY (Rockland County)
 * Address: 313 Spook Rock Rd, Suffern, NY
-* Phone: (845) 369-7500
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LSZK-SHMO (exp. 2028-01-31)
 

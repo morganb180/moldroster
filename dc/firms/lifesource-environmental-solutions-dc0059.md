@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/lifesource-environmental-solutions-dc
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 309-4084
-* Email: chris@thelifesourcesolution.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0059 (goes to LifeSource Environmental Solutions and up to 2 other nearby licensed pros)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/alpha-mold-inspectors-inc-ny0233/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Huntington Station, NY (Suffolk County)
 * Address: 205 Crombie St, Huntington Station, NY
-* Phone: (631) 704-5258
-* Email: alphamoldinspectors@gmail.com
-* Website: https://www.alphamoldinspectors.com/
 * Google rating: 5.0 from 184 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-64BV9-SHMO (exp. 2026-12-31)
 

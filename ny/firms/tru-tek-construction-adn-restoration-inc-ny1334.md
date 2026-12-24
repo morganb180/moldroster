@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tru-tek-construction-adn-restoration-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wantagh, NY (Nassau County)
 * Address: 3300 Merrick Rd, Wantagh, NY
-* Phone: (516) 785-2261
-* Email: richardd@trutekconstruction.com
-* Website: http://trutekconstruction.com/
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z19Q-SHMO (exp. 2028-03-31)
 

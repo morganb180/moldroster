@@ -24,7 +24,6 @@ Licensed firm
 
 356 Paradise Rd, Central Square, NY
 
-🌐 [gte4mold.com](http://gte4mold.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -41,7 +40,6 @@ Licensed firm
 
 2955 Lamson Rd, Phoenix, NY  
 
-🌐 [rockwellenv.com](https://rockwellenv.com/)  
 Google rating 4.7 (46 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -60,7 +58,6 @@ Licensed firm
 
 22 Gildner Rd, Central Square, NY  
 
-🌐 [north-country.pauldavis.com](https://north-country.pauldavis.com/)  
 Google rating 4.9 (141 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

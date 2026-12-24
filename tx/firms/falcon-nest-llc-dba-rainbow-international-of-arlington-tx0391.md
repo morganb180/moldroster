@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/falcon-nest-llc-dba-rainbow-internati
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 3101 Pleasant Valley Ln Suite D, Arlington, TX
-* Phone: (817) 419-3420
-* Website: https://rainbowrestores.com/arlington?cid=LSTL_RBW000202
 * Google rating: 4.5 from 43 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1502 (exp. 2028-09-28)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/bosley-management-llc-dba-3w-restorat
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Haltom City, TX (Tarrant County)
 * Address: 6413 Midway Rd Suite B, Haltom City, TX
-* Phone: (817) 632-1555
-* Email: info@3wrestoration.com
-* Website: http://www.3wrestoration.com/
 * Google rating: 4.5 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1259 (exp. 2028-05-19)
 

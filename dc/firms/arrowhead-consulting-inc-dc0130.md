@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/arrowhead-consulting-inc-dc0130/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (240) 832-5900
-* Email: rustyahc@aol.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0130 (goes to Arrowhead Consulting Inc. and up to 2 other nearby licensed pros)
 

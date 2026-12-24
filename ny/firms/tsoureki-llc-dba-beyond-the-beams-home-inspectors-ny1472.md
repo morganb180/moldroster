@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/tsoureki-llc-dba-beyond-the-beams-hom
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bayside, NY (Queens County)
 * Address: 215-02 23rd Rd, Bayside, NY
-* Phone: (718) 406-1226
-* Email: dennis@beyondthebeams.com
-* Website: http://www.beyondthebeams.com/
 * Google rating: 5.0 from 147 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TKJY-SHMO (exp. 2027-10-31)
 

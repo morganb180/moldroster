@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ground-control-excavating-inc-ny0732/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Warwick, NY (Orange County)
 * Address: 63 Waterbury Rd, Warwick, NY
-* Phone: (845) 661-8118
-* Website: http://www.groundcontrolexcavatinginc.com/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z7P6-SHMO (exp. 2028-04-30)
 

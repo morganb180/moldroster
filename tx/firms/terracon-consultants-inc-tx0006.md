@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/terracon-consultants-inc-tx0006/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 1801 Handley Ederville Rd, Fort Worth, TX
-* Phone: (817) 268-8600
-* Email: corporate@terracon.com
-* Website: http://www.terracon.com/
 * Google rating: 4.3 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0117 (exp. 2028-03-14)
 

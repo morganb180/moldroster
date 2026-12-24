@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/sandow-construction-inc-dc0060/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 322-1446
-* Email: glenda@sandowconstruction.com
-* Website: https://sandowconstruction.com/contact-us/
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

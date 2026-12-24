@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/united-water-restoration-group-of-the
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 33011 Tamina Rd Suite A, Magnolia, TX
-* Phone: (281) 297-8500
-* Website: https://uwrgthewoodlandstx.com/
 * Google rating: 5.0 from 106 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1740 (exp. 2027-11-18)
 

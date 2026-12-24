@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/defash-global-resources-inc-ny0307/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 1054 E 223rd St, Bronx, NY
-* Phone: (347) 607-1422
 * Mold Remediation Contractor License (SH126) #25-6TOFS-SHMO (exp. 2027-02-28)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0307

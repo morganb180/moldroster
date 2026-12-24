@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/disaster-cleanup-services-inc-ny0433/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 1556 Ocean Ave, Bohemia, NY
-* Phone: (631) 901-8856
-* Website: http://4disasters.com/
 * Google rating: 5.0 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z16G-SHMO (exp. 2028-04-30)
 

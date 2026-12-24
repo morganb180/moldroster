@@ -41,7 +41,6 @@ Licensed firm
 
 3333 County Rd 119 Suite 96, Hutto, TX  
 
-🌐 [beaverdamwr.com](https://www.beaverdamwr.com/)  
 Google rating 4.8 (33 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -58,7 +57,6 @@ Licensed firm
 
 101 Tradesmen Dr, Hutto, TX  
 
-🌐 [contractorsinc.com](https://contractorsinc.com/)  
 Google rating 4.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -74,7 +72,6 @@ Licensed firm
 
 118 Campos Dr, Hutto, TX  
 
-🌐 [jsgbiocleanse.com](https://jsgbiocleanse.com/)  
 Google rating 5.0 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

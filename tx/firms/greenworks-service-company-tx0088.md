@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/greenworks-service-company-tx0088/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 4848 Lemmon Ave # 613, Dallas, TX
-* Phone: (855) 349-6757
 * Mold Assessment Company #ACO1162 (exp. 2028-06-06)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0088

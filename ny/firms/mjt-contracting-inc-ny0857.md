@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mjt-contracting-inc-ny0857/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 605 W Genesee St Suite 605, Syracuse, NY
-* Phone: (315) 877-1885
-* Website: https://www.mjtenv.com/services
 * Google rating: 5.0 from 72 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LD57-SHMO (exp. 2027-10-31)
 

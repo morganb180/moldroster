@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/resto-corp-ny1181/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Chestnut Ridge, NY (Rockland County)
 * Address: 628 Chestnut Ridge Rd, Chestnut Ridge, NY
-* Phone: (845) 352-4200
-* Website: https://restocorp.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z6LA-SHMO (exp. 2028-06-30)
 

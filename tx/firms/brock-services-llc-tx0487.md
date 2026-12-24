@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/brock-services-llc-tx0487/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 777 N Eldridge Pkwy Suite 900, Houston, TX
-* Phone: (281) 807-8200
-* Website: http://www.brockgroup.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1657 (exp. 2028-09-15)
 

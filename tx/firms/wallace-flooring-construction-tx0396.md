@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/wallace-flooring-construction-tx0396/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 12543 Wetmore Rd, San Antonio, TX
-* Phone: (210) 494-0015
-* Website: https://alamoflooringconstruction.com/
 * Google rating: 3.5 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1516 (exp. 2028-04-21)
 

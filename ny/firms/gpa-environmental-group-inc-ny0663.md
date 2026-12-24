@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gpa-environmental-group-inc-ny0663/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glen Cove, NY (Nassau County)
 * Address: 46 Titus Rd, Glen Cove, NY
-* Phone: (917) 244-4005
-* Website: https://gpagroup.nyc/contact/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TJFG-SHMO (exp. 2027-02-28)
 

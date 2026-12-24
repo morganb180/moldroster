@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/hillmann-consulting-llc-dc0047/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (908) 347-3076
-* Email: rpaterno@hillmannconsulting.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0047 (goes to Hillmann Consulting, LLC and up to 2 other nearby licensed pros)
 

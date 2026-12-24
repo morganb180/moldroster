@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/armor-mold-remediation-llc-ny0245/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Kingston, NY (Ulster County)
 * Address: 844 Nicholas Ave, Kingston, NY
-* Phone: (845) 481-5200
-* Website: https://armormoldremediation.com/
 * Google rating: 4.9 from 30 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65VOD-SHMO (exp. 2027-04-30)
 

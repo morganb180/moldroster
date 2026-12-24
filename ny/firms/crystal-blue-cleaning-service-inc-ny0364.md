@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/crystal-blue-cleaning-service-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmsford, NY (Westchester County)
 * Address: 200 Clearbrook Rd Suite 134, Elmsford, NY
-* Phone: (914) 963-5883
-* Email: info@crystalbluecleaning.com
-* Website: https://crystalbluecleaning.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63JUS-SHMO (exp. 2026-11-30)
 

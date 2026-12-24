@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/king-david-services-inc-ny0902/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Valley Stream, NY (Nassau County)
 * Address: 847 Oliver Ave, Valley Stream, NY
-* Phone: (516) 888-5512
 * Mold Remediation Contractor License (SH126) #25-6ueb7-shmo (exp. 2027-07-31)
 * Mold Assessment Contractor License (SH125) #26-6AL45-SHMO (exp. 2028-05-31)
 

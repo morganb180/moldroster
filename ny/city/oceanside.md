@@ -28,7 +28,6 @@ Licensed firm
 
 170 Carlou Ct, Oceanside, NY  
 
-🌐 [newyorkhouseinspectors.com](http://newyorkhouseinspectors.com/)  
 Google rating 5.0 (278 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -46,7 +45,6 @@ Licensed firm
 
 112 Mott St, Oceanside, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-long-beach-oceanside)  
 Google rating 4.7 (35 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -74,7 +72,6 @@ Licensed firm
 
 3670 W Oceanside Rd, Oceanside, NY  
 
-🌐 [justrightrestoration.com](http://justrightrestoration.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

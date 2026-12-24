@@ -24,7 +24,6 @@ Licensed firm
 
 1245 W Cardinal Dr, Beaumont, TX  
 
-🌐 [allpointsenviro.com](https://allpointsenviro.com/contact-us)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -40,7 +39,6 @@ Licensed firm
 
 5610 Old Dowlen Rd, Beaumont, TX  
 
-🌐 [legendaryinspections.com](https://www.legendaryinspections.com/)  
 Google rating 4.9 (175 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -168,7 +166,6 @@ Licensed firm
 
 3050 E Pkwy St, Groves, TX  
 
-🌐 [bosscontractingtx.com](https://www.bosscontractingtx.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -208,7 +205,6 @@ Licensed firm
 
 5215 N Twin City Hwy, Port Arthur, TX  
 
-🌐 [action-restoration.com](http://www.action-restoration.com/)  
 Google rating 4.8 (23 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

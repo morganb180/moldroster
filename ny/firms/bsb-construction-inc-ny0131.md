@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/bsb-construction-inc-ny0131/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Milton, NY (Ulster County)
 * Address: 1613 Route 9W, Milton, NY
-* Phone: (845) 462-5236
 * Google rating: 4.1 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-644VB-SHMO (exp. 2027-02-28)
 

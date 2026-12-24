@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/hill-country-restoration-inc-tx0380/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Comal County)
 * Address: 9329 Schoenthal Rd Suite 2, San Antonio, TX
-* Phone: (830) 542-6300
-* Website: https://restoration1texashillcountry.com/
 * Google rating: 4.9 from 286 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1480 (exp. 2027-10-06)
 

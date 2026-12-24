@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/jenkins-environmental-services-tx0316
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Chantilly, VA (Out of State/unknown County)
 * Address: 3750 Centerview Dr, Chantilly, VA
-* Phone: (888) 777-9742
-* Website: https://jenkinsenvironmentalservices.com/northern-virginia
 * Google rating: 5.0 from 70 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1331 (exp. 2028-05-13)
 

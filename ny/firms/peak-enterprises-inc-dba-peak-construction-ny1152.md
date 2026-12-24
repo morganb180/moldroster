@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/peak-enterprises-inc-dba-peak-constru
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fishkill, NY (Dutchess County)
 * Address: 164 Old Route 9, Fishkill, NY
-* Phone: (845) 896-5496
-* Website: https://www.peakconstruction.biz/
 * Google rating: 4.5 from 118 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZU8O-SHMO (exp. 2028-03-31)
 

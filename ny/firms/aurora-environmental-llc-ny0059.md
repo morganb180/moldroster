@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/aurora-environmental-llc-ny0059/
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Seneca, NY (Erie County)
 * Address: 1500 Union Rd, Suite 202, West Seneca, NY
-* Phone: (716) 608-6803
-* Email: johnp@auroraenviro.com
-* Website: http://www.auroraenviro.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AEOF-SHMO (exp. 2028-03-31)
 

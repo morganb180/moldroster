@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/rimkus-consulting-group-inc-tx0005/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 12140 Wickchester Ln Suite 300, Houston, TX
-* Phone: (210) 647-8400
-* Website: https://rimkus.com/locations/san-antonio
 * Mold Assessment Company #ACO0115 (exp. 2027-10-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

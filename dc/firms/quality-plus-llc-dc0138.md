@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/quality-plus-llc-dc0138/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 523-9942
-* Email: Kaismith4000@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0138 (goes to QUALITY PLUS LLC and up to 2 other nearby licensed pros)
 

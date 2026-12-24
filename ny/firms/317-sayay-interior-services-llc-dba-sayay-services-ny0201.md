@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/317-sayay-interior-services-llc-dba-s
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brentwood, NY (Suffolk County)
 * Address: 59 Gates Ave, Brentwood, NY
-* Phone: (631) 720-3351
 * Mold Remediation Contractor License (SH126) #26-6SBKG-SHMO (exp. 2028-04-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0201

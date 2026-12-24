@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/jvn-restoration-inc-ny0757/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 101 Ellis St Suite 11, Staten Island, NY
-* Phone: (718) 605-6256
 * Google rating: 4.2 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LLAI-SHMO (exp. 2028-01-31)
 

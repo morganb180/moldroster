@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/gobbell-hays-partners-inc-tx0024/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 401 E Sonterra Blvd Suite 375, San Antonio, TX
-* Phone: (210) 824-5600
-* Email: hello@ghp1.com
-* Website: http://www.ghp1.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0184 (exp. 2027-05-12)
 

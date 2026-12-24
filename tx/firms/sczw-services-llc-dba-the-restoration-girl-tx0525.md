@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/sczw-services-llc-dba-the-restoration
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 5880 Inwood Dr 2017, Houston, TX
-* Phone: (713) 714-7312
 * Mold Remediation Company #RCO1697 (exp. 2027-05-29)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0525

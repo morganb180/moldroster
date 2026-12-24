@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/disaster-recovery-consultants-tx0126/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Waxahachie, TX (Ellis County)
 * Address: 131 Spider Rd, Waxahachie, TX
-* Phone: (817) 939-4706
 * Mold Assessment Company #ACO1238 (exp. 2027-09-07)
 * Mold Remediation Company #RCO1633 (exp. 2028-06-25)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/action-restoration-inc-tx0218/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Port Arthur, TX (Jefferson County)
 * Address: 5215 N Twin City Hwy, Port Arthur, TX
-* Phone: (409) 962-1647
-* Website: http://www.action-restoration.com/
 * Google rating: 4.8 from 23 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0148 (exp. 2028-03-17)
 

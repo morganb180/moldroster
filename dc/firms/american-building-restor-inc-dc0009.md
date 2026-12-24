@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/american-building-restor-inc-dc0009/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (571) 513-9291
-* Email: management@newabr.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0009 (goes to American Building Restor, Inc and up to 2 other nearby licensed pros)
 

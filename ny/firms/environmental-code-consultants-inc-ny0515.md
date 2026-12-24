@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-code-consultants-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 417 5th Ave 8th Floor, New York, NY
-* Phone: (646) 476-4736
-* Email: info@ecc-ny.com
-* Website: https://www.ecc-ny.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IESB-SHMO (exp. 2027-12-31)
 

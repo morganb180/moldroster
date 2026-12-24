@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/berwen-contracting-co-inc-ny0127/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 601 Wales Ave, Bronx, NY
-* Phone: (718) 402-3800
-* Email: info@berwencontracting.com
-* Website: http://www.berwencontracting.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UJQH-SHMO (exp. 2027-04-30)
 

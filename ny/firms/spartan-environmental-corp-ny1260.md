@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/spartan-environmental-corp-ny1260/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 670 Maple St, Rochester, NY
-* Phone: (585) 794-1095
-* Email: scott@spartanenv.com
-* Website: http://www.spartanenv.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-69AHI-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #26-691AZ-SHMO (exp. 2028-07-31)

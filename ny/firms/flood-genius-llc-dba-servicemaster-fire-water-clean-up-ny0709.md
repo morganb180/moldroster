@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/flood-genius-llc-dba-servicemaster-fi
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brentwood, NY (Suffolk County)
 * Address: 26 Cain Dr, Brentwood, NY
-* Phone: (631) 670-6445
-* Website: http://www.smfireandwatercleanup.com/
 * Google rating: 5.0 from 49 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I3LG-SHMO (exp. 2028-01-31)
 

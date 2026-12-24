@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/border-demolition-and-environmental-i
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 1004 Diesel Dr, El Paso, TX
-* Phone: (915) 860-8855
-* Email: raul@borderdemo-enviro.com
-* Website: http://www.borderdemo-enviro.com/
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1026 (exp. 2028-06-24)
 

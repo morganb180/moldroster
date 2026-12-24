@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/freshstep-mold-remediation-dc0126/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (240) 551-6802
-* Email: freshstepinfo@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0126 (goes to FRESHSTEP MOLD REMEDIATION and up to 2 other nearby licensed pros)
 

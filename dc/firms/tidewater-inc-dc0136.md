@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/tidewater-inc-dc0136/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (410) 567-6948
-* Email: jason.gauthier@tideh2o.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0136 (goes to Tidewater Inc. and up to 2 other nearby licensed pros)
 

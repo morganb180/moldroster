@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/converse-laboratories-inc-ny0478/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Watertown, NY (Jefferson County)
 * Address: 800 Starbuck Ave, Suite B101, Watertown, NY
-* Phone: (315) 788-8388
-* Email: customerservice3@converselabs.com
-* Website: https://www.converselabs.com/
 * Google rating: 4.2 from 21 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SICG-SHMO (exp. 2028-03-31)
 

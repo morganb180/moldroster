@@ -57,7 +57,6 @@ Licensed firm
 
 3701 W Plano Pkwy Suite 150, Plano, TX  
 
-🌐 [farmereg.com](http://www.farmereg.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO0190 (exp. 2027-04-01)  
@@ -72,7 +71,6 @@ Licensed firm
 
 2740 Dallas Pkwy Suite 220, Plano, TX  
 
-🌐 [nelsonforensics.com](https://www.nelsonforensics.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1173 (exp. 2028-07-21)  
@@ -87,7 +85,6 @@ Licensed firm
 
 800 Fulgham Rd Suite 27, Plano, TX  
 
-🌐 [myalldry.com](https://www.myalldry.com/north-dallas-texas/)  
 Google rating 5.0 (40 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

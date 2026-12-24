@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/crown-environmental-llc-ny0424/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Stony Point, NY (Rockland County)
 * Address: 26 N Mountain View Mhp, Stony Point, NY
-* Phone: (845) 656-6909
-* Website: https://www.crownenv.com/
 * Google rating: 5.0 from 97 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UWFW-SHMO (exp. 2027-09-30)
 

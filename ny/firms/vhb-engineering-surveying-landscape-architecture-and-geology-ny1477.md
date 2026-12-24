@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/vhb-engineering-surveying-landscape-a
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: One Penn Plaza Suite 715, New York, NY
-* Phone: (631) 787-3400
-* Email: eeo@vhb.com
-* Website: https://www.vhb.com/
 * Google rating: 4.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6A8KE-SHMO (exp. 2028-05-31)
 

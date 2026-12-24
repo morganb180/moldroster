@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/caysea-contracting-corp-ny0346/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 65 Allendale Rd, Buffalo, NY
-* Phone: (716) 677-4858
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6UFFK-SHMO (exp. 2027-09-30)
 

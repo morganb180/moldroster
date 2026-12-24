@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/ensolum-llc-tx0079/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 8330 Lbj Fwy Suite 830, Dallas, TX
-* Phone: (214) 364-8142
-* Website: http://www.ensolum.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1138 (exp. 2028-02-07)
 

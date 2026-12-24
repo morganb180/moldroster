@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/geo-environmental-co-inc-ny0725/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yorktown Heights, NY (Westchester County)
 * Address: 170 Loder Rd, Yorktown Heights, NY
-* Phone: (914) 962-1086
-* Email: info@geoenv.us
-* Website: https://www.geoenv.us/
 * Google rating: 5.0 from 38 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LCJ7-SHMO (exp. 2027-10-31)
 

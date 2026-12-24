@@ -38,7 +38,6 @@ Licensed firm
 
 516 Forest Trl, Argyle, TX  
 
-🌐 [precisionenviro.net](https://precisionenviro.net/locations/precision-environmental-service-flower-mound-tx/)  
 Google rating 3.9 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -54,7 +53,6 @@ Licensed firm
 
 400 W Oak St Suite 305, Denton, TX  
 
-🌐 [aspenintegrity.com](https://www.aspenintegrity.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1248 (exp. 2028-02-29)  
@@ -69,7 +67,6 @@ Licensed firm
 
 PO Box 886, Denton, TX  
 
-🌐 [theprovidentgroup.com](http://theprovidentgroup.com/)  
 Google rating 4.9 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -109,7 +106,6 @@ Licensed firm
 
 4400 State Hwy 121 Suite 300-1228, Lewisville, TX  
 
-🌐 [iaqrx.com](https://iaqrx.com/)  
 Google rating 5.0 (221 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -125,7 +121,6 @@ Licensed firm
 
 1625 Clarendon Dr, Lewisville, TX  
 
-🌐 [gifservices.net](http://www.gifservices.net/)  
 Google rating 4.7 (13 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -817,7 +812,6 @@ Licensed firm
 
 1612 Gold Mine Trl, Aubrey, TX  
 
-🌐 [sswaterrestoration.com](https://sswaterrestoration.com/services/water-damage-restoration/krugerville-tx/)  
 Google rating 5.0 (110 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -845,7 +839,6 @@ Licensed firm
 
 3323 Sam Rayburn Run, Carrollton, TX  
 
-🌐 [alphaabatementsolutions.net](http://alphaabatementsolutions.net/)  
 Google rating 5.0 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -861,7 +854,6 @@ Licensed firm
 
 4912 Dozier Rd, Carrollton, TX  
 
-🌐 [edrs-inc.com](http://www.edrs-inc.com/)  
 Google rating 4.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -889,7 +881,6 @@ Licensed firm
 
 1001 Long Prairie Rd Suite 300, Flower Mound, TX  
 
-🌐 [greenlightrestoration.com](http://greenlightrestoration.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

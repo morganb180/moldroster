@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/trc-environmental-corporation-tx0071/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 505 E Huntland Dr Suite 250, Austin, TX
-* Phone: (512) 329-6080
-* Email: trcpoweracademy@trccompanies.com
-* Website: https://www.trccompanies.com/offices/austin-tx-78752/
 * Google rating: 3.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1125 (exp. 2027-09-27)
 

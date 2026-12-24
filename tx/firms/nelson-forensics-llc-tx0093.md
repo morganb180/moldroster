@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/nelson-forensics-llc-tx0093/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Plano, TX (Collin County)
 * Address: 2740 Dallas Pkwy Suite 220, Plano, TX
-* Phone: (469) 429-9000
-* Email: expert@nelsonforensics.com
-* Website: https://www.nelsonforensics.com/
 * Mold Assessment Company #ACO1173 (exp. 2028-07-21)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

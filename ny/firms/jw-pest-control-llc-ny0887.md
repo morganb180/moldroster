@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/jw-pest-control-llc-ny0887/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmhurst, NY (Queens County)
 * Address: 8510 Elmhurst Ave Apt 6A, Elmhurst, NY
-* Phone: (917) 868-3004
 * Google rating: 5.0 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66TRG-SHMO (exp. 2028-04-30)
 

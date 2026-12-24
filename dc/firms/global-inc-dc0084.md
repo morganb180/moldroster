@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/global-inc-dc0084/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 693-8392
-* Email: udithaf@gciusa.biz
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0084 (goes to Global Inc and up to 2 other nearby licensed pros)
 

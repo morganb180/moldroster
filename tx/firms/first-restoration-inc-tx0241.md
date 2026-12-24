@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/first-restoration-inc-tx0241/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: PO Box 173307, Arlington, TX
-* Phone: (817) 557-6810
-* Website: https://firstrestore.com/
 * Google rating: 3.8 from 46 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1000 (exp. 2027-06-21)
 

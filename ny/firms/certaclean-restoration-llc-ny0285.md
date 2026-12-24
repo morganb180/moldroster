@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/certaclean-restoration-llc-ny0285/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Sea Cliff, NY (Nassau County)
 * Address: 400 Glen Cove Ave, Sea Cliff, NY
-* Phone: (516) 507-9211
-* Email: info@certacleanrestoration.com
-* Website: http://certacleanrestoration.com/
 * Google rating: 5.0 from 25 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-646XL-SHMO (exp. 2027-03-31)
 

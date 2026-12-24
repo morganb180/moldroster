@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/texinspec-inc-tx0124/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * North Richland Hills, TX (Tarrant County)
 * Address: 6709 Meadow Crest Dr, North Richland Hills, TX
-* Phone: (817) 265-5452
-* Email: clientcare@texinspec.com
-* Website: https://texinspec.com/
 * Google rating: 4.8 from 1210 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1236 (exp. 2027-07-12)
 

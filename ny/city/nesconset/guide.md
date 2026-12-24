@@ -68,7 +68,6 @@ Licensed firm
 
 22 Southern Blvd Suite 104, Nesconset, NY  
 
-🌐 [jsfirefloodmold.com](https://jsfirefloodmold.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6SV3A-SHMO (exp. 2028-02-29)  
@@ -83,7 +82,6 @@ Licensed firm
 
 106 Lake Ave S Unit 3, Nesconset, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-greater-smithtown)  
 Google rating 4.9 (114 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

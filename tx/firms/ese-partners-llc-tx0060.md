@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/ese-partners-llc-tx0060/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Katy, TX (Harris County)
 * Address: 2002 W Grand Pkwy N Suite 140, Katy, TX
-* Phone: (281) 501-6100
-* Email: houstonsupport@esepartners.com
-* Website: http://www.esepartners.com/
 * Google rating: 4.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1089 (exp. 2027-03-18)
 

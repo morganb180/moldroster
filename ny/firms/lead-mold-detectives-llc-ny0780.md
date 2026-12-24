@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/lead-mold-detectives-llc-ny0780/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glen Head, NY (Nassau County)
 * Address: 2 Quail Path, Glen Head, NY
-* Phone: (516) 707-5469
 * Mold Remediation Contractor License (SH126) #25-64XAO-SHMO (exp. 2027-03-31)
 * Mold Assessment Contractor License (SH125) #25-65BSU-SHMO (exp. 2027-03-31)
 

@@ -41,7 +41,6 @@ Licensed firm
 
 66-47 Grand Ave 2nd Floor, Maspeth, NY  
 
-🌐 [aesnys.com](https://aesnys.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -87,7 +86,6 @@ Licensed firm
 
 5430 44th St, Maspeth, NY  
 
-🌐 [maspethenvironmental.com](https://www.maspethenvironmental.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #24-63L75-SHMO (exp. 2026-11-30)  
@@ -114,7 +112,6 @@ Licensed firm
 
 51-05 Flushing Ave Suite 405, Maspeth, NY  
 
-🌐 [nyinsulates.com](http://www.nyinsulates.com/)  
 Google rating 4.2 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

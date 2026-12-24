@@ -45,7 +45,6 @@ Licensed firm
 
 16111 Mary Ann St, Cypress, TX  
 
-🌐 [1strateinspections.com](https://1strateinspections.com/)  
 Google rating 4.9 (2,399 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -85,7 +84,6 @@ Licensed firm
 
 14639 Fallbrook Dr Suite 100, Cypress, TX  
 
-🌐 [firereconstructioninc.com](https://firereconstructioninc.com/)  
 Google rating 4.8 (286 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

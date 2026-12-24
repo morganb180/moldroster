@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/elite-h-renovation-llc-ny0319/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 161 Saw Mill River Rd Suite 208, Yonkers, NY
-* Phone: (347) 535-7742
-* Website: https://sites.google.com/view/elitehrenovationlanding/home
 * Google rating: 4.7 from 61 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64XXK-SHMO (exp. 2027-01-31)
 

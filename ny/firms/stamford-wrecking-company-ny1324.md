@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/stamford-wrecking-company-ny1324/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Trumbull, CT (Connecticut Metropolitan County)
 * Address: 30 Nutmeg Dr, Trumbull, CT
-* Phone: (203) 456-2924
-* Website: https://stamfordwrecking.com/
 * Google rating: 3.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TJK4-SHMO (exp. 2027-10-31)
 

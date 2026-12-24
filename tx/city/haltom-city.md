@@ -100,7 +100,6 @@ Licensed firm
 
 6413 Midway Rd Suite B, Haltom City, TX  
 
-🌐 [3wrestoration.com](http://www.3wrestoration.com/)  
 Google rating 4.5 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -116,7 +115,6 @@ Licensed firm
 
 5960 Lower Birdville Rd C3, Haltom City, TX  
 
-🌐 [jdrrestoration.com](https://jdrrestoration.com/)  
 Google rating 4.9 (292 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

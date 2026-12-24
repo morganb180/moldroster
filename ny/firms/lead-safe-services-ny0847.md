@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/lead-safe-services-ny0847/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 977 Morris Park Ave, Bronx, NY
-* Phone: (718) 404-7721
 * Mold Assessment Contractor License (SH125) #26-66JTF-SHMO (exp. 2028-03-31)
 * Mold Remediation Contractor License (SH126) #26-66JTG-SHMO (exp. 2028-03-31)
 

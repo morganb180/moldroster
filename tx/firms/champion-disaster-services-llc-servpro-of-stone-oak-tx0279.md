@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/champion-disaster-services-llc-servpr
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 18847 Redland Rd Suite 103, San Antonio, TX
-* Phone: (210) 858-9696
-* Website: https://www.servpro.com/locations/tx/servpro-of-stone-oak
 * Google rating: 5.0 from 203 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1243 (exp. 2028-01-05)
 

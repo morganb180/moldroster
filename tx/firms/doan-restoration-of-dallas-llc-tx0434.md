@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/doan-restoration-of-dallas-llc-tx0434
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Fort Worth, TX (Tarrant County)
 * Address: 5325 Malibu St, Fort Worth, TX
-* Phone: (586) 770-4078
 * Mold Remediation Company #RCO1575 (exp. 2027-07-06)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0434

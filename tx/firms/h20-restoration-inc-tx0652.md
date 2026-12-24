@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/h20-restoration-inc-tx0652/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 16011 Hollister St Suite D, Houston, TX
-* Phone: (760) 797-5763
-* Email: mike@h20rsco.com
-* Website: https://www.h20rsco.com/
 * Google rating: 4.8 from 70 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1826 (exp. 2028-09-16)
 

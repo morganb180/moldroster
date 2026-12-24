@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-s-a-r-international-corp-ny0143/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 491 Wild Ave, Staten Island, NY
-* Phone: (917) 807-6745
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-693H9-SHMO (exp. 2028-08-31)
 

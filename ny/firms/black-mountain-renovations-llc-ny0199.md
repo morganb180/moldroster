@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/black-mountain-renovations-llc-ny0199
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 2419 Crotona Ave, Bronx, NY
-* Phone: (718) 220-3439
 * Mold Remediation Contractor License (SH126) #26-6ZD61-SHMO (exp. 2028-02-29)
 * Mold Assessment Contractor License (SH125) #26-6ZD6S-SHMo (exp. 2028-02-29)
 

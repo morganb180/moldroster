@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/sky-laundry-systems-corp-ny1445/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Jamaica, NY (Queens County)
 * Address: 86-15 Ava Pl 4E, Jamaica, NY
-* Phone: (718) 639-7070
-* Email: hello@skylaundry.com
-* Website: http://www.skylaundry.com/
 * Google rating: 3.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZABT-SHMO (exp. 2028-05-31)
 

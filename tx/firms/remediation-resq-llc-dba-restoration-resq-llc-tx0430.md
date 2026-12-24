@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/remediation-resq-llc-dba-restoration-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Stafford, TX (Fort Bend County)
 * Address: 10202 Mula Cir Suite A, Stafford, TX
-* Phone: (281) 777-7872
-* Email: info@restorationresq.com
-* Website: http://www.restorationresq.com/
 * Google rating: 4.7 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1569 (exp. 2027-04-19)
 

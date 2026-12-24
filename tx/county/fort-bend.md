@@ -24,7 +24,6 @@ Licensed firm
 
 3107 Meadowcreek Dr, Missouri City, TX  
 
-🌐 [noble1inspection.com](http://www.noble1inspection.com/)  
 Google rating 5.0 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -649,7 +648,6 @@ Licensed firm
 
 1306 Fm 1092 Rd Suite 509, Missouri City, TX  
 
-🌐 [restorerenew.co](http://www.restorerenew.co/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -701,7 +699,6 @@ Licensed firm
 
 10202 Mula Cir Suite A, Stafford, TX  
 
-🌐 [restorationresq.com](http://www.restorationresq.com/)  
 Google rating 4.7 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -729,7 +726,6 @@ Licensed firm
 
 13004 Murphy Rd Suite 218, Stafford, TX  
 
-🌐 [topstarairpros.com](https://www.topstarairpros.com/)  
 Google rating 5.0 (416 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

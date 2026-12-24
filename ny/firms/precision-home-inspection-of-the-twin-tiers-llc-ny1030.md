@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/precision-home-inspection-of-the-twin
 * Licensed by NYS DOL (New York State Department of Labor)
 * Horseheads, NY (Chemung County)
 * Address: Grand Central Ave, Horseheads, NY
-* Phone: (607) 426-6242
-* Email: info@precisioninspect.com
-* Website: http://www.precisioninspect.com/
 * Google rating: 4.9 from 628 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TQEJ-SHMO (exp. 2027-05-31)
 

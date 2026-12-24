@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/hi-tech-cleaning-services-inc-ny0553/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 4 Executive Plaza, Suite 132, Yonkers, NY
-* Phone: (914) 423-4600
-* Website: https://hitechcleaningservices.com/
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6TXFG-SHMO (exp. 2027-05-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/1st-rate-inspections-tx0081/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cypress, TX (Harris County)
 * Address: 16111 Mary Ann St, Cypress, TX
-* Phone: (832) 567-5791
-* Email: clientcare@1strateinspections.com
-* Website: https://1strateinspections.com/
 * Google rating: 4.9 from 2399 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1144 (exp. 2028-03-07)
 

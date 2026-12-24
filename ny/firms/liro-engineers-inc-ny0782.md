@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/liro-engineers-inc-ny0782/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syosset, NY (Nassau County)
 * Address: 3 Aerial Way, Syosset, NY
-* Phone: (516) 595-2900
 * Mold Assessment Contractor License (SH125) #26-6SYNH-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/upstate-mold-remediation-llc-ny1417/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Gansevoort, NY (Saratoga County)
 * Address: 367 Ruggles Rd, Gansevoort, NY
-* Phone: (518) 986-1524
-* Email: adam@upstatemoldremediation.com
-* Website: https://upstatemoldremediation.com/
 * Google rating: 5.0 from 19 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67PEL-SHMO (exp. 2027-12-31)
 

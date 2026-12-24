@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/angstrom-testing-services-l-l-c-ny011
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rockville Centre, NY (Nassau County)
 * Address: 30 Hempstead Ave, S4, Rockville Centre, NY
-* Phone: (516) 724-4574
-* Email: angstromtesting@gmail.com
-* Website: https://angstrommold.com/locations/rockville-center-ny-11570/
 * Google rating: 5.0 from 47 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6A3DQ-SHMO (exp. 2028-07-31)
 

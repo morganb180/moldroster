@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/saini-construction-corp-ny1436/
 * Licensed by NYS DOL (New York State Department of Labor)
 * South Richmond Hill, NY (Queens County)
 * Address: 9418 129th St, South Richmond Hill, NY
-* Phone: (718) 441-5589
 * Google rating: 4.7 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65FS1-SHMO (exp. 2027-03-31)
 

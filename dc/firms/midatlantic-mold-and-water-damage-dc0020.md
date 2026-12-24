@@ -9,9 +9,6 @@ canonical: https://moldroster.com/dc/firms/midatlantic-mold-and-water-damage-dc0
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 418-5978
-* Email: info@moldandwaterdamageservices.com
-* Website: https://midatlantichandymanservices.com/remodeling-home-improvement-services-in-silver-spring-md/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/airmd-inc-tx0172/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Dallas, TX
 * Address: 3626 N Hall St Suite 610, Dallas, TX
-* Phone: (214) 377-6093
-* Email: info@airmd.com
-* Website: https://airmd.com/areas-served/texas/dallas/
 * Mold Assessment Company #ACO1294 (exp. 2027-09-08)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

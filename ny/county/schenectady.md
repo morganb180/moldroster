@@ -62,7 +62,6 @@ Licensed firm
 
 1A Concord Dr, Schenectady, NY  
 
-🌐 [enoshomeinspections.com](https://enoshomeinspections.com/)  
 Google rating 4.9 (64 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -78,7 +77,6 @@ Licensed firm
 
 18 Cherry Ln, Schenectady, NY  
 
-🌐 [gumshoe-home-inspections.com](https://gumshoe-home-inspections.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -119,7 +117,6 @@ Licensed firm
 
 2539 Albany St, Schenectady, NY  
 
-🌐 [4spectrum.com](http://www.4spectrum.com/)  
 Google rating 5.0 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -163,7 +160,6 @@ Licensed firm
 
 1161 Curry Rd, Schenectady, NY  
 
-🌐 [accuratepestcontrolny.com](http://accuratepestcontrolny.com/)  
 Google rating 4.9 (188 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -179,7 +175,6 @@ Licensed firm
 
 1161 Curry Rd, Schenectady, NY  
 
-🌐 [accuratewaterandfire.com](https://accuratewaterandfire.com/)  
 Google rating 5.0 (30 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -195,7 +190,6 @@ Licensed firm
 
 1710 Erie Blvd, Schenectady, NY  
 
-🌐 [martin-env.com](https://www.martin-env.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

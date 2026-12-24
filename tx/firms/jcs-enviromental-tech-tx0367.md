@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/jcs-enviromental-tech-tx0367/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Roanoke, TX (Denton County)
 * Address: 2029 Churchill Downs Ln, Roanoke, TX
-* Phone: (817) 320-8539
 * Mold Remediation Company #RCO1454 (exp. 2027-03-21)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0367

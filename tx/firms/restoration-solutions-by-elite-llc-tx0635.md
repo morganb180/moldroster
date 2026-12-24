@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/restoration-solutions-by-elite-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Boerne, TX (Kendall County)
 * Address: 215 W Bandera Rd Pmb 114-218, Boerne, TX
-* Phone: (844) 333-3200
-* Website: https://www.restorationsolutionsbyelite.com/
 * Google rating: 4.9 from 134 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1809 (exp. 2028-07-01)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/vantedge-disaster-holdings-llc-tx0561
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Magnolia, TX (Montgomery County)
 * Address: 32014 Tamina Rd, Magnolia, TX
-* Phone: (832) 460-5535
 * Mold Remediation Company #RCO1734 (exp. 2027-10-15)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0561

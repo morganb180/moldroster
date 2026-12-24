@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/sullivan-s-cleaning-restoration-llc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * North Tonawanda, NY (Niagara County)
 * Address: 909 Oliver St, North Tonawanda, NY
-* Phone: (716) 699-3336
 * Google rating: 5.0 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z589-SHMO (exp. 2028-03-31)
 

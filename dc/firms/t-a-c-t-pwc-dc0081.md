@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/t-a-c-t-pwc-dc0081/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 795-0027
-* Email: info@tactpwc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0081 (goes to T.A.C.T. PWC and up to 2 other nearby licensed pros)
 

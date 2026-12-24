@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/encore-construction-contracting-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * S Richmond Hl, NY (Queens County)
 * Address: 132-02 89th Ave Suite 202/203, S Richmond Hl, NY
-* Phone: (914) 319-1476
 * Mold Assessment Contractor License (SH125) #25-6UOAO-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #25-6UOZG-SHMO (exp. 2027-08-31)
 

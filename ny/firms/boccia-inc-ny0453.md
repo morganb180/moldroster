@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/boccia-inc-ny0453/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Garden City Park, NY (Nassau County)
 * Address: 168 Broadway, Garden City Park, NY
-* Phone: (516) 747-7727
-* Email: info@bocciabros.com
-* Website: https://www.bocciabros.com/
 * Google rating: 4.8 from 134 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66NTE-SHMO (exp. 2028-02-29)
 

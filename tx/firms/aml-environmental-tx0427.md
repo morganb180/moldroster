@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/aml-environmental-tx0427/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Abilene, TX (Taylor County)
 * Address: 5948 US Hwy 277 S, Abilene, TX
-* Phone: (325) 660-6427
-* Website: https://amlenvironmental.com/
 * Google rating: 4.6 from 9 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1566 (exp. 2027-03-06)
 

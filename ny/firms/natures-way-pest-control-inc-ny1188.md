@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/natures-way-pest-control-inc-ny1188/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glens Falls, NY (Warren County)
 * Address: 153 Broad St, Glens Falls, NY
-* Phone: (518) 791-1609
-* Website: https://www.natureswaypestcontrol.com/
 * Google rating: 4.8 from 1801 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SVZO-SHMO (exp. 2028-03-31)
 

@@ -51,7 +51,6 @@ Licensed firm
 
 7 Hybrid Rd, Monsey, NY  
 
-🌐 [deemold.com](https://deemold.com/)  
 Google rating 5.0 (11 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -68,7 +67,6 @@ Licensed firm
 
 88 Forshay Rd, Monsey, NY  
 
-🌐 [dograss.com](https://dograss.com/)  
 Google rating 5.0 (69 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -109,7 +107,6 @@ Licensed firm
 
 32 Long Meadow Dr, New City, NY  
 
-🌐 [abetheinspector.com](https://abetheinspector.com/)  
 Google rating 5.0 (840 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -150,7 +147,6 @@ Licensed firm
 
 26 Home Inspections LLC, Orangeburg, NY  
 
-🌐 [ctrhomeinspections.com](http://ctrhomeinspections.com/)  
 Google rating 4.2 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -166,7 +162,6 @@ Licensed firm
 
 8 Deer Run Rd, Pomona, NY  
 
-🌐 [kahnhomeinspectors.com](https://www.kahnhomeinspectors.com/)  
 Google rating 5.0 (151 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -194,7 +189,6 @@ Licensed firm
 
 6 Karnell St, Spring Valley, NY  
 
-🌐 [joelandscapingnj.com](https://www.joelandscapingnj.com/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -211,7 +205,6 @@ Licensed firm
 
 26 N Mountain View Mhp, Stony Point, NY  
 
-🌐 [crownenv.com](https://www.crownenv.com/)  
 Google rating 5.0 (97 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -227,7 +220,6 @@ Licensed firm
 
 67 Heights Rd, Stony Point, NY  
 
-🌐 [soundny.com](https://soundny.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -295,7 +287,6 @@ Licensed firm
 
 29 Smith Hill Rd, Airmont, NY  
 
-🌐 [fastactrestoration.com](https://fastactrestoration.com/)  
 Google rating 5.0 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -311,7 +302,6 @@ Licensed firm
 
 628 Chestnut Ridge Rd, Chestnut Ridge, NY  
 
-🌐 [restocorp.com](https://restocorp.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -327,7 +317,6 @@ Licensed firm
 
 60 N Harrison Ave Suite 27, Congers, NY  
 
-🌐 [amhrestoration.com](http://amhrestoration.com/)  
 Google rating 5.0 (115 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -343,7 +332,6 @@ Licensed firm
 
 220 S Grant Ave, Congers, NY  
 
-🌐 [rodiservice.com](http://rodiservice.com/)  
 Google rating 4.5 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -359,7 +347,6 @@ Licensed firm
 
 382 Route 59, Suite 280, Monsey, NY  
 
-🌐 [servicemasterbyqr.com](http://servicemasterbyqr.com/)  
 Google rating 4.7 (46 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -375,7 +362,6 @@ Licensed firm
 
 75 S Pascack Rd, Nanuet, NY  
 
-🌐 [nyfirewatermold.com](http://www.nyfirewatermold.com/)  
 Google rating 5.0 (71 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -403,7 +389,6 @@ Licensed firm
 
 216 Congers Rd #205, New City, NY  
 
-🌐 [envirotechmold.com](https://www.envirotechmold.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -419,7 +404,6 @@ Licensed firm
 
 1 Blue Hill Plaza Suite #1509, Pearl River, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-southern-rockland-county-stony-point)  
 Google rating 5.0 (38 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -447,7 +431,6 @@ Licensed firm
 
 14 High Ridge Rd, Stony Point, NY  
 
-🌐 [shannonabatementinc.com](https://www.shannonabatementinc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #26-6AUP3-SHMO (exp. 2028-10-31)  
@@ -462,7 +445,6 @@ Licensed firm
 
 64 Orange Ave, Suffern, NY  
 
-🌐 [betterenergysolutionsinc.com](http://www.betterenergysolutionsinc.com/)  
 Google rating 4.6 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -493,7 +475,6 @@ Licensed firm
 
 51 Wayne Ave, Suffern, NY  
 
-🌐 [perfectrestoration24.com](http://www.perfectrestoration24.com/)  
 Google rating 5.0 (72 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

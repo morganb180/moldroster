@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/nova-consulting-group-inc-tx0055/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Minneapolis, MN
 * Address: 5320 W 23rd St Suite 270, Minneapolis, MN
-* Phone: (952) 361-8681
 * Mold Assessment Company #ACO1078 (exp. 2028-02-04)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0055

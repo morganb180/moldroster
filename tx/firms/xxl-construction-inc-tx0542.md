@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/xxl-construction-inc-tx0542/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1655 Townhurst Dr Suite 150, Houston, TX
-* Phone: (281) 721-4700
-* Website: https://www.xxlconstruction.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1715 (exp. 2027-08-14)
 

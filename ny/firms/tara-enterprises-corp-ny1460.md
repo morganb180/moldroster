@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/tara-enterprises-corp-ny1460/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Port Washington, NY (Nassau County)
 * Address: 1 Crooker Pl, Port Washington, NY
-* Phone: (347) 538-4591
-* Website: https://www.taraenterprises.com/
 * Google rating: 4.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64QVU-SHMO (exp. 2027-01-31)
 

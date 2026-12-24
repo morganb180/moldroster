@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/precision-demolition-tx0476/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lewisville, TX (Denton County)
 * Address: 107 Sunnydale, Lewisville, TX
-* Phone: (512) 450-3011
 * Mold Remediation Company #RCO1641 (exp. 2028-06-19)
 
 Get a quote: https://moldroster.com/quotes/?firm=TX0476 (goes to Precision Demolition and up to 2 other nearby licensed pros)

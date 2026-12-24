@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/aspen-integrity-llc-tx0133/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Denton, TX
 * Address: 400 W Oak St Suite 305, Denton, TX
-* Phone: (409) 656-7032
-* Email: cobie@aspenintegrity.com
-* Website: https://www.aspenintegrity.com/
 * Mold Assessment Company #ACO1248 (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

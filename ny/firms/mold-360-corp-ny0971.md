@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/mold-360-corp-ny0971/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1025 St Johns Pl Suite A4, Brooklyn, NY
-* Phone: (718) 614-3929
-* Email: info@mold360corp.com
-* Website: https://mold360corp.com/
 * Mold Assessment Contractor License (SH125) #26-6ZGJV-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

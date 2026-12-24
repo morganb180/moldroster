@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/titanium-laboratories-inc-dba-249-sat
 * Licensed by NYS DOL (New York State Department of Labor)
 * Nutley, NJ (Essex County)
 * Address: 249 Satterthwaite Ave Stefano G, Nutley, NJ
-* Phone: (917) 804-8697
-* Website: http://titaniumlaboratories.com/
 * Google rating: 5.0 from 18 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6LS3K-SHMO (exp. 2027-11-30)
 * Mold Remediation Contractor License (SH126) #26-63EDF-SHMO (exp. 2028-09-30)

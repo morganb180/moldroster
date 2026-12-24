@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/genixo-construction-llc-tx0554/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * The Woodlands, TX (Montgomery County)
 * Address: 2001 Timberloch Pl Suite 500, The Woodlands, TX
-* Phone: (844) 436-4961
 * Mold Remediation Company #RCO1727 (exp. 2027-09-22)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0554

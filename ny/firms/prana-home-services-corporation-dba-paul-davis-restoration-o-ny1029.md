@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/prana-home-services-corporation-dba-p
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 4830 Arthur Kill Rd, Staten Island, NY
-* Phone: (917) 596-4869
-* Website: https://statenisland.pauldavis.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HKK3-SHMO (exp. 2027-07-31)
 

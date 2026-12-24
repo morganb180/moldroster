@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/nation-restorations-llc-tx0519/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 1000 E 5th St Apt 402, Austin, TX
-* Phone: (903) 343-6946
 * Mold Remediation Company #RCO1691 (exp. 2027-05-01)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0519

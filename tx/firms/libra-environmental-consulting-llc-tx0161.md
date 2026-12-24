@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/libra-environmental-consulting-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 101 S Coit Rd Suite 13638, Richardson, TX
-* Phone: (254) 644-5462
 * Mold Assessment Company #ACO1283 (exp. 2027-06-16)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0161

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/vision-21-inc-ny1482/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 963 E 101 St, Brooklyn, NY
-* Phone: (347) 406-0958
-* Email: vision21@vision21gc.com
-* Website: https://vision21gc.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6L65Q-SHMO (exp. 2027-12-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/aim-environmental-llc-ny0016/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Fort Lee, NJ (Bergen County)
 * Address: 2460 Lemoine Ave Suite 503, Fort Lee, NJ
-* Phone: (201) 528-5047
-* Email: info@aimenvironment.com
-* Website: http://aimenvironment.com/contact-us/
 * Mold Assessment Contractor License (SH125) #26-6SSLN-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

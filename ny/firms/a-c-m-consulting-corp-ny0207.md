@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-c-m-consulting-corp-ny0207/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Union, NJ
 * Address: 2150 Stanley Ter, Union, NJ
-* Phone: (908) 687-1008
-* Website: https://acmcc.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z9HH-SHMO (exp. 2028-06-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/compass-abatement-services-llc-tx0282
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 6730 Windfern Rd, Houston, TX
-* Phone: (832) 230-8871
-* Email: info@compass-svcs.com
-* Website: http://www.compass-svcs.com/
 * Google rating: 4.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1251 (exp. 2028-02-29)
 

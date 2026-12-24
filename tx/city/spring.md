@@ -28,7 +28,6 @@ Licensed firm
 
 22720 Lain Rd, Spring, TX  
 
-🌐 [pointalliancesolutions.com](http://www.pointalliancesolutions.com/contactus.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1146 (exp. 2027-05-07)  
@@ -43,7 +42,6 @@ Licensed firm
 
 26406 Pine Canyon Dr, Spring, TX  
 
-🌐 [preferredhomeservices.expert](http://www.preferredhomeservices.expert/)  
 Google rating 4.6 (9 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -61,7 +59,6 @@ Licensed firm
 
 26310 Oak Ridge Dr Suite 36, Spring, TX  
 
-🌐 [aaci.us](https://www.aaci.us/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

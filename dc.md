@@ -76,7 +76,6 @@ DC
 
 * D. Sewell (Mold Assessor)
 
-🌐 [dmvhomeinspections.com](http://www.dmvhomeinspections.com/)  
 Google rating 4.3 (24 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -262,7 +261,6 @@ Licensed firm
 
 * M. DaRin (Mold Assessor)
 
-🌐 [bluepointenvironmental.com](https://www.bluepointenvironmental.com/contact)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Source: [DOEE list](https://doee.dc.gov/page/list-licensed-mold-professionals), retrieved 2026-10-12  
@@ -552,7 +550,6 @@ Licensed firm
 
 * J. Hawkins (Mold Assessor)
 
-🌐 [nextdayinspect.com](https://nextdayinspect.com/)  
 Google rating 4.9 (3,154 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -702,7 +699,6 @@ Licensed firm
 
 * D. Johnson (Mold Assessor)
 
-🌐 [tdmmoldinspection.com](http://tdmmoldinspection.com/)  
 Google rating 5.0 (90 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -764,7 +760,6 @@ Licensed firm
 
 * C. Moxey (Mold Assessor)
 
-🌐 [thomasvillerestoration.com](http://thomasvillerestoration.com/)  
 Google rating 4.9 (1,513 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -867,7 +862,6 @@ Licensed firm
 
 * D. Diblasi (Mold Remediator)
 
-🌐 [acemulti6.com](http://acemulti6.com/)  
 Google rating 5.0 (16 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -983,7 +977,6 @@ Licensed firm
 
 * H. Amani (Mold Remediator)
 
-🌐 [dmvrestorationsinc.com](https://www.dmvrestorationsinc.com/)  
 Google rating 4.6 (81 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1015,7 +1008,6 @@ Licensed firm
 
 * J. Nyanin (Mold Remediator)
 
-🌐 [greenspringconst.com](http://greenspringconst.com/)  
 Google rating 4.4 (27 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1103,7 +1095,6 @@ Licensed firm
 
 * O. Tapiro (Mold Remediator)
 
-🌐 [midatlantichandymanservices.com](https://midatlantichandymanservices.com/remodeling-home-improvement-services-in-silver-spring-md/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1325,7 +1316,6 @@ Licensed firm
 * L. Flores (Mold Remediator)
 * S. Argueta (Mold Remediator)
 
-🌐 [sandowconstruction.com](https://sandowconstruction.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Source: [DOEE list](https://doee.dc.gov/page/list-licensed-mold-professionals), retrieved 2026-10-12  
@@ -1630,7 +1620,6 @@ MD
 
 * A. Clark (Mold Assessor)
 
-🌐 [aec-env.com](http://www.aec-env.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1649,7 +1638,6 @@ MD
 
 * A. Washington (Mold Assessor)
 
-🌐 [amatraining.com](https://amatraining.com/)  
 Google rating 4.9 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1807,7 +1795,6 @@ MD
 * A. Hawkins (Mold Remediator)
 * A. Hawkins (Mold Assessor)
 
-🌐 [millmansystems.com](https://www.millmansystems.com/)  
 Google rating 4.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1842,7 +1829,6 @@ MD
 * C. Benko (Mold Remediator)
 * C. Benko (Mold Assessor)
 
-🌐 [ptccmold.com](http://ptccmold.com/)  
 Google rating 4.9 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1903,7 +1889,6 @@ MD
 * R. Duran (Mold Remediator)
 * J. Palacios (Mold Remediator)
 
-🌐 [acmservices.com](http://www.acmservices.com/)  
 Google rating 4.8 (77 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

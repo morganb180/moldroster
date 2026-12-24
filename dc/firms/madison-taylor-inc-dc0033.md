@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/madison-taylor-inc-dc0033/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (703) 932-6134
-* Email: john@madisontaylorservices.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0033 (goes to Madison Taylor Inc. and up to 2 other nearby licensed pros)
 

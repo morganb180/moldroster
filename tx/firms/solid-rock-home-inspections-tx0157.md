@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/solid-rock-home-inspections-tx0157/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Floresville, TX (Wilson County)
 * Address: 120 Arched Oak Loop, Floresville, TX
-* Phone: (210) 834-8221
 * Mold Assessment Company #ACO1279 (exp. 2027-05-13)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0157

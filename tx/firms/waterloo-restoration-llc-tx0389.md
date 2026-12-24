@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/waterloo-restoration-llc-tx0389/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cedar Park, TX (Williamson County)
 * Address: 1801 Castleguard Way, Cedar Park, TX
-* Phone: (704) 493-8591
 * Mold Remediation Company #RCO1499 (exp. 2028-03-27)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0389

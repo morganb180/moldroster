@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/route-66-ny-corp-ny1112/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 1775 Mansion St, Bronx, NY
-* Phone: (718) 300-4264
 * Mold Assessment Contractor License (SH125) #25-65AHK-SHMO (exp. 2027-05-31)
 * Mold Remediation Contractor License (SH126) #25-65A6L-SHMO (exp. 2027-05-31)
 

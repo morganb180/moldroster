@@ -28,7 +28,6 @@ Licensed firm
 
 1123 86th St, Brooklyn, NY  
 
-🌐 [111homeinspections.com](http://111homeinspections.com/)  
 Google rating 5.0 (209 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +68,6 @@ Licensed firm
 
 1548 E 2nd St, Brooklyn, NY  
 
-🌐 [tryabcenvironmental.com](https://tryabcenvironmental.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-69LUX-SHMO (exp. 2028-08-31)  
@@ -97,7 +95,6 @@ Licensed firm
 
 1274 49NTH St #262, Brooklyn, NY  
 
-🌐 [acemoldspecialist.com](https://acemoldspecialist.com/)  
 Google rating 4.7 (34 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -125,7 +122,6 @@ Licensed firm
 
 2679 E 64th St, Brooklyn, NY  
 
-🌐 [apexmoldremoval.com](https://www.apexmoldremoval.com/)  
 Google rating 5.0 (218 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -142,7 +138,6 @@ Licensed firm
 
 394 Marcy Ave 1L, Brooklyn, NY  
 
-🌐 [fiveboromold.com](https://www.fiveboromold.com/)  
 Google rating 4.6 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -158,7 +153,6 @@ Licensed firm
 
 862 Mcdonald Ave 1, Brooklyn, NY  
 
-🌐 [berkoenv.com](https://berkoenv.com/)  
 Google rating 5.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -175,7 +169,6 @@ Licensed firm
 
 6616 Ave T, Brooklyn, NY  
 
-🌐 [bioteknyc.com](https://bioteknyc.com/)  
 Google rating 5.0 (102 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -192,7 +185,6 @@ Licensed firm
 
 4601C 1st Ave, Brooklyn, NY  
 
-🌐 [brooklynwest.pauldavis.com](https://brooklynwest.pauldavis.com/)  
 Google rating 4.9 (42 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -222,7 +214,6 @@ Licensed firm
 
 60 28 Ave, Brooklyn, NY  
 
-🌐 [tfc-company.com](https://tfc-company.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -239,7 +230,6 @@ Licensed firm
 
 300 Cadman Plaza W 12th Floor, Brooklyn, NY  
 
-🌐 [chardsdivision.com](https://chardsdivision.com/)  
 Google rating 4.9 (22 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -269,7 +259,6 @@ Licensed firm
 
 165 Ct St #272, Brooklyn, NY  
 
-🌐 [envirocheck.com](http://www.envirocheck.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ZNQU-SHMO (exp. 2028-02-29)  
@@ -397,7 +386,6 @@ Licensed firm
 
 18 15th St, Brooklyn, NY  
 
-🌐 [agreenroom.com](https://www.agreenroom.com/)  
 Google rating 5.0 (25 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -427,7 +415,6 @@ Licensed firm
 
 380 E18th St 4U, Brooklyn, NY  
 
-🌐 [hillviewstationinc.com](https://www.hillviewstationinc.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -444,7 +431,6 @@ Licensed firm
 
 1717 E 48th St, Brooklyn, NY  
 
-🌐 [indoormoldspecialist.com](https://www.indoormoldspecialist.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -535,7 +521,6 @@ Licensed firm
 
 656 Putnam Ave - 1, Brooklyn, NY  
 
-🌐 [lbeenvironmental.com](http://www.lbeenvironmental.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -564,7 +549,6 @@ Licensed firm
 
 1375 Coney Island Ave Suite 201, Brooklyn, NY  
 
-🌐 [manhattanlead.com](https://manhattanlead.com/)  
 Google rating 5.0 (136 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -607,7 +591,6 @@ Licensed firm
 
 208 Meserole St 2, Brooklyn, NY  
 
-🌐 [mindfulsolutionsny.com](https://www.mindfulsolutionsny.com/)  
 Google rating 5.0 (20 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -624,7 +607,6 @@ Licensed firm
 
 1025 St Johns Pl Suite A4, Brooklyn, NY  
 
-🌐 [mold360corp.com](https://mold360corp.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ZGJV-SHMO (exp. 2028-02-29)  
@@ -651,7 +633,6 @@ Licensed firm
 
 375 86th St Apt 19, Brooklyn, NY  
 
-🌐 [moldwhiz.com](https://www.moldwhiz.com/)  
 Google rating 5.0 (23 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -679,7 +660,6 @@ Licensed firm
 
 25 Montrose Ave #201, Brooklyn, NY  
 
-🌐 [nycleadinspections.com](https://nycleadinspections.com/)  
 Google rating 5.0 (332 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -720,7 +700,6 @@ Licensed firm
 
 4904 Ave L, Brooklyn, NY  
 
-🌐 [newyorkmoldspecialist.com](https://newyorkmoldspecialist.com/)  
 Google rating 5.0 (407 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -737,7 +716,6 @@ Licensed firm
 
 1486 Union St, Brooklyn, NY  
 
-🌐 [newyorkstatelead.com](https://newyorkstatelead.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -804,7 +782,6 @@ Licensed firm
 
 2461 E 3rd St, Brooklyn, NY  
 
-🌐 [primemoldremovalbrooklyn.com](https://www.primemoldremovalbrooklyn.com/)  
 Google rating 4.9 (107 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -847,7 +824,6 @@ Licensed firm
 
 3611 14th Ave, Suite 551, Brooklyn, NY  
 
-🌐 [rskenvironmental.com](https://www.rskenvironmental.com/)  
 Google rating 3.7 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -889,7 +865,6 @@ Licensed firm
 
 515 Crown St, Brooklyn, NY  
 
-🌐 [sbgenvironmental.com](https://www.sbgenvironmental.com/contact-us/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -919,7 +894,6 @@ Licensed firm
 
 383 Kingston Ave #333, Brooklyn, NY  
 
-🌐 [safetyuniversalny.com](http://safetyuniversalny.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6TJZM-SHMO (exp. 2027-03-31)  
@@ -947,7 +921,6 @@ Licensed firm
 
 701 Eldert Ln, Brooklyn, NY  
 
-🌐 [tnafsi.com](http://www.tnafsi.com/)  
 Google rating 5.0 (7 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -964,7 +937,6 @@ Licensed firm
 
 2022 E 21st St, Brooklyn, NY  
 
-🌐 [tophomeinspectionservices.com](https://www.tophomeinspectionservices.com/)  
 Google rating 5.0 (76 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -981,7 +953,6 @@ Licensed firm
 
 116 Bay 19th St, Brooklyn, NY  
 
-🌐 [totalqualityenvironmental.com](http://totalqualityenvironmental.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1009,7 +980,6 @@ Licensed firm
 
 199 Lee Ave Apt 244, Brooklyn, NY  
 
-🌐 [urgentrestoration.net](https://www.urgentrestoration.net/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1107,7 +1077,6 @@ Licensed firm
 
 2144 Bronx Park E Apt 5K, Brooklyn, NY  
 
-🌐 [blueusaconstruction.com](http://www.blueusaconstruction.com/)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1150,7 +1119,6 @@ Licensed firm
 
 841 Knickerbocker Ave, Brooklyn, NY  
 
-🌐 [cleannyclmd.com](https://www.cleannyclmd.com/)  
 Google rating 5.0 (147 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1190,7 +1158,6 @@ Licensed firm
 
 800 Broadway Floor 3, Brooklyn, NY  
 
-🌐 [crownfieldservices.net](http://www.crownfieldservices.net/)  
 Google rating 4.8 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1218,7 +1185,6 @@ Licensed firm
 
 5308 13th Ave Suite 615, Brooklyn, NY  
 
-🌐 [dualrestoration.com](https://www.dualrestoration.com/)  
 Google rating 4.9 (92 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1309,7 +1275,6 @@ Licensed firm
 
 140 58th St, Building B Suite 6C, Brooklyn, NY  
 
-🌐 [gstarenterprises.com](https://www.gstarenterprises.com/)  
 Google rating 5.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1349,7 +1314,6 @@ Licensed firm
 
 480 Kings Hwy, Brooklyn, NY  
 
-🌐 [hitechnyc.com](https://hitechnyc.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1377,7 +1341,6 @@ Licensed firm
 
 1733 Flatbush Ave, Brooklyn, NY  
 
-🌐 [goldstarrestoration.com](https://goldstarrestoration.com/)  
 Google rating 4.9 (61 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1501,7 +1464,6 @@ Licensed firm
 
 1384 Carroll St Suite 2B, Brooklyn, NY  
 
-🌐 [nylead.com](https://nylead.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1517,7 +1479,6 @@ Licensed firm
 
 368 Richardson St, Brooklyn, NY  
 
-🌐 [nyes.biz](http://nyes.biz/)  
 Google rating 4.2 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1545,7 +1506,6 @@ Licensed firm
 
 1850 Utica Ave, Brooklyn, NY  
 
-🌐 [servpro.com](https://www.servpro.com/locations/ny/servpro-of-northwest-brooklyn)  
 Google rating 4.7 (125 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1561,7 +1521,6 @@ Licensed firm
 
 931 E 23rd St, Brooklyn, NY  
 
-🌐 [remexusa.com](https://remexusa.com/)  
 Google rating 5.0 (99 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1577,7 +1536,6 @@ Licensed firm
 
 474 Mcdonald Ave, 3 Apt 3, Brooklyn, NY  
 
-🌐 [pmconstructionuscorp.com](https://pmconstructionuscorp.com/contact/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1623,7 +1581,6 @@ Licensed firm
 
 83 19th St, Brooklyn, NY  
 
-🌐 [rightwayrestoration.net](https://rightwayrestoration.net/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-65I6Z-SHMO (exp. 2027-01-31)  
@@ -1664,7 +1621,6 @@ Licensed firm
 
 248 Creamer St Suite 11, Brooklyn, NY  
 
-🌐 [smooth-plastering.com](http://www.smooth-plastering.com/)  
 Google rating 5.0 (29 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1680,7 +1636,6 @@ Licensed firm
 
 4801 13th Ave #303, Brooklyn, NY  
 
-🌐 [sully.construction](http://www.sully.construction/)  
 Google rating 5.0 (82 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1732,7 +1687,6 @@ Licensed firm
 
 963 E 101 St, Brooklyn, NY  
 
-🌐 [vision21gc.com](https://vision21gc.com/)  
 Google rating 3.0 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -1748,7 +1702,6 @@ Licensed firm
 
 358 Grove St #14B, Brooklyn, NY  
 
-🌐 [yellowrestoration.com](https://yellowrestoration.com/contact-us/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-6UDQB-SHMO (exp. 2027-06-30)  

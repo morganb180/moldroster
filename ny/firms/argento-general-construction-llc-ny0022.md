@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/argento-general-construction-llc-ny00
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 18-29 42nd St, Astoria, NY
-* Phone: (718) 777-0101
 * Mold Assessment Contractor License (SH125) #26-6Z55F-SHMO (exp. 2028-02-29)
 * Mold Remediation Contractor License (SH126) #26-6ZOQA-SHMO (exp. 2028-01-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-spar-home-solutions-llc-ny0230/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Belfast, NY (Allegany County)
 * Address: 33 Hughes St W, Belfast, NY
-* Phone: (585) 610-2367
 * Mold Assessment Contractor License (SH125) #25-6IF3P-SHMO (exp. 2027-12-31)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0230

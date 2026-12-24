@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/broadbent-associates-tx0078/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Boerne, TX (Kendall County)
 * Address: 113 Falls Ct Suite 700, Boerne, TX
-* Phone: (702) 712-0985
-* Website: http://www.broadbentinc.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1135 (exp. 2028-01-28)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ama-environmental-llc-ny0111/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 35 E Grassy Sprain Rd, Suite 206, Yonkers, NY
-* Phone: (914) 434-3133
-* Website: https://amaenv.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-6SIFU-SHMO (exp. 2027-03-31)
 

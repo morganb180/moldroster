@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/mcgrath-home-inspections-llc-ny0866/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Troy, NY (Rensselaer County)
 * Address: 15 Munro Ct, Troy, NY
-* Phone: (518) 728-7948
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TEP9-SHMO (exp. 2027-03-31)
 

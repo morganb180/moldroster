@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/first-response-home-services-llc-ny06
 * Licensed by NYS DOL (New York State Department of Labor)
 * West Babylon, NY (Suffolk County)
 * Address: 1219 7th St, West Babylon, NY
-* Phone: (631) 587-5300
 * Mold Remediation Contractor License (SH126) #26-69F5N-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-69F5B-SHMO (exp. 2028-06-30)
 

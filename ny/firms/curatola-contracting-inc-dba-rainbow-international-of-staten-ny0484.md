@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/curatola-contracting-inc-dba-rainbow-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Staten Island, NY (Richmond County)
 * Address: 220 Industrial Loop, Staten Island, NY
-* Phone: (718) 351-7065
-* Website: https://rainbowrestores.com/staten-island?cid=LSTL_RBW000202
 * Google rating: 4.4 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6ud3d-shmo (exp. 2027-07-31)
 

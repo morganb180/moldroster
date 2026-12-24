@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/mundae-cleaning-restoration-tx0069/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 6101 Maple St, Houston, TX
-* Phone: (713) 777-7700
-* Website: https://mundae.com/cleaning-restoration-southwest-houston/
 * Google rating: 4.9 from 132 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1120 (exp. 2027-08-16)
 * Mold Remediation Company #RCO1265 (exp. 2028-10-05)

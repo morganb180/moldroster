@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/exclusive-testing-labs-inc-ny0646/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Croton On Hudson, NY (Westchester County)
 * Address: 60 Brook St, Croton On Hudson, NY
-* Phone: (718) 239-2347
-* Website: http://www.exclusivelabs.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6IPGV-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6IPGJ-SHMO (exp. 2027-12-31)

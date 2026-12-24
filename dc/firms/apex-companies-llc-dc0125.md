@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/apex-companies-llc-dc0125/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 571-7032
-* Email: pablo.gallegos@apexcos.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0125 (goes to Apex Companies, LLC and up to 2 other nearby licensed pros)
 

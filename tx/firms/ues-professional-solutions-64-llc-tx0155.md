@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/ues-professional-solutions-64-llc-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 14731 Pebble Bend Dr, Houston, TX
-* Phone: (281) 580-8892
-* Email: info@teamues.com
-* Website: https://www.teamues.com/
 * Google rating: 4.4 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1277 (exp. 2027-05-04)
 

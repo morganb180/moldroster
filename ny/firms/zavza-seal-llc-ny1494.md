@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/zavza-seal-llc-ny1494/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Farmingdale, NY (Nassau County)
 * Address: 176-8 Central Ave, Farmingdale, NY
-* Phone: (631) 980-1800
-* Email: info@zavzaseal.com
-* Website: https://zavzaseal.com/
 * Google rating: 4.9 from 121 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6APQG-SHMO (exp. 2028-05-31)
 

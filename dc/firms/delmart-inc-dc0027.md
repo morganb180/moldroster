@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/delmart-inc-dc0027/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 503-2485
-* Email: delmartenv@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0027 (goes to DELMART, INC and up to 2 other nearby licensed pros)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/superior-restoration-remodeling-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long Island City, NY (Queens County)
 * Address: 43-01 21st St Suite 105B, Long Island City, NY
-* Phone: (718) 487-9596
-* Website: https://www.superiornyc.com/
 * Google rating: 5.0 from 120 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AANJ-SHMO (exp. 2028-06-30)
 

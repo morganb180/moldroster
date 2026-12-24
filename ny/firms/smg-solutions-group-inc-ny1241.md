@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/smg-solutions-group-inc-ny1241/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Patchogue, NY (Suffolk County)
 * Address: 109 Pine Neck Ave, East Patchogue, NY
-* Phone: (631) 627-0724
-* Email: contactus@smghomeservices.com
-* Website: https://www.smgsolutionsgroupinc.com/
 * Google rating: 5.0 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-64UOV-SHMO (exp. 2027-01-31)
 

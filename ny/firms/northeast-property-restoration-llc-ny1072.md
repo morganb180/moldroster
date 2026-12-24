@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/northeast-property-restoration-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 136 E Service Rd, Suite 100, Binghamton, NY
-* Phone: (607) 882-0497
-* Email: admin@northeastrestore.com
-* Website: https://www.northeastrestore.com/
 * Google rating: 5.0 from 81 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6U8XC-SHMO (exp. 2027-06-30)
 

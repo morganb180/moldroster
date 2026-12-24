@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ms-analytical-llc-ny0797/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Orchard Park, NY (Erie County)
 * Address: 3860 California Rd, Orchard Park, NY
-* Phone: (716) 312-8296
-* Website: https://www.msanalytical.com/
 * Mold Assessment Contractor License (SH125) #26-63XK3-SHMO (exp. 2028-09-30)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

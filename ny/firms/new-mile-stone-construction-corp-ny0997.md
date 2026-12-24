@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/new-mile-stone-construction-corp-ny09
 * Licensed by NYS DOL (New York State Department of Labor)
 * Glen Oaks, NY (Queens County)
 * Address: 83-50 260th St, Glen Oaks, NY
-* Phone: (917) 682-2391
 * Mold Remediation Contractor License (SH126) #25-64Q4R-SHMO (exp. 2027-01-31)
 * Mold Assessment Contractor License (SH125) #25-64Q3L-SHMO (exp. 2027-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/moldtec-llc-ny0938/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Ossining, NY (Westchester County)
 * Address: 22 Revolutionary Rd, Ossining, NY
-* Phone: (914) 703-7230
-* Email: moldtecllc@gmail.com
-* Website: https://www.moldtecllc.com/
 * Google rating: 5.0 from 133 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6A94N-SHMO (exp. 2028-08-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/jose-garcia-dba-j-home-inspection-ser
 * Licensed by NYS DOL (New York State Department of Labor)
 * Middle Island, NY (Suffolk County)
 * Address: 156 Lake Pointe Ct, Middle Island, NY
-* Phone: (631) 974-8175
 * Mold Assessment Contractor License (SH125) #25-65PLV-SHMO (exp. 2027-04-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0761

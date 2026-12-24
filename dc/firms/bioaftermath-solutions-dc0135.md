@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/bioaftermath-solutions-dc0135/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 832-6203
-* Email: Bioaftermath@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0135 (goes to Bioaftermath Solutions and up to 2 other nearby licensed pros)
 

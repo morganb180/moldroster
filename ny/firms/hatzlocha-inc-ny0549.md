@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/hatzlocha-inc-ny0549/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Monsey, NY (Rockland County)
 * Address: 88 Forshay Rd, Monsey, NY
-* Phone: (845) 364-7277
-* Email: 845dograss@gmail.com
-* Website: https://dograss.com/
 * Google rating: 5.0 from 69 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67QAE-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-67QA4-SHMO (exp. 2027-12-31)

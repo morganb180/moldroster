@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/montefiore-einstein-ny0939/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 111 E 210th St, Bronx, NY
-* Phone: (718) 920-4321
-* Website: http://www.montefiore.org/
 * Google rating: 3.0 from 762 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AUV9-SHMO (exp. 2028-06-30)
 

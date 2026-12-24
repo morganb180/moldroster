@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/f-w-webb-company-ny0647/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cranston, RI (Providence County)
 * Address: 832 Dyer Ave, Cranston, RI
-* Phone: (401) 732-7600
-* Email: cse@fwwebb.com
-* Website: https://www.fwwebb.com/locations/branch.php?st=RI&city=Cranston
 * Google rating: 4.5 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SAPF-SHMO (exp. 2028-01-31)
 

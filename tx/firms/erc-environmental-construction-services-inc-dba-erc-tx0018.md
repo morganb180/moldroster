@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/erc-environmental-construction-servic
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 1017 Blackhaw St, Houston, TX
-* Phone: (713) 290-9444
-* Email: info@erc-tx.com
-* Website: https://erc-tx.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0147 (exp. 2028-02-03)
 

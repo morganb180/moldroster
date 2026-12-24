@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/degmor-enterprises-inc-ny0373/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 1 12th St, Brooklyn, NY
-* Phone: (212) 431-0696
 * Mold Remediation Contractor License (SH126) #26-6ZXGZ-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #26-6ZXGI-SHMO (exp. 2028-03-31)
 

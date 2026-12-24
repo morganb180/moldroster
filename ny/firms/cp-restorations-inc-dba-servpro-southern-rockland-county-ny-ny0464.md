@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/cp-restorations-inc-dba-servpro-south
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pearl River, NY (Rockland County)
 * Address: 1 Blue Hill Plaza Suite #1509, Pearl River, NY
-* Phone: (201) 600-3184
-* Website: https://www.servpro.com/locations/ny/servpro-of-southern-rockland-county-stony-point
 * Google rating: 5.0 from 38 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67J9Z-SHMO (exp. 2027-11-30)
 

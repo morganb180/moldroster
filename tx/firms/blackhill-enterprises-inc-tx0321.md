@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/blackhill-enterprises-inc-tx0321/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Georgetown, TX (Williamson County)
 * Address: 701 County Rd 144, Georgetown, TX
-* Phone: (800) 931-1962
-* Website: http://blackhillrestoration.com/
 * Google rating: 4.8 from 105 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1348 (exp. 2028-06-24)
 

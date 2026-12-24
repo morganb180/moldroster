@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/starnight-corp-ny1243/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Long island city, NY (Queens County)
 * Address: 43-11 19th Ave Suite 201, Long island city, NY
-* Phone: (347) 237-2701
 * Mold Remediation Contractor License (SH126) #25-653NB-SHMO (exp. 2027-05-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

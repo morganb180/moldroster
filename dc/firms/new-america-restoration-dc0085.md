@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/new-america-restoration-dc0085/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 855-4225
-* Email: newamericarestoration@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0085 (goes to New America Restoration and up to 2 other nearby licensed pros)
 

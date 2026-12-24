@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/alternative-construction-environmenta
 * Licensed by NYS DOL (New York State Department of Labor)
 * Augusta, GA (Richmond County)
 * Address: 2247 Wrightsboro Rd, Augusta, GA
-* Phone: (706) 262-2000
-* Email: info@aces-usa.com
-* Website: http://aces-usa.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-9YGSC-SHMO (exp. 2028-09-30)
 

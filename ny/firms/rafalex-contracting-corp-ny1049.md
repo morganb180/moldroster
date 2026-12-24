@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/rafalex-contracting-corp-ny1049/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 480 E 188th St, Bronx, NY
-* Phone: (646) 539-1061
 * Mold Remediation Contractor License (SH126) #25-65JSR-SHMO (exp. 2027-04-30)
 * Mold Assessment Contractor License (SH125) #25-65KRY-SHMO (exp. 2027-04-30)
 

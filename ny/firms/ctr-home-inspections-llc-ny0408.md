@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/ctr-home-inspections-llc-ny0408/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Orangeburg, NY (Rockland County)
 * Address: 26 Home Inspections LLC, Orangeburg, NY
-* Phone: (914) 434-0881
-* Website: http://ctrhomeinspections.com/
 * Google rating: 4.2 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65ZNV-SHMO (exp. 2027-05-31)
 

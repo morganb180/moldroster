@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/powers-environmental-llc-ny1210/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Milford, CT (Western Connecticut County)
 * Address: 65 W St Apt 505, New Milford, CT
-* Phone: (203) 775-4885
-* Email: info@powersiaq.com
-* Website: https://www.powersiaq.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z88F-SHMO (exp. 2028-01-31)
 

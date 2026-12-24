@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/acp-buffalo-llc-ny0014/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 135 Delaware Ave Suite Frnt 103, Buffalo, NY
-* Phone: (716) 259-9071
-* Website: https://www.acpdemolition.com/
 * Mold Remediation Contractor License (SH126) #26-66IS5-SHMO (exp. 2028-04-30)
 * Mold Assessment Contractor License (SH125) #26-66AE4-SHMO (exp. 2028-04-30)
 

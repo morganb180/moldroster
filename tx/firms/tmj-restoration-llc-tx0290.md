@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/tmj-restoration-llc-tx0290/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Spring, TX (Harris County)
 * Address: 1411 Wunsche Loop Unit 2435, Spring, TX
-* Phone: (832) 928-9332
 * Mold Remediation Company #RCO1273 (exp. 2028-11-01)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0290

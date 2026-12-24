@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/m-j-engineering-d-p-c-ny0788/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hyde Park, NY (Nassau County)
 * Address: 2003 Jericho Turnpike, New Hyde Park, NY
-* Phone: (516) 821-7309
-* Website: https://mjengineers.com/
 * Google rating: 4.6 from 16 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HEQ7-SHMO (exp. 2027-07-31)
 

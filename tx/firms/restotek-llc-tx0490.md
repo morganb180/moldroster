@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/restotek-llc-tx0490/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Georgetown, TX (Williamson County)
 * Address: 2300 Scenic Dr Suite 2542, Georgetown, TX
-* Phone: (512) 818-4728
-* Email: joangarza@restotektx.com
-* Website: https://restotektx.com/
 * Google rating: 5.0 from 62 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1662 (exp. 2026-10-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/precision-restoration-of-texas-llc-tx
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Conroe, TX (Montgomery County)
 * Address: 1827 E Darlington Oak Ct, Conroe, TX
-* Phone: (346) 209-2992
-* Email: office@pro-texas.com
-* Website: https://pro-texas.com/
 * Google rating: 5.0 from 261 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1674 (exp. 2027-01-21)
 

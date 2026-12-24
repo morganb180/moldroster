@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/martin-environmental-services-inc-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 1710 Erie Blvd, Schenectady, NY
-* Phone: (518) 345-5800
-* Website: https://www.martin-env.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6475P-SHMO (exp. 2027-03-31)
 

@@ -52,7 +52,6 @@ Licensed firm
 
 1801 Handley Ederville Rd, Fort Worth, TX  
 
-🌐 [terracon.com](http://www.terracon.com/)  
 Google rating 4.3 (15 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -118,7 +117,6 @@ Licensed firm
 
 10101 Hicks Field Rd Suite 111, Fort Worth, TX  
 
-🌐 [servpronorthfortworth.com](https://www.servpronorthfortworth.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Company #RCO1496 (exp. 2027-12-13)  
@@ -181,7 +179,6 @@ Licensed firm
 
 5304 Sun Valley Dr, Fort Worth, TX  
 
-🌐 [sasser247.com](https://sasser247.com/)  
 Google rating 4.5 (54 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/bellz-and-bellz-llc-dc0002/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (443) 825-8147
-* Email: aobello00@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0002 (goes to BELLZ AND BELLZ, LLC and up to 2 other nearby licensed pros)
 

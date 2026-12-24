@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/environmental-testing-group-inc-tx005
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Elmhurst, IL (Out of State/unknown County)
 * Address: 655 W Grand Ave #300, Elmhurst, IL
-* Phone: (855) 600-6653
 * Mold Assessment Company #ACO1074 (exp. 2028-02-07)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0054

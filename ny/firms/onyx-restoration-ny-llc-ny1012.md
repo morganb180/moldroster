@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/onyx-restoration-ny-llc-ny1012/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New City, NY (Rockland County)
 * Address: 368 New Hempstead Rd Unit 6 # 71, New City, NY
-* Phone: (845) 596-0836
 * Mold Remediation Contractor License (SH126) #25-65SRE-SHMO (exp. 2027-05-31)
 * Mold Assessment Contractor License (SH125) #25-65SRF-SHMO (exp. 2027-05-31)
 

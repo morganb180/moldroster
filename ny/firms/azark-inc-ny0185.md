@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/azark-inc-ny0185/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 130 W 37th St Floor 1, New York, NY
-* Phone: (212) 961-7618
-* Email: admin@azark.com
-* Website: https://azark.com/
 * Google rating: 5.0 from 23 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6H9UJ-SHMO (exp. 2027-10-31)
 

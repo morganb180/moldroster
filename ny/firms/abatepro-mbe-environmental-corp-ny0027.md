@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/abatepro-mbe-environmental-corp-ny002
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bronx, NY
 * Address: 3434BOLLER Ave, Bronx, NY
-* Phone: (347) 245-2541
-* Email: info@abate-pro.com
-* Website: https://abate-pro.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-644CB-SHMO (exp. 2027-02-28)
 

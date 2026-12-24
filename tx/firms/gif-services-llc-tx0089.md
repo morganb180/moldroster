@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/gif-services-llc-tx0089/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lewisville, TX (Denton County)
 * Address: 1625 Clarendon Dr, Lewisville, TX
-* Phone: (469) 400-5838
-* Website: http://www.gifservices.net/
 * Google rating: 4.7 from 13 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1165 (exp. 2028-01-06)
 

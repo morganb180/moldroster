@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/j-s-services-inc-ny0823/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Nesconset, NY (Suffolk County)
 * Address: 22 Southern Blvd Suite 104, Nesconset, NY
-* Phone: (631) 862-6288
-* Email: jared@jsfirefloodmold.com
-* Website: https://jsfirefloodmold.com/
 * Mold Remediation Contractor License (SH126) #26-6SV3A-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

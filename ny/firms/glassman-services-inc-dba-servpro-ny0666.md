@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/glassman-services-inc-dba-servpro-ny0
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 2320 Milton Ave, Syracuse, NY
-* Phone: (585) 641-0040
-* Website: https://www.servpro.com/locations/ny/servpro-of-sw-onondaga-county
 * Google rating: 4.5 from 78 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66X16-SHMO (exp. 2028-03-31)
 

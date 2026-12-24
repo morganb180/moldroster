@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gotham-builders-of-new-york-ltd-ny066
 * Licensed by NYS DOL (New York State Department of Labor)
 * Freeport, NY (Nassau County)
 * Address: 108 W Merrick Rd, Freeport, NY
-* Phone: (516) 377-0400
-* Website: https://www.gothambuildersofnewyork.com/
 * Google rating: 4.7 from 94 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-9YRKD-SHMO (exp. 2028-09-30)
 

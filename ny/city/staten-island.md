@@ -28,7 +28,6 @@ Licensed firm
 
 214 Grasmere Dr, Staten Island, NY  
 
-🌐 [alamonys.com](https://alamonys.com/contact.html)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #24-6TJMU-SHMO (exp. 2027-01-31)  
@@ -55,7 +54,6 @@ Licensed firm
 
 81 Roosevelt Ave, Staten Island, NY  
 
-🌐 [allyenv.com](http://www.allyenv.com/)  
 Google rating 5.0 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -181,7 +179,6 @@ Licensed firm
 
 471 Clove Rd, Staten Island, NY  
 
-🌐 [nscenviro.com](http://nscenviro.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #25-6ICUX-SHMO (exp. 2027-12-31)  
@@ -208,7 +205,6 @@ Licensed firm
 
 502 Travis Ave, Staten Island, NY  
 
-🌐 [drywall-patching.com](https://drywall-patching.com/)  
 Google rating 5.0 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -311,7 +307,6 @@ Licensed firm
 
 26 Ramblewood Ave, Staten island, NY  
 
-🌐 [gpe.nyc](http://www.gpe.nyc/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-6ST1P-SHMO (exp. 2028-03-31)  
@@ -391,7 +386,6 @@ Licensed firm
 
 220 Industrial Loop, Staten Island, NY  
 
-🌐 [rainbowrestores.com](https://rainbowrestores.com/staten-island?cid=LSTL_RBW000202)  
 Google rating 4.4 (12 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -518,7 +512,6 @@ Licensed firm
 
 497 Bedford Ave Suite 101, Staten Island, NY  
 
-🌐 [menchyrestoration.com](https://www.menchyrestoration.com/)  
 Google rating 4.9 (47 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -546,7 +539,6 @@ Licensed firm
 
 4830 Arthur Kill Rd, Staten Island, NY  
 
-🌐 [statenisland.pauldavis.com](https://statenisland.pauldavis.com/)  
 Google rating 5.0 (5 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -598,7 +590,6 @@ Licensed firm
 
 109 Winham Ave, Staten Island, NY  
 
-🌐 [sctech.uno](https://sctech.uno/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #25-67GZS-SHMO (exp. 2027-11-30)  

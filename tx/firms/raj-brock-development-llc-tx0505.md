@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/raj-brock-development-llc-tx0505/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 3814 Ridge Country St, San Antonio, TX
-* Phone: (830) 999-7285
 * Mold Remediation Company #RCO1677 (exp. 2027-02-19)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0505

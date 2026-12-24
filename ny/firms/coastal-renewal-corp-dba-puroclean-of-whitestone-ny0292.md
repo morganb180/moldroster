@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/coastal-renewal-corp-dba-puroclean-of
 * Licensed by NYS DOL (New York State Department of Labor)
 * Howard Beach, NJ
 * Address: 8217 153rd Ave Suite 204, Howard Beach, NJ
-* Phone: (551) 998-7982
 * Mold Remediation Contractor License (SH126) #26-69Y3A-SHMO (exp. 2028-05-31)
 * Mold Assessment Contractor License (SH125) #26-69Y3Z-SHMO (exp. 2028-05-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/terrabella-environmental-services-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Leming, TX (Atascosa County)
 * Address: PO Box 39, Leming, TX
-* Phone: (210) 892-4496
-* Email: sales@terrabellaes.com
-* Website: http://www.terrabellaes.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1341 (exp. 2028-05-13)
 

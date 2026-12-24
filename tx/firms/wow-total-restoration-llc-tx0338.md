@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/wow-total-restoration-llc-tx0338/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: PO Box 152349, Austin, TX
-* Phone: (512) 291-0048
-* Website: https://www.wowtotalcleaning.com/
 * Google rating: 4.8 from 394 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1399 (exp. 2028-02-20)
 

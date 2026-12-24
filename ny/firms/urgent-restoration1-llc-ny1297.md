@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/urgent-restoration1-llc-ny1297/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 199 Lee Ave Apt 244, Brooklyn, NY
-* Phone: (718) 438-4200
-* Email: office@urgentrestoration.net
-* Website: https://www.urgentrestoration.net/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-61JRU-SHMO (exp. 2027-09-30)
 * Mold Assessment Contractor License (SH125) #25-6UODA-SHMO (exp. 2027-09-30)

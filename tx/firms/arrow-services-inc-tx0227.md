@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/arrow-services-inc-tx0227/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 11811 N Freeway Suite 480, Houston, TX
-* Phone: (281) 445-1246
-* Email: info@arrowsvs.net
-* Website: http://www.arrowsvs.net/
 * Google rating: 3.9 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0188 (exp. 2028-11-15)
 

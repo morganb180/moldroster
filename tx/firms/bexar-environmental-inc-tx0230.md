@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/bexar-environmental-inc-tx0230/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lytle, TX (Atascosa County)
 * Address: 17788 Interstate 35 S, Lytle, TX
-* Phone: (210) 622-3500
-* Website: http://www.bexarenvironmental.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0197 (exp. 2028-06-16)
 

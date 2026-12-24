@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/joanix-construction-corp-ny0755/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Albany, NY
 * Address: 418 Broadway Suite R, Albany, NY
-* Phone: (347) 326-1062
 * Mold Assessment Contractor License (SH125) #25-65SA7-SHMO (exp. 2027-05-31)
 * Mold Remediation Contractor License (SH126) #25-65SDJ-SHMO (exp. 2027-05-31)
 

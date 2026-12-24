@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/nyc-lead-inspections-ny1063/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 25 Montrose Ave #201, Brooklyn, NY
-* Phone: (917) 765-5523
-* Email: info@nycleadinspections.com
-* Website: https://nycleadinspections.com/
 * Google rating: 5.0 from 332 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63UXB-SHMO (exp. 2026-11-30)
 

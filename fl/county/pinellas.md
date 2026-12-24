@@ -1604,7 +1604,6 @@ Licensed firm
 
 * John Stephen Tisdale (Mold Remediator #MRSR518 (exp. 2028-07-31))
 
-🌐 [tisdaleconstruction.net](https://tisdaleconstruction.net/)  
 Google rating 4.0 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

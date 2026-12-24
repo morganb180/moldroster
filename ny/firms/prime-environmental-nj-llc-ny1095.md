@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/prime-environmental-nj-llc-ny1095/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Rutherford, NJ (Bergen County)
 * Address: 168 Humboldt St, East Rutherford, NJ
-* Phone: (732) 242-1042
-* Email: primeenvironmentalnj@gmail.com
-* Website: https://primeenvironmental.co/
 * Google rating: 5.0 from 24 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-693HR-SHMO (exp. 2028-08-31)
 

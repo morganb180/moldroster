@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/lone-star-restoration-construction-db
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 3635 Willowbend Blvd Suite 318, Houston, TX
-* Phone: (832) 856-5900
-* Email: emergencycswhouston@puroclean.com
-* Website: https://www.puroclean.com/houston-tx-puroclean-central-southwest-houston
 * Google rating: 4.7 from 289 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1630 (exp. 2028-05-13)
 

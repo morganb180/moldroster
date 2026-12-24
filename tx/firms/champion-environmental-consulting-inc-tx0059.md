@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/champion-environmental-consulting-inc
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Georgetown, TX (Williamson County)
 * Address: 109 W 7th St Suite 210, Georgetown, TX
-* Phone: (512) 992-5383
-* Email: info@c-eci.com
-* Website: http://c-eci.com/
 * Mold Assessment Company #ACO1088 (exp. 2027-02-18)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

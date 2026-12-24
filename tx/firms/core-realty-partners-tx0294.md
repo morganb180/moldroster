@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/core-realty-partners-tx0294/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 473 W 38th St, Houston, TX
-* Phone: (281) 356-6333
 * Mold Remediation Company #RCO1285 (exp. 2027-06-23)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0294

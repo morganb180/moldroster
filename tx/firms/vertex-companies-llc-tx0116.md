@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/vertex-companies-llc-tx0116/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * East Weymouth, MA (Out of State/unknown County)
 * Address: 398 Libbey Pkwy, East Weymouth, MA
-* Phone: (781) 952-6000
-* Email: info@vertexeng.com
-* Website: http://vertexeng.com/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1225 (exp. 2027-03-06)
 

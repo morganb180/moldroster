@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/edeneq-consultants-llc-tx0203/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 5121 69th St Suite B 711, Lubbock, TX
-* Phone: (806) 809-5051
-* Email: info@edeneq.com
-* Website: http://www.edeneq.com/
 * Google rating: 5.0 from 20 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1325 (exp. 2028-08-31)
 

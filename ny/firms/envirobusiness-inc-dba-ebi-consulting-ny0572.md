@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/envirobusiness-inc-dba-ebi-consulting
 * Licensed by NYS DOL (New York State Department of Labor)
 * Burlington, MA (Middlesex County)
 * Address: 21 B St, Burlington, MA
-* Phone: (781) 273-2500
-* Website: http://www.ebiconsulting.com/
 * Google rating: 4.3 from 7 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZQ9A-SHMO (exp. 2028-03-31)
 

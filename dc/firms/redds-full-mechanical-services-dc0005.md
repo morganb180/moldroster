@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/redds-full-mechanical-services-dc0005
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (301) 538-6259
-* Email: reddsmold@comcast.net
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0005 (goes to Redds Full Mechanical Services and up to 2 other nearby licensed pros)
 

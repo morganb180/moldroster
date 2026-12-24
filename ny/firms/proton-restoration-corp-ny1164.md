@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/proton-restoration-corp-ny1164/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 8302 6 Ave Suite 2A, Brooklyn, NY
-* Phone: (718) 238-7053
 * Google rating: 4.5 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HPNF-SHMO (exp. 2027-08-31)
 

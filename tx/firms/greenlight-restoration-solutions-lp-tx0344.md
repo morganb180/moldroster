@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/greenlight-restoration-solutions-lp-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Flower Mound, TX (Denton County)
 * Address: 1001 Long Prairie Rd Suite 300, Flower Mound, TX
-* Phone: (214) 448-5100
-* Website: http://greenlightrestoration.com/
 * Google rating: 4.3 from 6 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1414 (exp. 2028-01-13)
 

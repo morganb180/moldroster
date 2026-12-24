@@ -41,7 +41,6 @@ Licensed firm
 
 5445 LA Sierra Dr Suite 450, Dallas, TX  
 
-🌐 [abacusenvironment.com](https://www.abacusenvironment.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -57,7 +56,6 @@ Licensed firm
 
 3626 N Hall St Suite 610, Dallas, TX  
 
-🌐 [airmd.com](https://airmd.com/areas-served/texas/dallas/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Company #ACO1294 (exp. 2027-09-08)  
@@ -72,7 +70,6 @@ Licensed firm
 
 PO Box 619428 Annex A Environmental, Dallas, TX  
 
-🌐 [dfwairport.com](https://www.dfwairport.com/)  
 Google rating 4.1 (63,920 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

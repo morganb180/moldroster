@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/bowerman-restoration-llc-ny0397/
 * Licensed by NYS DOL (New York State Department of Labor)
 * White Plains, NY (Westchester County)
 * Address: 7 Intervale St, White Plains, NY
-* Phone: (844) 269-3762
-* Website: https://bowermanrestoration.com/
 * Google rating: 4.9 from 271 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63XR3-SHMO (exp. 2026-12-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mj-ale-incorporated-dba-amh-restorati
 * Licensed by NYS DOL (New York State Department of Labor)
 * Congers, NY (Rockland County)
 * Address: 60 N Harrison Ave Suite 27, Congers, NY
-* Phone: (845) 721-7572
-* Website: http://amhrestoration.com/
 * Google rating: 5.0 from 115 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6S598-SHMO (exp. 2028-02-29)
 

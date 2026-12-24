@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/restoration-specialists-inc-dba-puroc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Orchard Park, NY (Erie County)
 * Address: 3689 California Rd, Orchard Park, NY
-* Phone: (716) 860-5360
-* Email: kcantwell@puroclean.com
-* Website: https://www.puroclean.com/orchard-park-ny-puroclean-property-damage-restoration
 * Google rating: 4.4 from 34 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6I4IY-SHMO (exp. 2028-01-31)
 

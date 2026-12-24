@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/clearity-environmental-dc0111/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 806-8221
-* Email: tschwartz@clearityenv.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0111 (goes to Clearity Environmental and up to 2 other nearby licensed pros)
 

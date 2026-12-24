@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/apex-environmental-group-llc-ny0178/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Camillus, NY (Onondaga County)
 * Address: 4005 Split Rock Rd, Camillus, NY
-* Phone: (315) 378-4579
-* Website: http://www.aegenv.com/
 * Google rating: 5.0 from 21 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6L79X-SHMO (exp. 2027-11-30)
 

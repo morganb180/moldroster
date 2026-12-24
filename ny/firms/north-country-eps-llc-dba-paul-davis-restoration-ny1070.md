@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/north-country-eps-llc-dba-paul-davis-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Central Square, NY (Oswego County)
 * Address: 22 Gildner Rd, Central Square, NY
-* Phone: (315) 676-4473
-* Email: ncny@pauldavis.com
-* Website: https://north-country.pauldavis.com/
 * Google rating: 4.9 from 141 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUVE-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/servicemaster-restoration-by-marano-s
 * Licensed by NYS DOL (New York State Department of Labor)
 * Elmsford, NY (Westchester County)
 * Address: 7 N Lawn Ave, Elmsford, NY
-* Phone: (212) 233-7315
-* Website: https://servicemasterrestore.com/servicemaster-restoration-by-marano
 * Google rating: 4.6 from 47 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z138-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/property-inspections-hq-llc-ny1103/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mahopac, NY (Putnam County)
 * Address: 70 Pigott Rd, Mahopac, NY
-* Phone: (845) 276-0810
-* Email: info@propertyinspectionshq.com
-* Website: http://www.propertyinspectionshq.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6SYND-SHMO (exp. 2028-01-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-stalwart-development-group-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 115 Ainsley Dr, Syracuse, NY
-* Phone: (315) 479-5011
-* Email: info@stalwartdg.com
-* Website: https://www.stalwartdg.com/contact/
 * Google rating: 5.0 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6ZUS7-SHMO (exp. 2028-04-30)
 

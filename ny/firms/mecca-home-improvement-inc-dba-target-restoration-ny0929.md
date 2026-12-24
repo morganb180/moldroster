@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mecca-home-improvement-inc-dba-target
 * Licensed by NYS DOL (New York State Department of Labor)
 * Bohemia, NY (Suffolk County)
 * Address: 829-2 Lincoln Ave, Bohemia, NY
-* Phone: (631) 922-5044
-* Website: https://targetrestorationny.com/
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-69NVD-SHMO (exp. 2028-06-30)
 * Mold Assessment Contractor License (SH125) #26-69BDQ-SHMO (exp. 2028-05-31)

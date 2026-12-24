@@ -83,7 +83,6 @@ Licensed firm
 
 333 W Merrick Rd, Unit B, Valley Stream, NY  
 
-🌐 [servicemasterbygbs.com](http://www.servicemasterbygbs.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Remediation Contractor License (SH126) #24-64YLV-SHMO (exp. 2026-12-31)  

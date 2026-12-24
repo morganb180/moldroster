@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-safeguard-solutions-llc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Queens, NY
 * Address: 30-51 Steinway St, Queens, NY
-* Phone: (516) 637-7543
 * Mold Assessment Contractor License (SH125) #26-6ZZI5-SHMO (exp. 2028-05-31)
 
 Get a quote: https://moldroster.com/quotes/?firm=NY0577 (goes to Environmental Safeguard Solutions LLC and up to 2 other nearby licensed pros)

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/indoor-environmental-safe-space-netwo
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richardson, TX (Dallas County)
 * Address: 280 W Renner Rd 3513, Richardson, TX
-* Phone: (817) 966-6440
-* Email: info@iesafespace.com
-* Website: https://www.iesafespace.com/
 * Google rating: 5.0 from 11 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1197 (exp. 2027-10-06)
 

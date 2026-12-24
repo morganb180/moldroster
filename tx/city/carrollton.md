@@ -28,7 +28,6 @@ Licensed firm
 
 2121 Midway Rd Suite 100, Carrollton, TX  
 
-🌐 [apexcos.com](https://apexcos.com/)  
 Google rating 4.5 (2 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -56,7 +55,6 @@ Licensed firm
 
 2235 Keller Way, Carrollton, TX  
 
-🌐 [ihst.com](https://www.ihst.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -72,7 +70,6 @@ Licensed firm
 
 3333 Earhart Dr Suite 210, Carrollton, TX  
 
-🌐 [targusassociates.com](https://www.targusassociates.com/)  
 Google rating 5.0 (1 review)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -114,7 +111,6 @@ Licensed firm
 
 3323 Sam Rayburn Run, Carrollton, TX  
 
-🌐 [alphaabatementsolutions.net](http://alphaabatementsolutions.net/)  
 Google rating 5.0 (19 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -130,7 +126,6 @@ Licensed firm
 
 4912 Dozier Rd, Carrollton, TX  
 
-🌐 [edrs-inc.com](http://www.edrs-inc.com/)  
 Google rating 4.0 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

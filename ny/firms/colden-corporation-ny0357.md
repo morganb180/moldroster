@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/colden-corporation-ny0357/
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Syracuse, NY (Onondaga County)
 * Address: 5842 Heritage Landing Dr, East Syracuse, NY
-* Phone: (315) 445-0847
-* Email: colden@colden.com
-* Website: http://www.colden.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6I61U-SHMO (exp. 2028-01-31)
 

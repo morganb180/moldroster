@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/noble-demolition-llc-tx0299/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * San Antonio, TX (Bexar County)
 * Address: 2516 Freedom Dr, San Antonio, TX
-* Phone: (210) 651-9497
-* Website: http://www.noble-dd.com/
 * Google rating: 3.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1295 (exp. 2027-06-06)
 

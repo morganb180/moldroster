@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/reactic-llc-dba-reactic-restoration-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Richmond, CA (Out of State/unknown County)
 * Address: 1711 Barrett Ave, Richmond, CA
-* Phone: (214) 730-6009
-* Website: https://reacticrestoration.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1567 (exp. 2027-04-04)
 

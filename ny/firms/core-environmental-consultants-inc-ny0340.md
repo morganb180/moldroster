@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/core-environmental-consultants-inc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Buffalo, NY (Erie County)
 * Address: 2312 Wehrle Dr, Buffalo, NY
-* Phone: (716) 689-4704
-* Website: https://coreenv.com/
 * Mold Assessment Contractor License (SH125) #25-6I9ES-SHMO (exp. 2027-12-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

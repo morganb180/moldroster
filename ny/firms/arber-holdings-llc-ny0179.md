@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/arber-holdings-llc-ny0179/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Cedarhurst, NY (Nassau County)
 * Address: 345 Marlborough Rd, Cedarhurst, NY
-* Phone: (917) 232-2266
 * Mold Assessment Contractor License (SH125) #26-6A989-SHMO (exp. 2028-08-31)
 * Mold Remediation Contractor License (SH126) #26-6AZSU-SHMO (exp. 2028-08-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/environmental-solutions-inc-tx0017/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 13831 Northwest Fwy Suite 440, Houston, TX
-* Phone: (713) 934-9944
-* Website: https://www.esi-texas.com/
 * Google rating: 4.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO0143 (exp. 2028-03-15)
 

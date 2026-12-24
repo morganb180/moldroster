@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/texas-turn-key-home-inspection-pllc-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * League City, TX (Galveston County)
 * Address: 2629 Aztec C Aztec Ct, League City, TX
-* Phone: (832) 551-4581
-* Website: https://www.turnkey-hi.com/contact-us
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1319 (exp. 2028-07-16)
 

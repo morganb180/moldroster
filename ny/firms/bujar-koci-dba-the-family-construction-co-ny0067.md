@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/bujar-koci-dba-the-family-constructio
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 60 28 Ave, Brooklyn, NY
-* Phone: (347) 672-4719
-* Email: thefamilyconstructioncompany@gmail.com
-* Website: https://tfc-company.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6HZRV-SHMO (exp. 2027-09-30)
 * Mold Assessment Contractor License (SH125) #25-6HZ3N-SHMO (exp. 2027-09-30)

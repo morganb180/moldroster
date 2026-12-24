@@ -10,8 +10,6 @@ canonical: https://moldroster.com/fl/firms/tisdale-construction-inc-fl0334/
 * Licensed by FL DBPR (Florida Department of Business and Professional Regulation)
 * Gulf Port, FL (Pinellas County)
 * Address: 5823 Skimmer Pt Blvd S, Gulf Port, FL
-* Phone: (727) 360-1891
-* Website: https://tisdaleconstruction.net/
 * Google rating: 4.0 from 8 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/najo-consulting-llc-ny0994/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yorktown Heights, NY (Westchester County)
 * Address: 225 Underhill Ave, Yorktown Heights, NY
-* Phone: (718) 712-0400
-* Email: najoconsulting@gmail.com
-* Website: https://najoconsulting.com/
 * Google rating: 5.0 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TK83-SHMO (exp. 2027-03-31)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/kfg-restoration-abatement-llc-ny0896/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 296 4th Ave, Brooklyn, NY
-* Phone: (718) 807-5351
 * Mold Remediation Contractor License (SH126) #25-6TJZ4-SHMO (exp. 2027-05-31)
 * Mold Assessment Contractor License (SH125) #25-6TJZ7-SHMO (exp. 2027-05-31)
 

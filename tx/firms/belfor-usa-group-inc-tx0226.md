@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/belfor-usa-group-inc-tx0226/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Birmingham, MI
 * Address: 185 Oakland Ave, Birmingham, MI
-* Phone: (248) 594-1144
-* Website: https://www.belfor.com/us/en/locations/
 * Google rating: 3.4 from 32 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0186 (exp. 2027-05-02)
 

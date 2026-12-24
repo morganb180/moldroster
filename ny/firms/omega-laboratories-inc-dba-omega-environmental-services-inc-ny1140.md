@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/omega-laboratories-inc-dba-omega-envi
 * Licensed by NYS DOL (New York State Department of Labor)
 * South Hackensack, NJ (Bergen County)
 * Address: 280 Huyler St, South Hackensack, NJ
-* Phone: (201) 489-8700
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZE6O-SHMO (exp. 2028-02-29)
 

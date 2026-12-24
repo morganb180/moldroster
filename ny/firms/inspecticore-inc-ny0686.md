@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/inspecticore-inc-ny0686/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Smithtown, NY (Suffolk County)
 * Address: 319 E Main St, Smithtown, NY
-* Phone: (631) 366-2776
-* Email: nate@inspecticore.com
-* Website: https://www.inspecticore.com/
 * Google rating: 5.0 from 2828 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-61CVP-SHMO (exp. 2027-10-31)
 

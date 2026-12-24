@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/pro-spec-residential-services-llc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Chestertown, NY (Warren County)
 * Address: 1319 Friends Lake Rd, Chestertown, NY
-* Phone: (518) 796-5699
-* Website: https://jgibbprospec.com/
 * Google rating: 4.1 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TJMM-SHMO (exp. 2027-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/verify-home-inspection-llc-ny1480/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 3 Neptune Rd N13, Poughkeepsie, NY
-* Phone: (845) 554-2137
-* Website: https://www.verifyhomeinspection-ny.com/
 * Google rating: 5.0 from 136 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63OST-SHMO (exp. 2026-10-31)
 

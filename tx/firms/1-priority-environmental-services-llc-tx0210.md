@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/1-priority-environmental-services-llc
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * North Richland Hills, TX (Tarrant County)
 * Address: 4028 Daley Ave, North Richland Hills, TX
-* Phone: (817) 595-0790
-* Email: bid@go1priority.com
-* Website: https://go1priority.com/fort-worth-headquarters/
 * Google rating: 4.2 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0116 (exp. 2028-01-07)
 

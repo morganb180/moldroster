@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/n-williamson-dc0080/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (202) 207-8687
-* Email: saltheawilo@gmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0080 (goes to N. Williamson and up to 2 other nearby licensed pros)
 

@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/contractor-support-group-llc-tx0568/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Decatur, TX (Wise County)
 * Address: 4334 US Hwy 380 W Suite 500, Decatur, TX
-* Phone: (817) 683-6515
 * Mold Remediation Company #RCO1741 (exp. 2027-11-18)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0568

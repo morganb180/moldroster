@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/braun-intertec-corporation-tx0108/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Minneapolis, MN (Out of State/unknown County)
 * Address: 11001 Hampshire Ave S, Minneapolis, MN
-* Phone: (952) 995-2000
-* Website: https://braunintertec.com/
 * Google rating: 3.7 from 39 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1200 (exp. 2027-11-14)
 

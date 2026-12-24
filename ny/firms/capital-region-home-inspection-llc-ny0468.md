@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/capital-region-home-inspection-llc-ny
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melrose, NY (Rensselaer County)
 * Address: 159 LeLoup Rd, Melrose, NY
-* Phone: (518) 751-0386
-* Email: dustin@capitalregionhomeinspection.com
-* Website: https://www.capitalregionhomeinspection.com/schedule-an-inspection
 * Google rating: 4.9 from 92 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6Z9VU-SHMO (exp. 2028-04-30)
 

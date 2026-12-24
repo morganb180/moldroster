@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/accredited-environmental-technologies
 * Licensed by NYS DOL (New York State Department of Labor)
 * Media, PA (Delaware County)
 * Address: 28 N Pennell Rd, Media, PA
-* Phone: (610) 891-0114
-* Website: http://www.aetinc.biz/
 * Google rating: 2.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64TB5-SHMO (exp. 2027-01-31)
 

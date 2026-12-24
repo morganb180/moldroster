@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/total-environmental-concepts-dc0117/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (443) 621-1149
-* Email: jdean@teci.pro
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0117 (goes to Total Environmental Concepts and up to 2 other nearby licensed pros)
 

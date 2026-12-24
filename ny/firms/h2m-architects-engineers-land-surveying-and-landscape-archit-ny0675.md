@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/h2m-architects-engineers-land-surveyi
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melville, NY (Suffolk County)
 * Address: 538 Broadhollow Rd, 4th Floor East, Melville, NY
-* Phone: (631) 756-8000
-* Website: http://www.h2m.com/
 * Google rating: 4.8 from 16 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6IEQ6-SHMO (exp. 2027-12-31)
 

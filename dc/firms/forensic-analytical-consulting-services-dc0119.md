@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/forensic-analytical-consulting-servic
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (703) 319-1302
-* Email: mike.s@facs.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0119 (goes to Forensic Analytical Consulting Services and up to 2 other nearby licensed pros)
 

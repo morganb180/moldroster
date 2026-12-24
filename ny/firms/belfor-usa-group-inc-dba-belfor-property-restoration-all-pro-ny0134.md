@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/belfor-usa-group-inc-dba-belfor-prope
 * Licensed by NYS DOL (New York State Department of Labor)
 * North White Plains, NY (Westchester County)
 * Address: 75 Virginia Rd Belfor, North White Plains, NY
-* Phone: (914) 798-1440
-* Website: https://www.belfor.com/us/en/locations/
 * Google rating: 3.4 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6zuvs-shmo (exp. 2028-03-31)
 

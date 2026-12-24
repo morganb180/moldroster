@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/ct-restoration-tx0260/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 6613 19th St, Lubbock, TX
-* Phone: (806) 795-5142
 * Mold Remediation Company #RCO1142 (exp. 2028-03-05)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0260

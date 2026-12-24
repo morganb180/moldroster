@@ -10,8 +10,6 @@ canonical: https://moldroster.com/dc/firms/vero-consult-dc0010/
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * VA
 * Address: VA
-* Phone: (571) 217-3172
-* Email: craig@veroconsult.us
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0010 (goes to Vero Consult and up to 2 other nearby licensed pros)
 

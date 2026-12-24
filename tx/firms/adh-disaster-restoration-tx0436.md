@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/adh-disaster-restoration-tx0436/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Southlake, TX (Tarrant County)
 * Address: 515 W Southlake Blvd Suite 150, Southlake, TX
-* Phone: (214) 704-8765
-* Email: info@adhdr.com
-* Website: http://adhdr.com/
 * Google rating: 4.7 from 14 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1577 (exp. 2027-07-12)
 

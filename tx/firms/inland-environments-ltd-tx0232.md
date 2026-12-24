@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/inland-environments-ltd-tx0232/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Kingwood, TX (Harris County)
 * Address: PO Box 6751, Kingwood, TX
-* Phone: (281) 354-7500
-* Website: https://inlandenvironments.com/
 * Google rating: 4.9 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO0230 (exp. 2026-12-14)
 

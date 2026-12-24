@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/dry-guys-water-damage-solutions-llc-t
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Cleveland, TX (Liberty County)
 * Address: 18060 Hill Rd, Cleveland, TX
-* Phone: (936) 718-1616
-* Email: eric@dryguyswaterdamage.com
-* Website: http://dryguyswaterdamage.com/
 * Google rating: 5.0 from 79 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1582 (exp. 2027-12-03)
 

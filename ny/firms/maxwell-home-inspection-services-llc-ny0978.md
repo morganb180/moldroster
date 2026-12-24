@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/maxwell-home-inspection-services-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Troy, NY (Rensselaer County)
 * Address: 46 Northern Dr, Troy, NY
-* Phone: (518) 344-4920
-* Email: maxwellhomeinspectionservices@gmail.com
-* Website: https://www.maxwellhomeinspections.com/contact-home-inspector
 * Google rating: 4.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UWFS-SHMO (exp. 2027-09-30)
 

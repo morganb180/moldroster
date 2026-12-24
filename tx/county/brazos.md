@@ -26,7 +26,6 @@ Licensed firm
 
 PO Box 12333, College Station, TX  
 
-🌐 [ccpes.net](http://www.ccpes.net/)  
 Google rating 4.3 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -226,7 +225,6 @@ Licensed firm
 
 1144 Fawn Lake Dr, Bryan, TX  
 
-🌐 [albollc.com](https://albollc.com/)  
 Google rating 2.3 (3 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -266,7 +264,6 @@ Licensed firm
 
 12729 Sh-30, College Station, TX  
 
-🌐 [omni-pros.com](https://omni-pros.com/)  
 Google rating 4.9 (77 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

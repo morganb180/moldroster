@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/broadway-design-and-build-llc-ny0334/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mechanicville, NY (Saratoga County)
 * Address: 216 Saratoga Ave, Mechanicville, NY
-* Phone: (518) 915-3291
-* Website: http://www.broadwaydesignbuild.com/
 * Google rating: 4.9 from 12 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-67PQY-SHMO (exp. 2027-12-31)
 

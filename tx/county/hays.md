@@ -26,7 +26,6 @@ Licensed firm
 
 485 Miss Don Miss Donna Ln Miss Donna Ln, Dripping Springs, TX  
 
-🌐 [indoormoldinspectortexas.com](http://indoormoldinspectortexas.com/)  
 Google rating 3.5 (6 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -42,7 +41,6 @@ Licensed firm
 
 125 Archers Way, San Marcos, TX  
 
-🌐 [txstec.com](http://www.txstec.com/)  
 Google rating 5.0 (4 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -326,7 +324,6 @@ Licensed firm
 
 1955 Fm 2001 Suite 500, Buda, TX  
 
-🌐 [unitedwaterrestoration.com](https://unitedwaterrestoration.com/us/texas/austin)  
 Google rating 5.0 (49 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -354,7 +351,6 @@ Licensed firm
 
 1032 Canyon Bend Dr Suite C, Dripping Springs, TX  
 
-🌐 [capedgeenvironmental.com](https://capedgeenvironmental.com/)  
 Google rating 5.0 (8 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

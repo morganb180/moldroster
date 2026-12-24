@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/a-b-inspection-services-corp-ny0204/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Arverne, NY (Queens County)
 * Address: 543 Beach 68th St, Arverne, NY
-* Phone: (151) 684-9696
-* Email: kadedeji1@gmail.com
-* Website: https://aandbinspectionservices.com/
 * Mold Assessment Contractor License (SH125) #26-6ZG1B-SHMO (exp. 2028-03-31)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

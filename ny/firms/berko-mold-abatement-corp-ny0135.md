@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/berko-mold-abatement-corp-ny0135/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 862 Mcdonald Ave 1, Brooklyn, NY
-* Phone: (347) 732-7531
-* Email: info@berkoenv.com
-* Website: https://berkoenv.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6TQ1W-SHMO (exp. 2027-05-31)
 * Mold Remediation Contractor License (SH126) #25-6TQ1X-SHMO (exp. 2027-05-31)

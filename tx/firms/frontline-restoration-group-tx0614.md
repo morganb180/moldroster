@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/frontline-restoration-group-tx0614/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 10205 Windfern Rd, Houston, TX
-* Phone: (281) 838-9214
-* Website: https://www.frontlinerestores.com/
 * Google rating: 5.0 from 24 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1788 (exp. 2028-04-14)
 

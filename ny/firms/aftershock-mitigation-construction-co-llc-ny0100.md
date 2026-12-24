@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/aftershock-mitigation-construction-co
 * Licensed by NYS DOL (New York State Department of Labor)
 * Marcy, NY (Oneida County)
 * Address: 6694 Seavy Rd, Marcy, NY
-* Phone: (315) 273-9555
 * Mold Remediation Contractor License (SH126) #25-67VAP-SHMO (exp. 2027-11-30)
 * Mold Assessment Contractor License (SH125) #25-656GK-SHMO (exp. 2027-06-30)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/gramercy-group-inc-ny0723/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Wantagh, NY (Nassau County)
 * Address: 3000 Burns Ave, Wantagh, NY
-* Phone: (516) 876-0020
-* Email: info@gramercyusa.com
-* Website: https://gramercyusa.com/
 * Google rating: 4.5 from 11 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6LSAS-SHMO (exp. 2027-08-31)
 

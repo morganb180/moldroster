@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/thomas-madigan-dba-pristine-inspectio
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Quogue, NY (Suffolk County)
 * Address: 15 W End Ave, East Quogue, NY
-* Phone: (631) 278-5872
-* Website: https://pristineinspection.com/
 * Google rating: 5.0 from 3 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6AGS4-SHMO (exp. 2028-04-30)
 

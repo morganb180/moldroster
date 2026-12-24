@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/fisher-associates-pe-ls-la-dpc-ny0652
 * Licensed by NYS DOL (New York State Department of Labor)
 * Rochester, NY (Monroe County)
 * Address: 180 Charlotte St, Rochester, NY
-* Phone: (585) 334-1310
-* Email: info@fisherassoc.com
-* Website: http://www.fisherassoc.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-67CG1-SHMO (exp. 2027-11-30)
 

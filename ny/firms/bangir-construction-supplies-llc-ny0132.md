@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/bangir-construction-supplies-llc-ny01
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pompton Lakes, NJ (Passaic County)
 * Address: 1050 Colfax Ave, Pompton Lakes, NJ
-* Phone: (716) 867-2012
 * Google rating: 5.0 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65ADC-SHMO (exp. 2027-05-31)
 

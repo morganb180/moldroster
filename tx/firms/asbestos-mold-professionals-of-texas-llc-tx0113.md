@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/asbestos-mold-professionals-of-texas-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Irving, TX (Dallas County)
 * Address: 1433 Glenbrook Dr, Irving, TX
-* Phone: (469) 271-3705
 * Mold Assessment Company #ACO1220 (exp. 2027-01-14)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0113

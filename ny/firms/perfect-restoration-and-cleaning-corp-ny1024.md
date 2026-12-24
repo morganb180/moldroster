@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/perfect-restoration-and-cleaning-corp
 * Licensed by NYS DOL (New York State Department of Labor)
 * Suffern, NY (Rockland County)
 * Address: 51 Wayne Ave, Suffern, NY
-* Phone: (845) 388-1000
-* Website: http://www.perfectrestoration24.com/
 * Google rating: 5.0 from 72 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6SLAU-SHMO (exp. 2028-02-29)
 

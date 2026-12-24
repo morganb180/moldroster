@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/kalnik-corp-ny0894/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melville, NY (Suffolk County)
 * Address: 4 Sleepy Ln, Melville, NY
-* Phone: (917) 434-7707
-* Email: kalnikgc@gmail.com
-* Website: https://kalnikgc.com/
 * Mold Assessment Contractor License (SH125) #25-67QOD-SHMO (exp. 2027-12-31)
 * Mold Remediation Contractor License (SH126) #25-67V4U-SHMO (exp. 2027-11-30)
 

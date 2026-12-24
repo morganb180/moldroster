@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/diane-rodriguez-dba-freedom-environme
 * Licensed by NYS DOL (New York State Department of Labor)
 * Mastic, NY (Suffolk County)
 * Address: 54 Floradora Dr, Mastic, NY
-* Phone: (631) 800-6441
-* Email: fmlhsusa@gmail.com
-* Website: http://www.freedomveritas.com/
 * Google rating: 5.0 from 97 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-65N7G-SHMO (exp. 2027-03-31)
 

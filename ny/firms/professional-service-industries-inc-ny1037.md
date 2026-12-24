@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/professional-service-industries-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Latham, NY (Albany County)
 * Address: 17 British American Blvd, Latham, NY
-* Phone: (518) 377-9841
-* Website: https://www.intertek.com/building/psi/locations/new-york/latham/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZXPS-SHMO (exp. 2028-07-31)
 

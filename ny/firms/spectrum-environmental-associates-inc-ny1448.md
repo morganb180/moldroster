@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/spectrum-environmental-associates-inc
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 2539 Albany St, Schenectady, NY
-* Phone: (518) 346-6374
-* Email: staff@4spectrum.com
-* Website: http://www.4spectrum.com/
 * Google rating: 5.0 from 9 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6I1OU-SHMO (exp. 2028-01-31)
 

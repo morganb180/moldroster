@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/texas-tech-university-e-h-and-s-tx002
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 407 Flint Ave Rm 122, Lubbock, TX
-* Phone: (806) 742-3876
 * Mold Assessment Company #ACO0188 (exp. 2027-04-08)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0027

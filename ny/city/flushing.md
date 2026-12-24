@@ -52,7 +52,6 @@ Licensed firm
 
 4820 206th St 4820 206th St, Flushing, NY  
 
-🌐 [nycleadtestnyc.com](https://nycleadtestnyc.com/)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
 Mold Assessment Contractor License (SH125) #26-693PX-SHMO (exp. 2028-08-31)  

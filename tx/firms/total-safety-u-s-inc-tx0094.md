@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/total-safety-u-s-inc-tx0094/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Pasadena, TX (Harris County)
 * Address: 4210 Malone Dr, Pasadena, TX
-* Phone: (281) 291-4800
-* Email: dotverifications@totalsafety.com
-* Website: http://www.totalsafety.com/
 * Google rating: 3.8 from 25 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1175 (exp. 2028-08-12)
 

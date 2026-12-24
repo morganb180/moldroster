@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/nrc-east-environmental-services-inc-n
 * Licensed by NYS DOL (New York State Department of Labor)
 * Norwood, MA (Norfolk County)
 * Address: 3 Edgewater Dr Suite 101, Norwood, MA
-* Phone: (315) 463-1643
 * Mold Remediation Contractor License (SH126) #26-66C4C-SHMO (exp. 2028-03-31)
 * Mold Assessment Contractor License (SH125) #24-63VEV-SHMO (exp. 2026-10-31)
 

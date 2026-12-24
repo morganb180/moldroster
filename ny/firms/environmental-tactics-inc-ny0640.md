@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/environmental-tactics-inc-ny0640/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Matawan, NJ (Monmouth County)
 * Address: 64 Broad St, Matawan, NJ
-* Phone: (732) 290-2217
-* Website: http://www.envtactics.com/
 * Google rating: 1.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6UXG8-SHMO (exp. 2027-04-30)
 

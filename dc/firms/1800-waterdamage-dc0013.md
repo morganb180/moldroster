@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/1800-waterdamage-dc0013/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 215-0500
-* Email: laire.bourne@1800waterdamage.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0013 (goes to 1800 waterdamage and up to 2 other nearby licensed pros)
 

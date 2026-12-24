@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/air-care-restoration-llc-tx0624/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Abilene, TX (Taylor County)
 * Address: 2241 S 41st St Suite A, Abilene, TX
-* Phone: (325) 339-8723
-* Email: info@aircarerestoration.com
-* Website: https://aircarerestoration.com/
 * Google rating: 5.0 from 22 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1798 (exp. 2028-05-21)
 

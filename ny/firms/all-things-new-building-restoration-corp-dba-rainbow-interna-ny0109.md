@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/all-things-new-building-restoration-c
 * Licensed by NYS DOL (New York State Department of Labor)
 * Binghamton, NY (Broome County)
 * Address: 126 E Service Rd, Binghamton, NY
-* Phone: (607) 251-3000
 * Mold Remediation Contractor License (SH126) #25-6IDNC-SHMO (exp. 2027-12-31)
 * Mold Assessment Contractor License (SH125) #25-6LPOL-SHMO (exp. 2027-12-31)
 

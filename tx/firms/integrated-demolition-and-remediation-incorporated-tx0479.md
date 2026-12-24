@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/integrated-demolition-and-remediation
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Anaheim, CA
 * Address: 421 E Cerritos Ave, Anaheim, CA
-* Phone: (714) 340-3333
 * Mold Remediation Company #RCO1645 (exp. 2028-07-23)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0479

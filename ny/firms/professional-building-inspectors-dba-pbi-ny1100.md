@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/professional-building-inspectors-dba-
 * Licensed by NYS DOL (New York State Department of Labor)
 * East Setauket, NY (Suffolk County)
 * Address: 6 Julia Cir, East Setauket, NY
-* Phone: (631) 474-1534
-* Email: info@professionalbuildinginspector.com
-* Website: https://professionalbuildinginspector.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6IFXX-SHMO (exp. 2028-02-29)
 

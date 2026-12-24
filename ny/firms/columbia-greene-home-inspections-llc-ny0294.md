@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/columbia-greene-home-inspections-llc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Hudson, NY (Columbia County)
 * Address: 1326 US Route 9, Hudson, NY
-* Phone: (518) 598-4861
-* Email: cghi518@gmail.com
-* Website: https://cghi518.com/
 * Google rating: 5.0 from 15 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HN4G-SHMO (exp. 2027-07-31)
 

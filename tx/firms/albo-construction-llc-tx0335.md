@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/albo-construction-llc-tx0335/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Bryan, TX (Brazos County)
 * Address: 1144 Fawn Lake Dr, Bryan, TX
-* Phone: (979) 574-3026
-* Email: allan@albollc.com
-* Website: https://albollc.com/
 * Google rating: 2.3 from 3 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1386 (exp. 2027-05-08)
 

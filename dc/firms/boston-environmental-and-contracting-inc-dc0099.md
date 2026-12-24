@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/boston-environmental-and-contracting-
 * Mold assessment, Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (571) 455-2043
-* Email: jlynch@bostonenvinc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0099 (goes to Boston Environmental and Contracting, Inc. and up to 2 other nearby licensed pros)
 

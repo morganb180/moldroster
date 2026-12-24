@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/austin-fire-and-flood-llc-tx0392/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Austin, TX (Travis County)
 * Address: 2900 W Anderson Ln C200-348, Austin, TX
-* Phone: (512) 912-6814
 * Mold Remediation Company #RCO1506 (exp. 2028-03-09)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0392

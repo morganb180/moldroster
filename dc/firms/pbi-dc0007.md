@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/pbi-dc0007/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (410) 599-8786
-* Email: steve@pbi1988.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0007 (goes to PBI and up to 2 other nearby licensed pros)
 

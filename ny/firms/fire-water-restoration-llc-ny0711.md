@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/fire-water-restoration-llc-ny0711/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Syracuse, NY (Onondaga County)
 * Address: 7035 Van Buren Rd, Syracuse, NY
-* Phone: (315) 635-0383
-* Website: http://firewater-restoration.com/
 * Google rating: 4.9 from 57 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63P34-SHMO (exp. 2026-10-31)
 

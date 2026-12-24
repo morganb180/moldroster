@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/carroll-s-inspection-services-tx0159/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Olmito, TX (Cameron County)
 * Address: 6805 W Lakeside Blvd, Olmito, TX
-* Phone: (956) 459-2636
-* Website: http://www.carrollsinspectors.com/
 * Google rating: 4.7 from 29 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1281 (exp. 2027-05-28)
 

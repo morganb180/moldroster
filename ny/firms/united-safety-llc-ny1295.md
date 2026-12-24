@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/united-safety-llc-ny1295/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Pompton Plains, NJ (Morris County)
 * Address: 101 Alexander Ave Unit 4, Pompton Plains, NJ
-* Phone: (973) 276-0099
-* Email: info@unitedsafetynj.com
-* Website: http://www.unitedsafetynj.com/
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-63GVA-SHMO (exp. 2028-08-31)
 

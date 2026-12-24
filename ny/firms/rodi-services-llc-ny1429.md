@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/rodi-services-llc-ny1429/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Congers, NY (Rockland County)
 * Address: 220 S Grant Ave, Congers, NY
-* Phone: (845) 893-0043
-* Email: yankeeipm@yahoo.com
-* Website: http://rodiservice.com/
 * Google rating: 4.5 from 8 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6IZYY-SHMO (exp. 2028-01-31)
 

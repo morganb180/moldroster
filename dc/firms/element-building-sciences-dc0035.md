@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/element-building-sciences-dc0035/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (240) 750-9082
-* Email: eric_hruska@hotmail.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0035 (goes to Element Building Sciences and up to 2 other nearby licensed pros)
 

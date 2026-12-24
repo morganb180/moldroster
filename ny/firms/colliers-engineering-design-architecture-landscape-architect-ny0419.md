@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/colliers-engineering-design-architect
 * Licensed by NYS DOL (New York State Department of Labor)
 * Holmdel, NY
 * Address: 101 Crawfords Corner Rd, Suite 3400, Holmdel, NY
-* Phone: (732) 383-1950
-* Website: http://www.colliersengineering.com/
 * Google rating: 4.0 from 29 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-64ZIT-SHMO (exp. 2027-02-28)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/long-island-mold-testing-llc-ny0850/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Babylon, NY (Suffolk County)
 * Address: 114 Whalers Cv, Babylon, NY
-* Phone: (631) 882-4356
-* Email: info@longislandmoldsolutions.com
-* Website: https://longislandmoldsolutions.com/
 * Google rating: 5.0 from 119 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-63BPF-SHMO (exp. 2028-09-30)
 

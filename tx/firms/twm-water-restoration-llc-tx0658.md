@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/twm-water-restoration-llc-tx0658/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Frisco, TX (Collin County)
 * Address: 4504 Bayport Dr, Frisco, TX
-* Phone: (346) 374-1288
 * Mold Remediation Company #RCO1832 (exp. 2028-09-30)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0658

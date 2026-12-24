@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/cleanhealth-environmental-dc0073/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (301) 395-2405
-* Email: anderson@cleanhealthenv.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0073 (goes to CleanHealth Environmental and up to 2 other nearby licensed pros)
 

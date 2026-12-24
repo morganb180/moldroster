@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/atco-contracting-group-inc-ny0094/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Melville, NY (Suffolk County)
 * Address: 105 Maxess Rd Suite N206, Melville, NY
-* Phone: (718) 606-1076
-* Email: info@atcocontracting.com
-* Website: http://www.atcocontracting.com/
 * Google rating: 4.4 from 5 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63O5N-SHMO (exp. 2026-10-31)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/c-c-flooring-llc-ny0336/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Yonkers, NY (Westchester County)
 * Address: 941 McLean Ave Suite 387, Yonkers, NY
-* Phone: (914) 469-7582
-* Email: r.rcarpets@verizon.net
-* Website: http://www.randrcarpets.com/
 * Google rating: 4.2 from 21 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-6URGE-SHMO (exp. 2027-08-31)
 

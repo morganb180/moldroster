@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/r-mcgrady-dc0045/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (570) 472-2814
-* Email: rmcgrady@labellapc.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0045 (goes to R. McGrady and up to 2 other nearby licensed pros)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/american-water-damage-of-dfw-llc-tx05
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Arlington, TX (Tarrant County)
 * Address: 2901 Galleria Dr, Arlington, TX
-* Phone: (817) 628-0606
-* Website: https://americanwaterdamage.com/dfw
 * Google rating: 4.4 from 1376 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1722 (exp. 2027-09-02)
 

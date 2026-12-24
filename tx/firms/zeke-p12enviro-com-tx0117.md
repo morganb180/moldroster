@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/zeke-p12enviro-com-tx0117/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lafayette, LA
 * Address: 215 Republic Ave Apt 5304, Lafayette, LA
-* Phone: (337) 257-8792
 * Mold Assessment Company #ACO1226 (exp. 2027-03-06)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0117

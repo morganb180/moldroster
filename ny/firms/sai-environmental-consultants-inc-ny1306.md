@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/sai-environmental-consultants-inc-ny1
 * Licensed by NYS DOL (New York State Department of Labor)
 * Astoria, NY (Queens County)
 * Address: 3702 Astoria Blvd S, Ste#202, Astoria, NY
-* Phone: (718) 204-0100
 * Google rating: 5.0 from 4 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #26-6ZHYP-SHMO (exp. 2028-04-30)
 

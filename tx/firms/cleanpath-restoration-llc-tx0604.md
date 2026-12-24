@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/cleanpath-restoration-llc-tx0604/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 5701 N Stanton, El Paso, TX
-* Phone: (833) 601-4010
-* Email: workorders@cleanpathrestoration.com
-* Website: https://www.cleanpathrestoration.com/
 * Mold Remediation Company #RCO1778 (exp. 2028-03-16)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/regal-general-contractors-llc-tx0309/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 2611 Arabelle St, Houston, TX
-* Phone: (713) 862-8433
-* Email: info@regalgc.com
-* Website: http://regalgc.com/
 * Google rating: 4.8 from 16 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1314 (exp. 2027-10-22)
 

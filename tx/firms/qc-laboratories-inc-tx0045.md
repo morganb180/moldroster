@@ -10,7 +10,6 @@ canonical: https://moldroster.com/tx/firms/qc-laboratories-inc-tx0045/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 10810 Northwest Fwy, Houston, TX
-* Phone: (713) 695-1133
 * Google rating: 3.7 from 6 reviews (as of Oct 30, 2026)
 * Mold Assessment Company #ACO1047 (exp. 2027-05-21)
 

@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/a-m-environmental-llc-tx0348/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Pasadena, TX (Harris County)
 * Address: 101 Main St, Pasadena, TX
-* Phone: (713) 678-7519
-* Email: oscar@aandmenvironmental.com
-* Website: http://aandmenvironmental.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1418 (exp. 2028-04-15)
 

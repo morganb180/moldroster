@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-casa-group-inc-ny1400/
 * Licensed by NYS DOL (New York State Department of Labor)
 * New York, NY
 * Address: 120 Broadway Suite 2775, New York, NY
-* Phone: (212) 233-6348
-* Email: info@tcgehs.com
-* Website: https://www.tcgehs.com/
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-66C7H-SHMO (exp. 2028-03-31)
 

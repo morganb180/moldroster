@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/kayafas-contracting-co-inc-ny0836/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Woodside, NY (Queens County)
 * Address: 64-11 Broadway, Woodside, NY
-* Phone: (718) 458-5545
 * Google rating: 5.0 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-61CGV-SHMO (exp. 2028-11-30)
 

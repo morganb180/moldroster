@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/gumshoe-home-inspections-llc-ny0733/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Schenectady, NY
 * Address: 18 Cherry Ln, Schenectady, NY
-* Phone: (518) 577-2318
-* Website: https://gumshoe-home-inspections.com/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #24-63N43-SHMO (exp. 2026-10-31)
 

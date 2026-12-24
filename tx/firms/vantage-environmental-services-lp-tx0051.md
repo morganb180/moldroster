@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/vantage-environmental-services-lp-tx0
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Addison, TX (Dallas County)
 * Address: 15851 Dallas Pkwy Suite 600, Addison, TX
-* Phone: (214) 561-8690
-* Website: https://vantage-environmental.com/
 * Mold Assessment Company #ACO1069 (exp. 2028-10-17)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

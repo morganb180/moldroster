@@ -10,9 +10,6 @@ canonical: https://moldroster.com/dc/firms/aerosol-monitoring-analysis-inc-dc014
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * MD
 * Address: MD
-* Phone: (410) 684-3327
-* Email: awashington@amaconsulting.com
-* Website: https://amatraining.com/
 * Google rating: 4.9 from 7 reviews (as of Oct 30, 2026)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

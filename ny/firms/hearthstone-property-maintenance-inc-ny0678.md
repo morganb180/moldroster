@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/hearthstone-property-maintenance-inc-
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 123 Smith St, Poughkeepsie, NY
-* Phone: (646) 279-7516
 * Mold Remediation Contractor License (SH126) #26-66SFQ-SHMO (exp. 2028-04-30)
 
 Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy, retrieved 2026-10-12. Verify: https://dol.ny.gov/mold-program. Claim / correct: https://moldroster.com/claim-listing/?id=NY0678

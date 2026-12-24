@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/global-industry-group-tx0394/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Pearland, TX (Brazoria County)
 * Address: 3129 Kingsley Dr Suite 520, Pearland, TX
-* Phone: (469) 235-3840
-* Website: https://www.globalindg.com/
 * Mold Remediation Company #RCO1514 (exp. 2028-05-15)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

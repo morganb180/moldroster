@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/mark-cerrone-inc-ny0801/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Niagara Falls, NY
 * Address: 2368 Maryland Ave, Niagara Falls, NY
-* Phone: (716) 282-5244
-* Website: http://www.markcerrone.com/
 * Google rating: 3.6 from 13 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6AR34-SHMO (exp. 2028-04-30)
 

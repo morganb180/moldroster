@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/advanced-cleaning-restoration-service
 * Licensed by NYS DOL (New York State Department of Labor)
 * Johnstown, NY (Fulton County)
 * Address: 363 N Perry St, Johnstown, NY
-* Phone: (518) 773-2435
-* Website: https://moldnwater.com/
 * Google rating: 4.9 from 284 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6UUHD-SHMO (exp. 2028-07-31)
 

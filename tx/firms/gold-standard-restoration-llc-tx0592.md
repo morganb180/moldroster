@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/gold-standard-restoration-llc-tx0592/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 7717 Milwaukee Ave Unit E 246, Lubbock, TX
-* Phone: (806) 808-7886
-* Email: adam@goldstandardres.com
-* Website: https://www.goldstandardres.com/
 * Google rating: 4.9 from 18 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1766 (exp. 2028-02-26)
 

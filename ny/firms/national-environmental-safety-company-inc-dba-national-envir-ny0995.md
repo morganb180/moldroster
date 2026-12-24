@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/national-environmental-safety-company
 * Licensed by NYS DOL (New York State Department of Labor)
 * New Hyde park, NY (Nassau County)
 * Address: 900 3rd Ave, New Hyde park, NY
-* Phone: (718) 361-0044
-* Website: http://www.nesco.cc/
 * Google rating: 5.0 from 1 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #25-65QUR-SHMO (exp. 2027-04-30)
 

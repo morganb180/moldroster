@@ -10,7 +10,6 @@ canonical: https://moldroster.com/ny/firms/certified-management-maintenance-corp
 * Licensed by NYS DOL (New York State Department of Labor)
 * Brooklyn, NY (Kings County)
 * Address: 5318 Ave N, Brooklyn, NY
-* Phone: (718) 859-1800
 * Google rating: 3.7 from 7 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #26-6Z7PE-SHMO (exp. 2028-03-31)
 

@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/lubbock-steamer-restoration-cleaning-
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Lubbock, TX
 * Address: 610 County Rd 7700, Lubbock, TX
-* Phone: (806) 748-8400
-* Website: https://www.lubbocksteamer.com/
 * Google rating: 4.6 from 72 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1592 (exp. 2027-10-17)
 

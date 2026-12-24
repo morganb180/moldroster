@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/the-saban-engineering-group-inc-dba-t
 * Licensed by NYS DOL (New York State Department of Labor)
 * Lyndhurst, NJ (Bergen County)
 * Address: 201 Stuyvesant Ave, Lyndhurst, NJ
-* Phone: (212) 372-0338
-* Website: http://sabancorp.com/
 * Mold Assessment Contractor License (SH125) #26-6ZIL9-SHMO (exp. 2028-02-29)
 
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.

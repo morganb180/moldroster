@@ -28,7 +28,6 @@ Licensed firm
 
 39-27 29th St Suite 1, Long Island City, NY  
 
-🌐 [greenorchardgroup.com](https://greenorchardgroup.com/)  
 Google rating 5.0 (339 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -69,7 +68,6 @@ Licensed firm
 
 35-40 36th St, Long Island City, NY  
 
-🌐 [kamconsultants.com](https://www.kamconsultants.com/)  
 Google rating 4.7 (14 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -85,7 +83,6 @@ Licensed firm
 
 39-27 29th St Suite 2, Long Island City, NY  
 
-🌐 [mandmenvironmental.com](http://www.mandmenvironmental.com/)  
 Google rating 3.4 (51 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -126,7 +123,6 @@ Licensed firm
 
 10-59 Jackson Ave, Long Island City, NY  
 
-🌐 [testortech.com](https://testortech.com/)  
 Google rating 4.6 (27 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -169,7 +165,6 @@ Licensed firm
 
 33-01 Vernon Blvd, Long Island City, NY  
 
-🌐 [krausinc.com](http://www.krausinc.com/)  
 Google rating 3.3 (57 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -209,7 +204,6 @@ Licensed firm
 
 27-05 41st Ave Unit Com-1, Long Island City, NY  
 
-🌐 [mulberryrestoration.com](https://mulberryrestoration.com/)  
 Google rating 5.0 (17 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -240,7 +234,6 @@ Licensed firm
 
 11-02 Queens Plaza South, Long Island City, NY  
 
-🌐 [palcorp.com](http://palcorp.com/)  
 Google rating 4.3 (41 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 
@@ -268,7 +261,6 @@ Licensed firm
 
 43-01 21st St Suite 105B, Long Island City, NY  
 
-🌐 [superiornyc.com](https://www.superiornyc.com/)  
 Google rating 5.0 (120 reviews)  
 Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
 

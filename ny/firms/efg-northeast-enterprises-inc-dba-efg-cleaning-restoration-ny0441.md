@@ -10,9 +10,6 @@ canonical: https://moldroster.com/ny/firms/efg-northeast-enterprises-inc-dba-efg
 * Licensed by NYS DOL (New York State Department of Labor)
 * Poughkeepsie, NY (Dutchess County)
 * Address: 95 N Clinton St, Poughkeepsie, NY
-* Phone: (845) 797-5780
-* Email: ggass28@gmail.com
-* Website: https://efgrestoration.com/
 * Google rating: 4.9 from 156 reviews (as of Oct 30, 2026)
 * Mold Remediation Contractor License (SH126) #24-63T8Q-SHMO (exp. 2026-10-31)
 

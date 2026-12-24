@@ -10,9 +10,6 @@ canonical: https://moldroster.com/tx/firms/strategic-filtration-inc-tx0278/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * Houston, TX (Harris County)
 * Address: 2500 Fairway Park Dr, Houston, TX
-* Phone: (713) 939-0505
-* Email: sales@strategicfiltration.com
-* Website: http://www.strategicfiltration.com/
 * Google rating: 3.4 from 10 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1238 (exp. 2028-09-22)
 

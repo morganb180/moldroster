@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/restorecore-dc0021/
 * Mold remediation
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (410) 220-0560
-* Email: alan.rosenberg@restorecore.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0021 (goes to RestoreCore and up to 2 other nearby licensed pros)
 

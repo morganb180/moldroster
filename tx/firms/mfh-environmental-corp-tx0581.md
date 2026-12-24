@@ -10,8 +10,6 @@ canonical: https://moldroster.com/tx/firms/mfh-environmental-corp-tx0581/
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * El Paso, TX
 * Address: 1932 W Paisano Dr, El Paso, TX
-* Phone: (915) 351-6004
-* Website: http://www.mfh-corp.com/
 * Google rating: 3.7 from 15 reviews (as of Oct 30, 2026)
 * Mold Remediation Company #RCO1755 (exp. 2028-01-19)
 

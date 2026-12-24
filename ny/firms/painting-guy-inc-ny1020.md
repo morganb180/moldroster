@@ -10,8 +10,6 @@ canonical: https://moldroster.com/ny/firms/painting-guy-inc-ny1020/
 * Licensed by NYS DOL (New York State Department of Labor)
 * Richmond Hill, NY (Queens County)
 * Address: 85-55 115th St, Apt Super, Richmond Hill, NY
-* Phone: (646) 773-4707
-* Website: https://usmapir.org/details/painting-guys-inc--ChIJAa3
 * Google rating: 5.0 from 2 reviews (as of Oct 30, 2026)
 * Mold Assessment Contractor License (SH125) #25-6HXKT-SHMO (exp. 2027-08-31)
 * Mold Remediation Contractor License (SH126) #25-618GD-SHMO (exp. 2027-08-31)

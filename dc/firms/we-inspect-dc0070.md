@@ -9,8 +9,6 @@ canonical: https://moldroster.com/dc/firms/we-inspect-dc0070/
 * Mold assessment
 * Licensed by DC DOEE (DC Department of Energy & Environment)
 * DC
-* Phone: (774) 454-0131
-* Email: ethanstaubin@yahoo.com
 
 Get a quote: https://moldroster.com/quotes/?firm=DC0070 (goes to We Inspect and up to 2 other nearby licensed pros)
 
