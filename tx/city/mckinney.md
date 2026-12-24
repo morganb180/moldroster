@@ -76,7 +76,7 @@ Source: [TDLR list](https://www.tdlr.texas.gov/LicenseSearch/licfile.asp), retri
 
 Licensed firm
 
-6608 Fortuna Ln, McKinney, TX  
+108 Adders Pkwy, McKinney, TX  
 
 Mold Remediation Company #RCO1822 (exp. 2028-09-01)  
 Source: [TDLR list](https://www.tdlr.texas.gov/LicenseSearch/licfile.asp), retrieved 2026-10-12  

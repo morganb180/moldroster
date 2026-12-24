@@ -9,8 +9,7 @@ canonical: https://moldroster.com/tx/firms/ntx-restoration-tx0648/
 * Mold remediation
 * Licensed by TDLR (Texas Department of Licensing and Regulation)
 * McKinney, TX (Collin County)
-* Address: 6608 Fortuna Ln, McKinney, TX
-* Phone: (469) 525-5485
+* Address: 108 Adders Pkwy, McKinney, TX
 * Mold Remediation Company #RCO1822 (exp. 2028-09-01)
 
 Source: https://www.tdlr.texas.gov/LicenseSearch/licfile.asp, retrieved 2026-10-12. Verify: https://www.tdlr.texas.gov/mld/. Claim / correct: https://moldroster.com/claim-listing/?id=TX0648
