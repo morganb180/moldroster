@@ -4,77 +4,48 @@ description: "What mold is, where it grows indoors, what CDC and EPA say about h
 canonical: https://moldroster.com/what-is-mold/
 ---
 
-[Home](https://moldroster.com/) › [Guides](https://moldroster.com/guides/) › What is mold, and when should you call a pro?
-
 # What is mold, and when should you call a pro?
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Mold is a fungus that grows wherever something stays damp. Fix the moisture, clean up what you can see, and call a pro when it covers more than about **10 square feet**.
 
-**Quick answer:** Mold is a fungus that grows from tiny spores wherever there is moisture. There is always some mold around, indoors and out. CDC says damp, moldy places can cause a stuffy nose, coughing, wheezing or itchy eyes in some people and more severe reactions in people with asthma or mold allergies. Fix the moisture and clean up the mold; you don't need to know what type it is.
+Updated Dec 25, 2026
 
-## What is mold?
+## Can it make you sick?
 
-Molds are fungi. They reproduce with spores that float through the air, and they grow when spores land on damp material (EPA).
+It can. Damp, moldy places cause a stuffy nose, sore throat, coughing, burning eyes or a rash in some people, and nothing in others. Reactions can be severe if you have asthma or a mold allergy. People with weak immune systems or chronic lung disease can get lung infections ([CDC](https://www.cdc.gov/mold-health/about/index.html)). If you have symptoms, see a doctor.
 
-* You can't get rid of every mold spore indoors; the way to control mold is to control moisture (EPA).
-* The most common indoor molds are Cladosporium, Penicillium and Aspergillus (CDC).
-* Mold grows on paper, cardboard, ceiling tiles, wood, drywall, insulation, carpet and fabric when they stay wet (CDC).
+## Is black mold worse?
 
-## Can mold make you sick?
+There's no test that proves it. CDC says to treat Stachybotrys, the greenish-black mold, [like any other mold](https://www.cdc.gov/mold-health/data-research/facts-stats/index.html). Color doesn't tell you how dangerous a mold is ([NIOSH](https://www.cdc.gov/niosh/mold/testing-remediation/index.html)), so you don't need to know the type before you remove it.
 
-It can. CDC says damp and moldy environments may cause a range of effects, or none: stuffy nose, sore throat, coughing or wheezing, burning eyes or skin rash. People with asthma or mold allergies may react severely.
+## How to stop it
 
-* EPA says molds produce allergens and irritants, and can trigger asthma attacks in people with asthma.
-* People with weakened immune systems or chronic lung disease can get lung infections from mold (CDC).
-* If you have symptoms, see a doctor. This page isn't medical advice.
+- Dry wet materials within 24–48 hours.
+- Keep indoor humidity at 50% or lower.
+- Run exhaust fans that vent outside in kitchens and bathrooms.
+- Don't paint or caulk over mold.
 
-## Is black mold more dangerous?
+Sources: [CDC](https://www.cdc.gov/mold-health/about/index.html) and [EPA](https://www.epa.gov/mold/ten-things-you-should-know-about-mold).
 
-Not in a way testing can show. CDC says Stachybotrys chartarum, a greenish-black mold, should be treated like any other mold, and no test proves a link between it and particular symptoms.
+You can't remove every spore from a house. Controlling moisture is what controls mold.
 
-* NIOSH: some molds can produce toxins, but the molds themselves aren't toxic or poisonous, and color doesn't tell you how dangerous a mold is.
-* Whatever the type, remove it and fix the water problem (CDC).
+## When to call a pro
 
-## How do I stop mold growing?
+- It covers more than about 10 square feet.
+- It followed sewage or contaminated water.
+- It's in the heating or cooling system. Don't run the system.
+- It keeps coming back.
 
-Keep humidity low, fix leaks and dry wet materials fast.
+Source: [EPA](https://www.epa.gov/mold/mold-cleanup-your-home). Some states also require a license above a set size. See [licensing by state](https://moldroster.com/mold-licensing-by-state/).
 
-* CDC: keep indoor humidity no higher than 50%. EPA gives an ideal range of 30–60%.
-* Dry water-damaged materials within 24–48 hours (EPA; CDC).
-* Use exhaust fans that vent outside in kitchens and bathrooms (CDC).
-* Don't paint or caulk over mold (EPA).
+For a small patch on a hard surface, use soap and water, a household cleaner, or no more than 1 cup of bleach per gallon of water. Never mix bleach with ammonia or other cleaners.
 
-## When should I call a licensed mold pro?
+**Need a licensed mold pro?** In Texas, New York or Washington, DC, we connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)
 
-When the mold covers more than about 10 square feet, is in the HVAC system, follows sewage or contaminated water, or keeps coming back.
+## Related guides
 
-* EPA: for areas larger than about 10 square feet, follow its guidance for large-scale remediation; with sewage or contaminated water, call a professional; don't run an HVAC system you suspect is contaminated.
-* Licensing thresholds: 25 contiguous square feet in Texas, over 10 square feet in Florida and New York, 10 square feet or more in DC. See [licensing by state](https://moldroster.com/mold-licensing-by-state/).
+- [Mold testing vs inspection](https://moldroster.com/mold-testing-vs-inspection/)
+- [Mold remediation cost](https://moldroster.com/mold-remediation-cost/)
+- [Mold after a flood](https://moldroster.com/mold-after-flooding/)
 
-[Get free quotes](https://moldroster.com/quotes/) from licensed pros in Texas, New York or DC.
-
-## Frequently asked questions
-
-**Do I need to know what type of mold I have?**
-
-No. CDC says you don't need to know the type; remove it and fix the moisture problem.
-
-**Can I clean small amounts of mold myself?**
-
-Usually. EPA says you can generally handle an area under about 10 square feet yourself, following its cleanup guidance. CDC says never mix bleach with ammonia.
-
-**Does bleach kill mold?**
-
-CDC says hard surfaces can be cleaned with household products, soap and water, or no more than 1 cup of bleach per gallon of water. Never mix bleach with ammonia or other cleaners.
-
-Plain-language summary, not legal or medical advice. Laws and guidance change; confirm details with the agency named.
-
-## Sources
-
-* EPA, [What Are Molds?](https://www.epa.gov/mold/what-are-molds) (updated Jan 14, 2026)
-* EPA, [Ten Things You Should Know about Mold](https://www.epa.gov/mold/ten-things-you-should-know-about-mold) (updated Sep 8, 2026)
-* EPA, [Mold and Health](https://www.epa.gov/mold/mold-and-health) (updated Feb 18, 2026)
-* EPA, [Mold Cleanup in Your Home](https://www.epa.gov/mold/mold-cleanup-your-home) (updated Jun 4, 2026)
-* CDC, [Mold](https://www.cdc.gov/mold-health/about/index.html) (Sep 26, 2024)
-* CDC, [Facts About Stachybotrys chartarum](https://www.cdc.gov/mold-health/data-research/facts-stats/index.html) (May 29, 2024)
-* CDC / NIOSH, [Mold, Testing, and Remediation](https://www.cdc.gov/niosh/mold/testing-remediation/index.html) (updated Oct 28, 2026)
+Sources are linked where they are used. General information, not legal advice.

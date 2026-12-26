@@ -4,41 +4,37 @@ description: "The difference between a licensed mold assessor and a licensed mol
 canonical: https://moldroster.com/mold-assessment-vs-remediation/
 ---
 
-# Mold assessment vs mold remediation
+# Mold assessment vs remediation
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+An **assessor** finds the mold and writes the plan. A **remediator** removes it. Texas, Florida, New York and DC license the two separately.
 
-**Assessment** means inspecting for mold and moisture, sampling where useful, and writing a remediation protocol. **Remediation** means removing and cleaning up the mold under that protocol. Texas, Florida, New York and DC license the two roles separately, and Texas, Florida and New York stop one company from doing both on the same job, so the firm that finds the problem isn't the one paid to fix it.
+Updated Dec 25, 2026
 
-## What is the typical sequence for mold assessment and remediation?
+|  | Assessment | Remediation |
+| --- | --- | --- |
+| The job | Inspect for mold and moisture, sample where useful, write the protocol | Contain, remove and clean up the mold under that protocol |
+| Typical cost | $303–$1,075, about $689 on average | $1,223–$3,758, about $2,369 on average |
+| When | Before the work, and again after it | Between the two assessments |
 
-Fix or identify the moisture source, a licensed assessor inspects and writes the protocol, a licensed remediator does the work with containment, then an independent assessor does a post-remediation assessment.
+National figures from HomeAdvisor for [inspection](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/), not local quotes.
 
-1. Fix or identify the moisture source ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+## How a job runs
+
+1. Find and fix the moisture source. Mold comes back if you skip this ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
 2. A licensed assessor inspects and writes the protocol.
-3. A licensed remediator does the work, with containment.
-4. The assessor (or another independent one) does a post-remediation assessment.
+3. A licensed remediator does the work inside containment.
+4. An independent assessor checks the result.
 
-## How much does mold inspection and remediation cost?
+## Can one company do both?
 
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
+Most of these states say no, so the company that finds the problem isn't the one paid to fix it. It isn't allowed on the same project in Texas or New York. In Florida, a company can't remediate a building it assessed in the past 12 months, with an exception for some general contractors. See the rules for [Texas](https://moldroster.com/mold-remediation-texas/), [Florida](https://moldroster.com/mold-remediation-florida/) and [New York](https://moldroster.com/mold-remediation-new-york/).
 
-| Item | Typical range (national) |
-| --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
+**Need a licensed mold pro?** In Texas, New York or Washington, DC, we connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)
 
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
+## Related guides
 
-## Where can I find a state-licensed mold pro?
+- [What a remediation protocol includes](https://moldroster.com/mold-remediation-protocol/)
+- [Mold remediation cost](https://moldroster.com/mold-remediation-cost/)
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
 
-Choose Texas, Florida, New York or Washington, DC to browse licensed mold assessors and remediators built from official licence records.
-
-[Texas](https://moldroster.com/tx/) · [Florida](https://moldroster.com/fl/) · [New York](https://moldroster.com/ny/) · [Washington, DC](https://moldroster.com/dc/)
-
-
-## Sources
-
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
+Sources are linked where they are used. General information, not legal advice.

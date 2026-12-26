@@ -1,14 +1,14 @@
 # Mold Roster
 
-> Mold Roster is a free directory of state-licensed mold assessors and remediators in Texas, Florida, New York and Washington DC, built from official licence records.
+> Mold Roster is a free directory of state-licensed mold assessors and remediators in Texas, Florida, New York and Washington DC, built from official license records.
 
 Mold Roster is for homeowners, tenants, landlords, buyers and insurance claimants who need a licensed mold assessor (inspection/testing) or remediator (removal). Listings come from TDLR (TX), DBPR (FL), NYS DOL (NY) and DOEE (DC) records retrieved 2026-10-12. A listing is not an endorsement. Every page has a Markdown version: replace the trailing slash with `.md` (home: https://moldroster.com/index.md).
 
 ## States
-- [Texas](https://moldroster.com/tx/): Texas Department of Licensing and Regulation licence records
-- [Florida](https://moldroster.com/fl/): Florida Department of Business and Professional Regulation licence records
-- [New York](https://moldroster.com/ny/): New York State Department of Labor licence records
-- [Washington, DC](https://moldroster.com/dc/): DC Department of Energy & Environment licence records
+- [Texas](https://moldroster.com/tx/): Texas Department of Licensing and Regulation license records
+- [Florida](https://moldroster.com/fl/): Florida Department of Business and Professional Regulation license records
+- [New York](https://moldroster.com/ny/): New York State Department of Labor license records
+- [Washington, DC](https://moldroster.com/dc/): DC Department of Energy & Environment license records
 
 ## Get free quotes
 
@@ -17,29 +17,29 @@ Mold Roster is for homeowners, tenants, landlords, buyers and insurance claimant
 - Guides hub: https://moldroster.com/guides/
 
 ## Guides
-- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/): assessors find mold and write the plan, remediators remove it; Texas, New York and Florida limit one company from doing both; typical national costs
 - [Mold inspection & remediation cost + estimate tool](https://moldroster.com/mold-remediation-cost/): remediation typically costs $1,223–$3,758 (about $2,369 average) and an inspection $303–$1,075 (about $689 average), per HomeAdvisor; lab sample prices, an estimator and what changes the price
-- [Mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/)
+- [Mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/): when Texas, Florida, New York and Washington, DC require a licensed mold assessor or remediator, who issues the license and whether one company can do both
 - [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/): hire a licensed assessor to inspect and write the cleanup plan, then a separate licensed remediator; eight questions to ask, license thresholds in TX, FL, NY and DC, and the paperwork to keep
 - [How much does a mold inspection cost?](https://moldroster.com/mold-inspection-cost/): a mold inspection typically costs $303–$1,075 (about $689 average), $300–$400 under 4,000 sq ft and $700–$1,000 for larger homes, per HomeAdvisor; lab sample prices, what changes the price, and why "free" inspections are sales estimates
-- [Mold remediation in Texas: licences, rules and who to hire](https://moldroster.com/mold-remediation-texas/)
-- [Mold remediation in New York: licences, rules and who to hire](https://moldroster.com/mold-remediation-new-york/)
-- [Mold remediation in Florida: licences, rules and who to hire](https://moldroster.com/mold-remediation-florida/)
-- [Mold assessment and remediation in Washington, DC](https://moldroster.com/mold-assessment-dc/)
-- [What is mold, and when should you call a pro?](https://moldroster.com/what-is-mold/)
+- [Mold remediation in Texas: licenses, rules and who to hire](https://moldroster.com/mold-remediation-texas/): TDLR's 25 square foot rule, who is exempt, separate assessor and remediator, the Certificate of Mold Damage Remediation and how to check a license
+- [Mold remediation in New York: licenses, rules and who to hire](https://moldroster.com/mold-remediation-new-york/): NYS DOL license rules for projects over 10 square feet, who is exempt, the paperwork to collect, fines and how to check a license
+- [Mold remediation in Florida: licenses, rules and who to hire](https://moldroster.com/mold-remediation-florida/): DBPR license rules for areas over 10 square feet, the 12-month conflict rule, required insurance and how to check a license
+- [Mold assessment and remediation in Washington, DC](https://moldroster.com/mold-assessment-dc/): DOEE license rules, the 10 square foot threshold, landlord deadlines (inspect in 7 days, remediate in 30) and where to complain since June 2026
+- [What is mold, and when should you call a pro?](https://moldroster.com/what-is-mold/): what mold is, what CDC says about health effects and black mold, how to stop it, and when to call a licensed pro
 - [Mold testing vs a mold inspection: which do you need?](https://moldroster.com/mold-testing-vs-inspection/): if you can see or smell mold you need an inspection, not a test; kits, lab samples and inspections compared, what EPA, CDC and NIOSH say about routine testing, and when sampling helps
-- [Mold disclosure in real estate: Texas, New York and DC](https://moldroster.com/mold-disclosure-real-estate/)
-- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
-- [Mold after a flood or hurricane: what to do](https://moldroster.com/mold-after-flooding/)
-- [What is a mold remediation protocol and clearance test?](https://moldroster.com/mold-remediation-protocol/)
-- [2026 mold licence data report](https://moldroster.com/mold-license-data-report-2026/): county counts, per-100k rates, expiring licences; CSV at https://moldroster.com/mold-license-data-report-2026/mold-licence-data-2026.csv
+- [Mold disclosure in real estate: Texas, New York and DC](https://moldroster.com/mold-disclosure-real-estate/): what Texas and New York sellers and DC sellers and landlords must disclose about mold, with deadlines and buyer rights
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/): when home and flood policies pay for mold, Florida's ban on assigning benefits, Texas remediation certificates and how to document a claim
+- [Mold after a flood or hurricane: what to do](https://moldroster.com/mold-after-flooding/): what to do in the first 24–48 hours, safety steps, what to throw out, when to call a licensed pro, and what flood insurance covers
+- [What is a mold remediation protocol and clearance test?](https://moldroster.com/mold-remediation-protocol/): what an assessor's protocol and a remediator's work plan contain, how clearance works in Texas and New York, and what to settle before you sign
+- [2026 mold license data report](https://moldroster.com/mold-license-data-report-2026/): 8,203 listings by county, per-100,000 rates, counties with none and expiring licenses; CSV at https://moldroster.com/mold-license-data-report-2026/mold-licence-data-2026.csv
 - [Coverage map](https://moldroster.com/mold-pro-map/): licensed mold pros per 100,000 residents by county (TX, FL, NY)
 - [How to get quotes](https://moldroster.com/quotes/): find 2-3 licensed pros near you and what to ask
 
 ## For professionals
 - [For professionals](https://moldroster.com/for-pros/): free listings and planned advertising
 - [For contractors](https://moldroster.com/for-contractors/): free listing, badge and quote requests
-- [Licence badge kit](https://moldroster.com/badges/): free badges linking to a listing
+- [License badge kit](https://moldroster.com/badges/): free badges linking to a listing
 - [Claim, correct, add or remove a listing](https://moldroster.com/claim-listing/): request form
 - [How we make money](https://moldroster.com/how-we-make-money/)
 

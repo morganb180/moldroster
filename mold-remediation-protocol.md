@@ -1,72 +1,45 @@
 ---
 title: "Mold remediation protocol and clearance testing explained | Mold Roster"
-description: "What the assessor's mold remediation protocol and the remediator's work plan include, how post-remediation clearance works, and the rules in Texas, New York and Florida."
+description: "What an assessor's mold remediation protocol and the remediator's work plan include, how clearance works in Texas and New York, and what to settle before you sign."
 canonical: https://moldroster.com/mold-remediation-protocol/
 ---
 
-[Home](https://moldroster.com/) › [Guides](https://moldroster.com/guides/) › What is a mold remediation protocol and clearance test?
+# Mold remediation protocol and clearance
 
-# What is a mold remediation protocol and clearance test?
+The protocol is the assessor's written plan: where the mold is, how it will be removed and what counts as done. Clearance is the check afterward that the plan was met.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-**Quick answer:** The protocol is the assessor's written plan for the job: where the mold is, how much, how it will be removed and what counts as done. The remediator follows it with a work plan. Afterwards the assessor checks the area against the clearance criteria. Texas and New York require this process for licensed jobs.
+## Who does what
 
-## What does the protocol include?
+| Document | Written by | What it covers |
+| --- | --- | --- |
+| Protocol | Licensed assessor | Rooms, quantities, methods and clearance criteria. New York adds protective equipment, a cost estimate, a time frame and the moisture source |
+| Work plan | Licensed remediator | How the crew will carry out the protocol. A copy stays on site |
+| Clearance report | Licensed assessor | Whether the finished area meets the criteria |
+| Certificate of Mold Damage Remediation (Texas) | Remediator and assessor | That the job passed, and whether the underlying cause was corrected. Due within 10 days of clearance |
 
-In Texas, the assessor's protocol sets out the rooms or areas, quantities, methods and clearance criteria (Occupations Code § 1958.151; TDLR).
+Sources: [TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf), Texas Occupations Code §§ 1958.151–1958.154, and New York [Labor Law §§ 935–947](https://www.nysenate.gov/legislation/laws/LAB/A32).
 
-* New York's plan adds protective equipment, occupant notice, a cost estimate and time frame, and the underlying moisture source with the type of contractor to fix it (Labor Law § 945).
-* The remediator's work plan explains how it will carry out the protocol, and a copy stays on site (Texas § 1958.152; New York § 935).
+## What clearance checks
 
-## Who writes it, and why not the remediator?
+There is no national or Texas "safe" mold level, so the job is measured against the criteria in your protocol. In New York, the assessor confirms the area is free of visible mold, the work followed the plan, and notes whether the cause was fixed. A New York job that doesn't pass ends in a final status report.
 
-A licensed assessor writes it. In Texas and New York, the same licensee can't assess and remediate the same project, so the plan and the final check are independent of the company doing the work.
+## Settle these before you sign
 
-In Florida, a company may not remediate a building it assessed within the previous 12 months, with a disclosed exception for Division I contractors (§ 468.8419).
+- Who pays for re-cleaning and retesting if clearance fails?
+- Whose scope includes the moisture repair?
+- Are all your quotes based on the same protocol?
+- What are both companies' license numbers?
 
-## What is clearance testing?
+Keep the paperwork. Texas sellers must give buyers certificates from the past 5 years.
 
-After the work, the assessor checks the area against the clearance criteria. In Texas the job needs a passed clearance report; in New York it ends in a passed clearance report or a final status report.
+**Need a licensed mold pro?** In Texas, New York or Washington, DC, we connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)
 
-* New York: the post-remediation assessment checks that the area is free of visible mold and that the work followed the plan, and notes whether the underlying cause was fixed (§ 947).
-* Texas: TDLR says no national or state 'safe' level exists, so clearance is measured against the protocol's criteria.
+## Related guides
 
-## What do I get at the end?
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold disclosure when you sell or rent](https://moldroster.com/mold-disclosure-real-estate/)
 
-A clearance report, and in Texas a Certificate of Mold Damage Remediation within 10 days, signed by the remediator and assessor and stating whether the underlying cause was corrected.
-
-Keep it: Texas sellers must hand buyers certificates from the previous 5 years. See [mold disclosure](https://moldroster.com/mold-disclosure-real-estate/).
-
-## What should I ask before signing?
-
-Ask for the protocol, the work plan, the clearance criteria and who pays for re-cleaning if clearance fails.
-
-* Ask both companies for their licence numbers in writing.
-* Make sure the moisture repair is in someone's scope.
-* Compare written quotes against the same protocol.
-
-See [how to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/).
-
-## Frequently asked questions
-
-**Who writes a mold remediation protocol?**
-
-A licensed mold assessor. In Texas and New York it can't be the same licensee that does the remediation.
-
-**What happens if a mold clearance test fails?**
-
-In New York, the post-remediation assessment ends in either a passed clearance report or a final status report. Ask up front who pays for re-cleaning and retesting.
-
-**What is a Certificate of Mold Damage Remediation?**
-
-A Texas certificate issued within 10 days of a passed clearance, signed by the remediator and assessor, stating whether the underlying cause was corrected.
-
-Plain-language summary, not legal or medical advice. Laws and guidance change; confirm details with the agency named.
-
-## Sources
-
-* Texas Legislature, [Occupations Code Chapter 1958, Mold Assessors and Remediators](https://statutes.capitol.texas.gov/Docs/OC/htm/OC.1958.htm)
-* TDLR, [Consumer Mold Information Sheet (PDF)](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf) (Jun 15, 2023)
-* New York State Senate, [Labor Law Article 32, Licensing of Mold Inspection, Assessment and Remediation Specialists (§§ 930–948)](https://www.nysenate.gov/legislation/laws/LAB/A32)
-* Florida Legislature, [Florida Statutes § 468.8419, Prohibitions; penalties (2025)](https://www.flsenate.gov/Laws/Statutes/2025/468.8419)
+Sources are linked where they are used. General information, not legal advice.

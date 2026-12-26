@@ -4,69 +4,33 @@ description: "What sellers and landlords must disclose about mold in Texas, New 
 canonical: https://moldroster.com/mold-disclosure-real-estate/
 ---
 
-[Home](https://moldroster.com/) › [Guides](https://moldroster.com/guides/) › Mold disclosure in real estate: Texas, New York and DC
+# Mold disclosure when you sell or rent
 
-# Mold disclosure in real estate: Texas, New York and DC
+Texas sellers must hand over mold remediation certificates from the past 5 years. New York's disclosure form asks about mold testing. DC landlords must disclose known mold from the past 3 years.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-**Quick answer:** Texas sellers must give buyers copies of any Certificate of Mold Damage Remediation issued in the previous 5 years. New York's property condition disclosure statement asks whether the home has been tested for indoor mold. DC landlords must disclose known mold from the previous 3 years to prospective tenants unless a licensed pro remediated it.
+| Where | What must be disclosed | If it's late |
+| --- | --- | --- |
+| Texas sellers | Every Certificate of Mold Damage Remediation from the past 5 years, plus known water damage and flooding on the seller's notice | Buyer may terminate within 7 days |
+| New York sellers (1–4 family homes) | Whether the home has been tested for indoor mold, with the report attached, plus rot, water damage, seepage and flood history | Due before the buyer signs a binding contract |
+| DC sellers | A written disclosure statement, before or when the purchase agreement is signed | Buyer may terminate within 5 calendar days |
+| DC landlords | Known indoor mold from the past 3 years, unless a licensed professional remediated it | Due to prospective tenants |
 
-## What must Texas sellers disclose about mold?
+Sources: Texas [Property Code § 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm) and [TDLR](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf); New York [Real Property Law § 462](https://www.nysenate.gov/legislation/laws/RPP/462); D.C. Code [§ 42-1302](https://code.dccouncil.gov/us/dc/council/code/sections/42-1302) and [§ 42-3502.22](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.22).
 
-Texas sellers must give buyers copies of every Certificate of Mold Damage Remediation issued for the property in the previous 5 years (Occupations Code § 1958.154).
+The Texas notice doesn't use the word mold. It asks about water damage and conditions that affect health or safety. Some Texas sales, such as foreclosures, are exempt.
 
-* The statutory seller's disclosure notice (Property Code § 5.008) doesn't use the word mold, but asks about previous water damage not due to a flood, flood water penetration, and conditions that materially affect health or safety.
-* If the notice is delivered late, the buyer may terminate within 7 days (§ 5.008).
-* Some sales are exempt, such as foreclosures.
+## If you're buying
 
-## What must New York sellers disclose about mold?
+Ask for every mold report and remediation certificate. A Texas certificate states whether the underlying cause was corrected. If anything looks unresolved, get a [mold inspection](https://moldroster.com/mold-inspection-cost/) during your option or inspection period, from an assessor with no tie to a remediation company.
 
-New York's property condition disclosure statement asks whether the property has been tested for indoor mold, and to attach the report (Real Property Law § 462, item 27).
+**Need a licensed mold pro?** In Texas, New York or Washington, DC, we connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)
 
-* Other items ask about rot or water damage, water seepage or flooding, and flood-zone and flood-insurance history.
-* The statement is delivered before the buyer signs a binding contract, for 1–4 family homes.
+## Related guides
 
-## What must DC sellers and landlords disclose?
+- [Mold inspection cost](https://moldroster.com/mold-inspection-cost/)
+- [What a remediation protocol includes](https://moldroster.com/mold-remediation-protocol/)
+- [Mold rules in Washington, DC](https://moldroster.com/mold-assessment-dc/)
 
-DC sellers give a written disclosure statement before or when the purchase agreement is signed; if it's late, the buyer may terminate within 5 calendar days (D.C. Code § 42-1302).
-
-* DC landlords must disclose known indoor mold contamination from the previous 3 years to prospective tenants, unless a licensed professional remediated it (§ 42-3502.22).
-* See [DC mold rules](https://moldroster.com/mold-assessment-dc/).
-
-## What about Florida?
-
-This page doesn't cover Florida yet. We haven't found a Florida statute on mold disclosure that we could cite, so we don't summarise one.
-
-## What should a buyer do about mold?
-
-Ask for any mold reports and remediation certificates, and consider a licensed mold assessment during the option or inspection period.
-
-* A Texas certificate shows whether the underlying cause was corrected.
-* Use an assessor who is independent of any remediation company.
-* [What a mold inspection costs](https://moldroster.com/mold-inspection-cost/).
-
-## Frequently asked questions
-
-**Does a Texas seller have to disclose past mold remediation?**
-
-Yes, through certificates: sellers must give buyers copies of Certificates of Mold Damage Remediation issued in the previous 5 years.
-
-**Does New York require mold disclosure?**
-
-The property condition disclosure statement asks whether the property has been tested for indoor mold and to attach the report.
-
-**Do DC landlords have to tell tenants about mold?**
-
-Yes, for known indoor mold contamination in the previous 3 years, unless a licensed professional remediated it.
-
-Plain-language summary, not legal or medical advice. Laws and guidance change; confirm details with the agency named.
-
-## Sources
-
-* Texas Legislature, [Occupations Code Chapter 1958, Mold Assessors and Remediators](https://statutes.capitol.texas.gov/Docs/OC/htm/OC.1958.htm)
-* Texas Legislature, [Property Code Chapter 5 (section 5.008, seller's disclosure notice)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm)
-* TDLR, [Consumer Mold Information Sheet (PDF)](https://www.tdlr.texas.gov/mld/pdf/cmis.pdf) (Jun 15, 2023)
-* New York State Senate, [Real Property Law § 462, Property condition disclosure statement](https://www.nysenate.gov/legislation/laws/RPP/462)
-* Council of the District of Columbia, [D.C. Code § 42-1302, Written statement (seller disclosure)](https://code.dccouncil.gov/us/dc/council/code/sections/42-1302)
-* Council of the District of Columbia, [D.C. Code § 42-3502.22, Disclosure to tenants](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.22)
+Sources are linked where they are used. General information, not legal advice.
