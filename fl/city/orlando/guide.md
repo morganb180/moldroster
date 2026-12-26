@@ -1,164 +1,49 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Orlando, FL"
-description: "Orlando, FL mold guide: 98 licensed assessors and 90 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Orlando, FL has 136 licensed mold listings: 98 for assessment and 90 for remediation, including 52 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/orlando/guide/
 ---
 
-[Home](https://moldroster.com/) › [Florida](https://moldroster.com/fl/) › [Orlando](https://moldroster.com/fl/city/orlando/) › Guide
+# Hiring a mold pro in Orlando, FL
 
-# How to hire a licensed mold pro in Orlando, FL
+Orlando has **136 state-licensed mold listings**: 98 for assessment and 90 for remediation, including 52 for both. Another 59 are elsewhere in Orange County.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-136 DBPR-licensed listings give an address in Orlando: **98** hold an assessment licence and **90** hold a remediation licence. Another 59 are elsewhere in Orange County.
+Paid mold work on more than 10 square feet needs a state license in Florida. In most cases one company can't assess and remediate the same building within 12 months, so plan on two. [See the Florida rules](https://moldroster.com/mold-remediation-florida/).
 
-[Get quotes](https://moldroster.com/quotes/?city=orlando&st=fl) [All Orlando listings](https://moldroster.com/fl/city/orlando/)
+## Licensed pros in Orlando
 
-## What should I ask a mold pro before I sign?
-
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
-
-* Will you work with my insurance adjuster, and do you need a signed assignment of benefits? (Read it carefully first.)
-* What clearance standard or test will show the job is done?
-* What is your state licence number, and is it an assessor or remediator licence?
-* Will an independent licensed assessor write the protocol and do the clearance check?
-* Will you find and fix the moisture source, or only remove visible growth?
-* How will you contain the work area and protect the rest of the house?
-
-## What are Florida's mold licensing rules?
-
-A DBPR licence is generally required to perform mold assessment or remediation for pay on areas over 10 square feet.
-
-* A DBPR licence is generally required to perform mold assessment or remediation for pay on areas over 10 square feet.
-* A licensed assessor generally may not remediate a property it assessed (conflict-of-interest rule in s. 468.8419).
-* Florida licenses people, not companies, so check the individual who will do the work.
-
-Summary of Florida Statutes Chapter 468, Part XVI (Mold-Related Services). See the agency: [Florida Department of Business and Professional Regulation](https://www2.myfloridalicense.com/mold-related-services/). Plain-language summary, not legal advice; confirm details with the agency.
-
-## Which licensed mold pros are based in Orlando, FL?
-
-✔ Licensed by FL DBPR Mold assessmentMold remediation
-
-### Carmen Ramona Caraballo and colleagues
-
-Licensed firm
-
-521 Windrose Dr, Orlando, FL
-
-2 licensed individuals
-
-* Carmen Ramona Caraballo (Mold Remediator #MRSR4900 (exp. 2028-07-31))
-* Maria Cristina Valbuena (Mold Assessor #MRSA5054 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3121)
-
-✔ Licensed by FL DBPR Mold assessment
-
-### Dana Russel Aikin and colleagues
-
-Licensed firm
-
-14432 Conifer Dr, Orlando, FL
-
-2 licensed individuals
-
-* Dana Russel Aikin (Mold Assessor #MRSA1713 (exp. 2028-07-31))
-* Sally Marie Aikin (Mold Assessor #MRSA2785 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0300)
-
-✔ Licensed by FL DBPR Mold assessment
-
-### Delgado, Neil A
-
-Licensed firm
-
-9214 Palos Verde Dr, Orlando, FL
-
-1 licensed individual
-
-* Neil A Delgado (Mold Assessor #MRSA3397 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2108)
-
-✔ Licensed by FL DBPR Mold remediation
-
-### Brito Quarto, Edson Almeida
-
-Licensed firm
-
-325 N Orange Blossom Trail, Orlando, FL
-
-1 licensed individual
-
-* Edson Brito Quarto IV (Mold Remediator #MRSR850 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0411)
-
-✔ Licensed by FL DBPR Mold assessmentMold remediation
-
-### Fouladi Semnani, Homayoun
-
-Licensed firm
-
-5401 S Kirkman Rd Suite 336, Orlando, FL
-
-1 licensed individual
-
-* Majid Fouladi (Mold Remediator #MRSR3978 (exp. 2028-07-31); Mold Assessor #MRSA3852 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2412)
-
-## How much does mold inspection and remediation cost?
-
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
-
-| Item | Typical range (national) |
+| Name | Licensed for |
 | --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
+| [Carmen Ramona Caraballo and colleagues](https://moldroster.com/fl/firms/carmen-ramona-caraballo-and-colleagues-fl3121/) | Both |
+| [Dana Russel Aikin and colleagues](https://moldroster.com/fl/firms/dana-russel-aikin-and-colleagues-fl0300/) | Assessment |
+| [Delgado, Neil A](https://moldroster.com/fl/firms/delgado-neil-a-fl2108/) | Assessment |
+| [Brito Quarto, Edson Almeida](https://moldroster.com/fl/firms/brito-quarto-edson-almeida-fl0411/) | Remediation |
+| [Fouladi Semnani, Homayoun](https://moldroster.com/fl/firms/fouladi-semnani-homayoun-fl2412/) | Both |
 
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
+5 of 136 Orlando listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/orlando/).
 
-## Do I need a mold assessment before remediation?
+## How to hire
 
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [DBPR](https://www2.myfloridalicense.com/mold-related-services/). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+## What it costs
 
-## How do I verify a mold pro's licence in Orlando, FL?
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Orlando, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-Look the name up in the DBPR records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
+## Getting quotes in Florida
 
-1. Look the name up in the DBPR records ([Florida Department of Business and Professional Regulation](https://www2.myfloridalicense.com/mold-related-services/)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by Florida law).
-4. Ask for proof of insurance and a written scope before work starts.
+Florida's license file has no phone numbers or emails, so we can't connect you with firms there yet. Each listing shows the address and license number the state has on file.
 
-## Frequently asked questions
+## Related guides
 
-**How do I find a licensed mold inspector in Orlando?**
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-Start with the 98 listings in Orlando that hold a DBPR assessment licence, then confirm the licence with the agency.
-
-**How much does mold remediation cost in Orlando?**
-
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
-
-**Can one company both test and remediate?**
-
-A licensed assessor generally may not remediate a property it assessed (conflict-of-interest rule in s. 468.8419).
-
-
-## Sources
-
-* Florida DBPR, [Mold-Related Services](https://www2.myfloridalicense.com/mold-related-services/)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* Florida DBPR, [Mold-related services licensee extract (CSV)](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.

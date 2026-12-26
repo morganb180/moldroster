@@ -1,162 +1,48 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Flushing, NY"
-description: "Flushing, NY mold guide: 5 licensed assessors and 3 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Flushing, NY has 8 licensed mold listings: 5 for assessment and 3 for remediation. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/ny/city/flushing/guide/
 ---
 
-[Home](https://moldroster.com/) › [New York](https://moldroster.com/ny/) › [Flushing](https://moldroster.com/ny/city/flushing/) › Guide
+# Hiring a mold pro in Flushing, NY
 
-# How to hire a licensed mold pro in Flushing, NY
+Flushing has **8 state-licensed mold listings**: 5 for assessment and 3 for remediation. Another 146 are elsewhere in Queens County.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-8 NYS DOL-licensed listings give an address in Flushing: **5** hold an assessment licence and **3** hold a remediation licence. Another 146 are elsewhere in Queens County.
+A mold project over 10 square feet needs a licensed assessor and a separate licensed remediator in New York. [See the New York rules](https://moldroster.com/mold-remediation-new-york/).
 
-[Get quotes](https://moldroster.com/quotes/?city=flushing&st=ny) [All Flushing listings](https://moldroster.com/ny/city/flushing/)
+## Licensed pros in Flushing
 
-## How do I verify a mold pro's licence in Flushing, NY?
+| Name | Licensed for | Expires |
+| --- | --- | --- |
+| [Korean Pest Control Corp](https://moldroster.com/ny/firms/korean-pest-control-corp-ny0840/) | Assessment | Aug 31, 2027 |
+| [Lead Safe Solutions NYC LLC](https://moldroster.com/ny/firms/lead-safe-solutions-nyc-llc-ny0843/) | Assessment | Apr 30, 2028 |
+| [Precision Compliance Testing Inc](https://moldroster.com/ny/firms/precision-compliance-testing-inc-ny1083/) | Assessment | Aug 31, 2028 |
+| [Blue Arrow Restoration & Development Corp](https://moldroster.com/ny/firms/blue-arrow-restoration-development-corp-ny0329/) | Remediation | Jul 31, 2027 |
+| [HK Good Pest Control Corp (dba HK Extermination & Remediation)](https://moldroster.com/ny/firms/hk-good-pest-control-corp-dba-hk-extermination-remediation-ny0735/) | Remediation | Aug 31, 2027 |
+| [Topline Property Maintenance, Inc.](https://moldroster.com/ny/firms/topline-property-maintenance-inc-ny1404/) | Remediation | Oct 31, 2026 |
 
-Look the name up in the NYS DOL records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
+6 of 8 Flushing listings in [NYS DOL](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) records retrieved October 12, 2026. [See them all](https://moldroster.com/ny/city/flushing/). A date that has passed may have been renewed since, so check it.
 
-1. Look the name up in the NYS DOL records ([New York State Department of Labor](https://dol.ny.gov/mold-program)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by New York law).
-4. Ask for proof of insurance and a written scope before work starts.
+## How to hire
 
-## What should I ask a mold pro before I sign?
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [NYS DOL](https://dol.ny.gov/mold-program). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
+## What it costs
 
-* Will you work with my insurance adjuster, and do you need a signed assignment of benefits? (Read it carefully first.)
-* What clearance standard or test will show the job is done?
-* What is your state licence number, and is it an assessor or remediator licence?
-* Will an independent licensed assessor write the protocol and do the clearance check?
-* Will you find and fix the moisture source, or only remove visible growth?
-* How will you contain the work area and protect the rest of the house?
-* What does the written scope include: demolition, HEPA cleaning, disposal, rebuild?
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Flushing, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-## Which licensed mold pros are based in Flushing, NY?
+**Need a licensed mold pro in Flushing?** We connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/?city=flushing&st=ny)
 
-✔ Licensed by NYS DOL Mold assessment
+## Related guides
 
-### Korean Pest Control Corp
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-Licensed firm
-
-162-27 Depot Rd #2R, Flushing, NY  
-
-Mold Assessment Contractor License (SH125) #25-6U1RR-SHMO (exp. 2027-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0840)
-
-✔ Licensed by NYS DOL Mold assessment
-
-### Lead Safe Solutions NYC LLC
-
-Licensed firm
-
-77-02 66th Dr, Flushing, NY  
-
-Mold Assessment Contractor License (SH125) #26-661AS-SHMO (exp. 2028-04-30)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0843)
-
-✔ Licensed by NYS DOL Mold assessment
-
-### Precision Compliance Testing Inc
-
-Licensed firm
-
-4820 206th St 4820 206th St, Flushing, NY  
-
-Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
-
-Mold Assessment Contractor License (SH125) #26-693PX-SHMO (exp. 2028-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1083)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Blue Arrow Restoration & Development Corp
-
-Licensed firm
-
-13504 Jewel Ave, Apt 1A, Flushing, NY  
-
-Mold Remediation Contractor License (SH126) #25-6UOM6-SHMO (exp. 2027-07-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0329)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### HK Good Pest Control Corp (dba HK Extermination & Remediation)
-
-Licensed firm
-
-162-27 Depot Rd Apt #2R, Flushing, NY  
-
-Mold Remediation Contractor License (SH126) #25-6UU6G-SHMO (exp. 2027-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0735)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Topline Property Maintenance, Inc.
-
-Licensed firm
-
-4266 Kissena Blvd Suite 3, Flushing, NY  
-
-Mold Remediation Contractor License (SH126) #24-63C4B-SHMO (exp. 2026-10-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1404)
-
-## What are New York's mold licensing rules?
-
-A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-
-* A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-* The assessor and the remediator on a project must be independent of each other.
-* The assessor writes the remediation plan and later issues the post-remediation assessment.
-
-Summary of New York Labor Law Article 32 and 12 NYCRR Part 60. See the agency: [New York State Department of Labor](https://dol.ny.gov/mold-program). Plain-language summary, not legal advice; confirm details with the agency.
-
-## How much does mold inspection and remediation cost?
-
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
-
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
-
-## Do I need a mold assessment before remediation?
-
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
-
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
-
-## Frequently asked questions
-
-**How do I find a licensed mold inspector in Flushing?**
-
-Start with the 5 listings in Flushing that hold a NYS DOL assessment licence, then confirm the licence with the agency.
-
-**How much does mold remediation cost in Flushing?**
-
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
-
-**Can one company both test and remediate?**
-
-The assessor and the remediator on a project must be independent of each other.
-
-
-## Sources
-
-* New York State Department of Labor, [Mold Program](https://dol.ny.gov/mold-program)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* data.ny.gov (NYS Department of Labor), [Mold Contractor Licenses: Four Year Window](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.

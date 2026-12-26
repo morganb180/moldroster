@@ -1,138 +1,46 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Richmond Hill, NY"
-description: "Richmond Hill, NY mold guide: 1 licensed assessors and 6 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Richmond Hill, NY has 6 licensed mold listings: 1 for assessment and 6 for remediation, including 1 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/ny/city/richmond-hill/guide/
 ---
 
-[Home](https://moldroster.com/) › [New York](https://moldroster.com/ny/) › [Richmond Hill](https://moldroster.com/ny/city/richmond-hill/) › Guide
+# Hiring a mold pro in Richmond Hill, NY
 
-# How to hire a licensed mold pro in Richmond Hill, NY
+Richmond Hill has **6 state-licensed mold listings**: 1 for assessment and 6 for remediation, including 1 for both. Another 148 are elsewhere in Queens County.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-6 NYS DOL-licensed listings give an address in Richmond Hill: **1** hold an assessment licence and **6** hold a remediation licence. Another 148 are elsewhere in Queens County.
+A mold project over 10 square feet needs a licensed assessor and a separate licensed remediator in New York. [See the New York rules](https://moldroster.com/mold-remediation-new-york/).
 
-[Get quotes](https://moldroster.com/quotes/?city=richmond-hill&st=ny) [All Richmond Hill listings](https://moldroster.com/ny/city/richmond-hill/)
+## Licensed pros in Richmond Hill
 
-## What should I ask a mold pro before I sign?
+| Name | Licensed for | Expires |
+| --- | --- | --- |
+| [Painting Guy Inc](https://moldroster.com/ny/firms/painting-guy-inc-ny1020/) | Both | Aug 31, 2027 |
+| [Amit Construction Corp](https://moldroster.com/ny/firms/amit-construction-corp-ny0020/) | Remediation | Feb 29, 2028 |
+| [Bannie Builders Inc.](https://moldroster.com/ny/firms/bannie-builders-inc-ny0193/) | Remediation | Oct 31, 2027 |
+| [GKM Industries Inc.](https://moldroster.com/ny/firms/gkm-industries-inc-ny0598/) | Remediation | Aug 31, 2028 |
 
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
+4 of 6 Richmond Hill listings in [NYS DOL](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) records retrieved October 12, 2026. [See them all](https://moldroster.com/ny/city/richmond-hill/).
 
-* Do you carry liability insurance that covers mold work?
-* Will you work with my insurance adjuster, and do you need a signed assignment of benefits? (Read it carefully first.)
-* What clearance standard or test will show the job is done?
-* What is your state licence number, and is it an assessor or remediator licence?
-* Will an independent licensed assessor write the protocol and do the clearance check?
+## How to hire
 
-## What are New York's mold licensing rules?
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [NYS DOL](https://dol.ny.gov/mold-program). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
+## What it costs
 
-* A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-* The assessor and the remediator on a project must be independent of each other.
-* The assessor writes the remediation plan and later issues the post-remediation assessment.
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Richmond Hill, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-Summary of New York Labor Law Article 32 and 12 NYCRR Part 60. See the agency: [New York State Department of Labor](https://dol.ny.gov/mold-program). Plain-language summary, not legal advice; confirm details with the agency.
+**Need a licensed mold pro in Richmond Hill?** We connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/?city=richmond-hill&st=ny)
 
-## Which licensed mold pros are based in Richmond Hill, NY?
+## Related guides
 
-✔ Licensed by NYS DOL Mold assessmentMold remediation
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-### Painting Guy Inc
-
-Licensed firm
-
-85-55 115th St, Apt Super, Richmond Hill, NY  
-
-Google rating 5.0 (2 reviews)  
-Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
-
-Mold Assessment Contractor License (SH125) #25-6HXKT-SHMO (exp. 2027-08-31)  
-Mold Remediation Contractor License (SH126) #25-618GD-SHMO (exp. 2027-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1020)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Amit Construction Corp
-
-Licensed firm
-
-89-35 120th St, Richmond Hill, NY  
-
-Mold Remediation Contractor License (SH126) #26-6Z198-SHMO (exp. 2028-02-29)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0020)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Bannie Builders Inc.
-
-Licensed firm
-
-9442 121st St #2 Floor, Richmond Hill, NY  
-
-Mold Remediation Contractor License (SH126) #25-61VCZ-SHMO (exp. 2027-10-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0193)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### GKM Industries Inc.
-
-Licensed firm
-
-8722 124th St Floor 1, Richmond Hill, NY  
-
-Mold Remediation Contractor License (SH126) #26-61VC4-SHMO (exp. 2028-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0598)
-
-## How much does mold inspection and remediation cost?
-
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
-
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
-
-## Do I need a mold assessment before remediation?
-
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
-
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
-
-## How do I verify a mold pro's licence in Richmond Hill, NY?
-
-Look the name up in the NYS DOL records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
-
-1. Look the name up in the NYS DOL records ([New York State Department of Labor](https://dol.ny.gov/mold-program)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by New York law).
-4. Ask for proof of insurance and a written scope before work starts.
-
-## Frequently asked questions
-
-**How do I find a licensed mold inspector in Richmond Hill?**
-
-Start with the 1 listing in Richmond Hill that hold a NYS DOL assessment licence, then confirm the licence with the agency.
-
-**How much does mold remediation cost in Richmond Hill?**
-
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
-
-**Can one company both test and remediate?**
-
-The assessor and the remediator on a project must be independent of each other.
-
-
-## Sources
-
-* New York State Department of Labor, [Mold Program](https://dol.ny.gov/mold-program)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* data.ny.gov (NYS Department of Labor), [Mold Contractor Licenses: Four Year Window](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.

@@ -1,153 +1,49 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Mount Dora, FL"
-description: "Mount Dora, FL mold guide: 6 licensed assessors and 6 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Mount Dora, FL has 8 licensed mold listings: 6 for assessment and 6 for remediation, including 4 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/mount-dora/guide/
 ---
 
-[Home](https://moldroster.com/) › [Florida](https://moldroster.com/fl/) › [Mount Dora](https://moldroster.com/fl/city/mount-dora/) › Guide
+# Hiring a mold pro in Mount Dora, FL
 
-# How to hire a licensed mold pro in Mount Dora, FL
+Mount Dora has **8 state-licensed mold listings**: 6 for assessment and 6 for remediation, including 4 for both. Another 53 are elsewhere in Lake County.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-8 DBPR-licensed listings give an address in Mount Dora: **6** hold an assessment licence and **6** hold a remediation licence. Another 53 are elsewhere in Lake County.
+Paid mold work on more than 10 square feet needs a state license in Florida. In most cases one company can't assess and remediate the same building within 12 months, so plan on two. [See the Florida rules](https://moldroster.com/mold-remediation-florida/).
 
-[Get quotes](https://moldroster.com/quotes/?city=mount-dora&st=fl) [All Mount Dora listings](https://moldroster.com/fl/city/mount-dora/)
+## Licensed pros in Mount Dora
 
-## How do I verify a mold pro's licence in Mount Dora, FL?
-
-Look the name up in the DBPR records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
-
-1. Look the name up in the DBPR records ([Florida Department of Business and Professional Regulation](https://www2.myfloridalicense.com/mold-related-services/)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by Florida law).
-4. Ask for proof of insurance and a written scope before work starts.
-
-## What should I ask a mold pro before I sign?
-
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
-
-* Will an independent licensed assessor write the protocol and do the clearance check?
-* Will you find and fix the moisture source, or only remove visible growth?
-* How will you contain the work area and protect the rest of the house?
-* What does the written scope include: demolition, HEPA cleaning, disposal, rebuild?
-* Do you carry liability insurance that covers mold work?
-* Will you work with my insurance adjuster, and do you need a signed assignment of benefits? (Read it carefully first.)
-
-## Which licensed mold pros are based in Mount Dora, FL?
-
-✔ Licensed by FL DBPR Mold assessment
-
-### Samuel Owen Kunkle and colleagues
-
-Licensed firm
-
-718 S Grandview St, Mount Dora, FL
-
-2 licensed individuals
-
-* Samuel Owen Kunkle (Mold Assessor #MRSA4255 (exp. 2028-07-31))
-* Lauren Elizabeth Sigmond (Mold Assessor #MRSA5184 (exp. 2028-07-31))
-
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2700)
-
-✔ Licensed by FL DBPR Mold assessment
-
-### Christopher Scott Steepy
-
-Licensed individual
-
-375 Veranda Way Apt 716, Mount Dora, FL
-
-Mold Assessor #MRSA3333 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2040)
-
-✔ Licensed by FL DBPR Mold assessmentMold remediation
-
-### George Hampden Dubose Jr
-
-Licensed individual
-
-5896 Sadler Rd, Mount Dora, FL
-
-Mold Assessor #MRSA4099 (exp. 2028-07-31)  
-Mold Remediator #MRSR4220 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2600)
-
-✔ Licensed by FL DBPR Mold remediation
-
-### Jake Austin Lazarus
-
-Licensed individual
-
-PO Box 485, Mount Dora, FL
-
-Mold Remediator #MRSR4325 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2657)
-
-✔ Licensed by FL DBPR Mold assessmentMold remediation
-
-### John Paul Grant
-
-Licensed individual
-
-2600 W Old US Hwy 441 #411, Mount Dora, FL
-
-Mold Assessor #MRSA3355 (exp. 2028-07-31)  
-Mold Remediator #MRSR4172 (exp. 2028-07-31)  
-Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2072)
-
-## What are Florida's mold licensing rules?
-
-A DBPR licence is generally required to perform mold assessment or remediation for pay on areas over 10 square feet.
-
-* A DBPR licence is generally required to perform mold assessment or remediation for pay on areas over 10 square feet.
-* A licensed assessor generally may not remediate a property it assessed (conflict-of-interest rule in s. 468.8419).
-* Florida licenses people, not companies, so check the individual who will do the work.
-
-Summary of Florida Statutes Chapter 468, Part XVI (Mold-Related Services). See the agency: [Florida Department of Business and Professional Regulation](https://www2.myfloridalicense.com/mold-related-services/). Plain-language summary, not legal advice; confirm details with the agency.
-
-## How much does mold inspection and remediation cost?
-
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
-
-| Item | Typical range (national) |
+| Name | Licensed for |
 | --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
+| [Samuel Owen Kunkle and colleagues](https://moldroster.com/fl/firms/samuel-owen-kunkle-and-colleagues-fl2700/) | Assessment |
+| [Christopher Scott Steepy](https://moldroster.com/fl/firms/christopher-scott-steepy-fl2040/) | Assessment |
+| [George Hampden Dubose Jr](https://moldroster.com/fl/firms/george-hampden-dubose-jr-fl2600/) | Both |
+| [Jake Austin Lazarus](https://moldroster.com/fl/firms/jake-austin-lazarus-fl2657/) | Remediation |
+| [John Paul Grant](https://moldroster.com/fl/firms/john-paul-grant-fl2072/) | Both |
 
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
+5 of 8 Mount Dora listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/mount-dora/).
 
-## Do I need a mold assessment before remediation?
+## How to hire
 
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [DBPR](https://www2.myfloridalicense.com/mold-related-services/). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+## What it costs
 
-## Frequently asked questions
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Mount Dora, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-**How do I find a licensed mold inspector in Mount Dora?**
+## Getting quotes in Florida
 
-Start with the 6 listings in Mount Dora that hold a DBPR assessment licence, then confirm the licence with the agency.
+Florida's license file has no phone numbers or emails, so we can't connect you with firms there yet. Each listing shows the address and license number the state has on file.
 
-**How much does mold remediation cost in Mount Dora?**
+## Related guides
 
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-**Can one company both test and remediate?**
-
-A licensed assessor generally may not remediate a property it assessed (conflict-of-interest rule in s. 468.8419).
-
-
-## Sources
-
-* Florida DBPR, [Mold-Related Services](https://www2.myfloridalicense.com/mold-related-services/)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* Florida DBPR, [Mold-related services licensee extract (CSV)](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.

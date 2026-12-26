@@ -1,123 +1,45 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Mahopac, NY"
-description: "Mahopac, NY mold guide: 5 licensed assessors and 0 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Mahopac, NY has 5 licensed mold listings, all for assessment. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/ny/city/mahopac/guide/
 ---
 
-[Home](https://moldroster.com/) › [New York](https://moldroster.com/ny/) › [Mahopac](https://moldroster.com/ny/city/mahopac/) › Guide
+# Hiring a mold pro in Mahopac, NY
 
-# How to hire a licensed mold pro in Mahopac, NY
+Mahopac has **5 state-licensed mold listings**, all for assessment. Another 9 are elsewhere in Putnam County. Look there for a remediator.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-5 NYS DOL-licensed listings give an address in Mahopac: **5** hold an assessment licence and **0** hold a remediation licence. Another 9 are elsewhere in Putnam County.
+A mold project over 10 square feet needs a licensed assessor and a separate licensed remediator in New York. [See the New York rules](https://moldroster.com/mold-remediation-new-york/).
 
-[Get quotes](https://moldroster.com/quotes/?city=mahopac&st=ny) [All Mahopac listings](https://moldroster.com/ny/city/mahopac/)
+## Licensed pros in Mahopac
 
-## Do I need a mold assessment before remediation?
+| Name | Licensed for | Expires |
+| --- | --- | --- |
+| [Apollo Real Properties Inc.](https://moldroster.com/ny/firms/apollo-real-properties-inc-ny0092/) | Assessment | Jul 31, 2027 |
+| [Benz Home Inspections Inc](https://moldroster.com/ny/firms/benz-home-inspections-inc-ny0250/) | Assessment | Apr 30, 2027 |
+| [ECN Testing Corp](https://moldroster.com/ny/firms/ecn-testing-corp-ny0497/) | Assessment | Feb 29, 2028 |
 
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
+3 of 5 Mahopac listings in [NYS DOL](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) records retrieved October 12, 2026. [See them all](https://moldroster.com/ny/city/mahopac/).
 
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+## How to hire
 
-## How do I verify a mold pro's licence in Mahopac, NY?
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [NYS DOL](https://dol.ny.gov/mold-program). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-Look the name up in the NYS DOL records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
+## What it costs
 
-1. Look the name up in the NYS DOL records ([New York State Department of Labor](https://dol.ny.gov/mold-program)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by New York law).
-4. Ask for proof of insurance and a written scope before work starts.
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Mahopac, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-## Which licensed mold pros are based in Mahopac, NY?
+**Need a licensed mold pro in Mahopac?** We connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/?city=mahopac&st=ny)
 
-✔ Licensed by NYS DOL Mold assessment
+## Related guides
 
-### Apollo Real Properties Inc.
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-Licensed firm
-
-655 Route6N, Mahopac, NY  
-
-Mold Assessment Contractor License (SH125) #25-6U8J6-SHMO (exp. 2027-07-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0092)
-
-✔ Licensed by NYS DOL Mold assessment
-
-### Benz Home Inspections Inc
-
-Licensed firm
-
-48 Lakeview Terr, Mahopac, NY  
-
-Mold Assessment Contractor License (SH125) #25-65QKT-SHMO (exp. 2027-04-30)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0250)
-
-✔ Licensed by NYS DOL Mold assessment
-
-### ECN Testing Corp
-
-Licensed firm
-
-266 Shear Hill Rd, Mahopac, NY  
-
-Mold Assessment Contractor License (SH125) #26-6SS1I-SHMO (exp. 2028-02-29)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0497)
-
-## What should I ask a mold pro before I sign?
-
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
-
-* Do you carry liability insurance that covers mold work?
-* Will you work with my insurance adjuster, and do you need a signed assignment of benefits? (Read it carefully first.)
-* What clearance standard or test will show the job is done?
-* What is your state licence number, and is it an assessor or remediator licence?
-* Will an independent licensed assessor write the protocol and do the clearance check?
-* Will you find and fix the moisture source, or only remove visible growth?
-
-## What are New York's mold licensing rules?
-
-A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-
-* A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-* The assessor and the remediator on a project must be independent of each other.
-* The assessor writes the remediation plan and later issues the post-remediation assessment.
-
-Summary of New York Labor Law Article 32 and 12 NYCRR Part 60. See the agency: [New York State Department of Labor](https://dol.ny.gov/mold-program). Plain-language summary, not legal advice; confirm details with the agency.
-
-## How much does mold inspection and remediation cost?
-
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
-
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
-
-## Frequently asked questions
-
-**How do I find a licensed mold inspector in Mahopac?**
-
-Start with the 5 listings in Mahopac that hold a NYS DOL assessment licence, then confirm the licence with the agency.
-
-**How much does mold remediation cost in Mahopac?**
-
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
-
-**Can one company both test and remediate?**
-
-The assessor and the remediator on a project must be independent of each other.
-
-
-## Sources
-
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* New York State Department of Labor, [Mold Program](https://dol.ny.gov/mold-program)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* data.ny.gov (NYS Department of Labor), [Mold Contractor Licenses: Four Year Window](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.

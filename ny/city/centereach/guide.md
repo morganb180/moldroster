@@ -1,149 +1,47 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Centereach, NY"
-description: "Centereach, NY mold guide: 4 licensed assessors and 3 remediators nearby, how to verify a licence, questions to ask and typical costs."
+description: "Centereach, NY has 6 licensed mold listings: 4 for assessment and 3 for remediation, including 1 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/ny/city/centereach/guide/
 ---
 
-[Home](https://moldroster.com/) › [New York](https://moldroster.com/ny/) › [Centereach](https://moldroster.com/ny/city/centereach/) › Guide
+# Hiring a mold pro in Centereach, NY
 
-# How to hire a licensed mold pro in Centereach, NY
+Centereach has **6 state-licensed mold listings**: 4 for assessment and 3 for remediation, including 1 for both. Another 179 are elsewhere in Suffolk County.
 
-Reviewed by Mold Roster staff · Last updated November 1, 2026
+Updated Dec 25, 2026
 
-6 NYS DOL-licensed listings give an address in Centereach: **4** hold an assessment licence and **3** hold a remediation licence. Another 179 are elsewhere in Suffolk County.
+A mold project over 10 square feet needs a licensed assessor and a separate licensed remediator in New York. [See the New York rules](https://moldroster.com/mold-remediation-new-york/).
 
-[Get quotes](https://moldroster.com/quotes/?city=centereach&st=ny) [All Centereach listings](https://moldroster.com/ny/city/centereach/)
+## Licensed pros in Centereach
 
-## What are New York's mold licensing rules?
+| Name | Licensed for | Expires |
+| --- | --- | --- |
+| [Blue Sky Inspections Inc](https://moldroster.com/ny/firms/blue-sky-inspections-inc-ny0452/) | Assessment | Aug 31, 2027 |
+| [Brady Exposure & EHS Advisory LLC](https://moldroster.com/ny/firms/brady-exposure-ehs-advisory-llc-ny0454/) | Assessment | Sep 30, 2028 |
+| [Category 3 LLC](https://moldroster.com/ny/firms/category-3-llc-ny0284/) | Both | Jun 30, 2028 |
+| [Steamway Inc.](https://moldroster.com/ny/firms/steamway-inc-ny1310/) | Remediation | Oct 31, 2026 |
+| [Superior Carpet And Upholstery Cleaning, Inc.](https://moldroster.com/ny/firms/superior-carpet-and-upholstery-cleaning-inc-ny1267/) | Remediation | Sep 30, 2028 |
 
-A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
+5 of 6 Centereach listings in [NYS DOL](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) records retrieved October 12, 2026. [See them all](https://moldroster.com/ny/city/centereach/). A date that has passed may have been renewed since, so check it.
 
-* A NYS DOL licence is required for mold assessment or remediation of areas over 10 square feet (residential and commercial).
-* The assessor and the remediator on a project must be independent of each other.
-* The assessor writes the remediation plan and later issues the post-remediation assessment.
+## How to hire
 
-Summary of New York Labor Law Article 32 and 12 NYCRR Part 60. See the agency: [New York State Department of Labor](https://dol.ny.gov/mold-program). Plain-language summary, not legal advice; confirm details with the agency.
+1. **Start with an assessor** for a larger job. They write the plan the remediator follows, then check the finished work.
+2. **Check the license** with [NYS DOL](https://dol.ny.gov/mold-program). It should be current and match the job.
+3. **Get the scope in writing:** how the area will be contained, what gets removed and what test shows the job is done.
+4. **Ask how the moisture will be fixed.** Mold comes back if it isn't ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
+5. **Ask for proof of insurance** before work starts.
 
-## How much does mold inspection and remediation cost?
+## What it costs
 
-National HomeAdvisor figures put mold inspection or assessment at $303–$1,075 (average about $689) and mold remediation at $1,223–$3,758 (average about $2,369). These are not local quotes.
+Nationally, [an inspection or assessment](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) runs $303–$1,075 and [remediation](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) runs $1,223–$3,758, according to HomeAdvisor. We don't have prices for Centereach, so compare written quotes. You can also [estimate your total](https://moldroster.com/mold-remediation-cost/#estimate).
 
-| Item | Typical range (national) |
-| --- | --- |
-| Mold inspection / assessment | $303-$1,075, average about $689 ([HomeAdvisor mold inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/)) |
-| Mold remediation | $1,223-$3,758, average about $2,369 ([HomeAdvisor mold remediation cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/)) |
+**Need a licensed mold pro in Centereach?** We connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/?city=centereach&st=ny)
 
-National figures, not local quotes. Try the [estimate tool](https://moldroster.com/mold-remediation-cost/).
+## Related guides
 
-## Which licensed mold pros are based in Centereach, NY?
+- [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/)
+- [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/)
+- [Does homeowners insurance cover mold?](https://moldroster.com/mold-insurance-claims/)
 
-✔ Licensed by NYS DOL Mold assessment
-
-### Blue Sky Inspections Inc
-
-Licensed firm
-
-28 Eastwood Blvd, Centereach, NY  
-
-Mold Assessment Contractor License (SH125) #25-6UTP6-SHMO (exp. 2027-08-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0452)
-
-✔ Licensed by NYS DOL Mold assessment
-
-### Brady Exposure & EHS Advisory LLC
-
-Licensed firm
-
-154 Horseblock Rd, Centereach, NY  
-
-Added by us, not on the state list: Google rating, when shown, is from the firm's Google Maps listing as of Oct 30, 2026. Phone, email and website are not published.
-
-Mold Assessment Contractor License (SH125) #26-9YR54-SHMO (exp. 2028-09-30)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0454)
-
-✔ Licensed by NYS DOL Mold assessmentMold remediation
-
-### Category 3 LLC
-
-Licensed firm
-
-51 Joan Ave, Centereach, NY  
-
-Mold Remediation Contractor License (SH126) #26-69JRP-SHMO (exp. 2028-06-30)  
-Mold Assessment Contractor License (SH125) #26-69JRO-SHMO (exp. 2028-06-30)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0284)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Steamway Inc.
-
-Licensed firm
-
-107-1 Rustic Rd, Centereach, NY  
-
-Mold Remediation Contractor License (SH126) #24-63SG3-SHMO (exp. 2026-10-31)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1310)
-
-✔ Licensed by NYS DOL Mold remediation
-
-### Superior Carpet And Upholstery Cleaning, Inc.
-
-Licensed firm
-
-39 Somerset St, Centereach, NY  
-
-Mold Remediation Contractor License (SH126) #26-6Z18L-SHMO (exp. 2028-09-30)  
-Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1267)
-
-## Do I need a mold assessment before remediation?
-
-For larger jobs, yes: a licensed assessor inspects, samples if needed and writes a protocol, a separate licensed remediator does the work, and the assessor confirms the result.
-
-For larger jobs, a licensed assessor inspects, samples if needed, and writes a protocol. A separate licensed remediator does the work, and the assessor confirms the result. Fixing the moisture source is the key step ([EPA: A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
-
-## How do I verify a mold pro's licence in Centereach, NY?
-
-Look the name up in the NYS DOL records and check the licence is still current. Ask for the licence number in writing and make sure the licence type matches the job.
-
-1. Look the name up in the NYS DOL records ([New York State Department of Labor](https://dol.ny.gov/mold-program)). Our copy was retrieved 2026-10-12, so check that the licence is still current.
-2. Ask for the licence number in writing and make sure the licence type matches the job: assessor for testing and a protocol, remediator for removal.
-3. Use separate, independent firms for testing and for remediation (required by New York law).
-4. Ask for proof of insurance and a written scope before work starts.
-
-## What should I ask a mold pro before I sign?
-
-Ask what clearance test will show the job is done, for the licence number and type, whether an independent assessor will write the protocol and check clearance, whether the moisture source will be fixed, and how the work area will be contained.
-
-* Will an independent licensed assessor write the protocol and do the clearance check?
-* Will you find and fix the moisture source, or only remove visible growth?
-* How will you contain the work area and protect the rest of the house?
-* What does the written scope include: demolition, HEPA cleaning, disposal, rebuild?
-* Do you carry liability insurance that covers mold work?
-
-## Frequently asked questions
-
-**How do I find a licensed mold inspector in Centereach?**
-
-Start with the 4 listings in Centereach that hold a NYS DOL assessment licence, then confirm the licence with the agency.
-
-**How much does mold remediation cost in Centereach?**
-
-We don't have local price data. A national guide reports $1,223-$3,758 for remediation (average about $2,369). Get written quotes.
-
-**Can one company both test and remediate?**
-
-The assessor and the remediator on a project must be independent of each other.
-
-
-## Sources
-
-* New York State Department of Labor, [Mold Program](https://dol.ny.gov/mold-program)
-* HomeAdvisor, [How Much Does It Cost to Get a Mold Inspection?](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-mold-and-toxic-material/) (updated Jun 19, 2026)
-* HomeAdvisor, [How Much Does Mold Remediation Cost?](https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/) (updated Jun 19, 2026)
-* EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (updated Feb 18, 2026)
-* data.ny.gov (NYS Department of Labor), [Mold Contractor Licenses: Four Year Window](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy) (retrieved Oct 12, 2026)
+Sources are linked where they are used. General information, not legal advice.
