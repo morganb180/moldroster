@@ -92,7 +92,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ## Which other St. Johns County cities have licensed mold pros?
 
-[Saint Augustine](https://moldroster.com/fl/city/saint-augustine/) · [St Augustine](https://moldroster.com/fl/city/st-augustine/) · [St. Johns](https://moldroster.com/fl/city/st-johns/) · [Saint Johns](https://moldroster.com/fl/city/saint-johns/)
+[St Augustine](https://moldroster.com/fl/city/st-augustine/) · [St. Johns](https://moldroster.com/fl/city/st-johns/)
 
 ## Guides
 

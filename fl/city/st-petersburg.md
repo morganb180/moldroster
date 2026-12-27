@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in St. Petersburg, FL"
-description: "48 DBPR-licensed mold assessors and remediators based in St. Petersburg, Florida, plus 135 more in Pinellas County. Licence numbers and expiry dates."
+description: "56 DBPR-licensed mold assessors and remediators based in St. Petersburg, Florida, plus 127 more in Pinellas County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/fl/city/st-petersburg/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/city/st-petersburg/
 
 # Licensed mold assessors & remediators in St. Petersburg, FL
 
-**Quick answer:** 48 DBPR-licensed listings give an address in St. Petersburg (32 mold assessment, 34 mold remediation), and 135 more are elsewhere in Pinellas County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 56 DBPR-licensed listings give an address in St. Petersburg (40 mold assessment, 36 mold remediation), and 127 more are elsewhere in Pinellas County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the St. Petersburg hiring guide →**](https://moldroster.com/fl/city/st-petersburg/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -16,9 +16,9 @@ canonical: https://moldroster.com/fl/city/st-petersburg/
 
 ## Which licensed mold assessors and remediators are based in St. Petersburg, FL?
 
-Listed below: 32 licensed mold assessors (inspection and testing) and 16 licensed mold remediators with an address in St. Petersburg. Listings holding more than one licence type are shown once.
+Listed below: 40 licensed mold assessors (inspection and testing) and 16 licensed mold remediators with an address in St. Petersburg. Listings holding more than one licence type are shown once.
 
-### Licensed mold assessors (inspection & testing) (32)
+### Licensed mold assessors (inspection & testing) (40)
 
 ✔ Licensed by FL DBPR Mold assessment
 
@@ -429,7 +429,105 @@ Mold Remediator #MRSR3897 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2353)
 
-Show all 32 listings
+✔ Licensed by FL DBPR Mold assessment
+
+### Alan Taft
+
+Licensed individual
+
+4604 49th St N, Suite 1620, Saint Petersburg, FL
+
+Mold Assessor #MRSA4906 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3223)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Jeffrey Allen Jones
+
+Licensed individual
+
+5244 Neil Dr, Saint Petersburg, FL
+
+Mold Assessor #MRSA2390 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1315)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Joseph Margherita
+
+Licensed individual
+
+7901 4th St N Suite 14547 138, Saint Petersburg, FL
+
+Mold Assessor #MRSA4534 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2916)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Joshua Robert Flores
+
+Licensed individual
+
+751 53rd Ter N, Saint Petersburg, FL
+
+Mold Assessor #MRSA5673 (exp. 2028-07-31)  
+Mold Remediator #MRSR5667 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3930)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Michael Bullard
+
+Licensed individual
+
+10200 Gandy Blvd N Apt 919, Saint Petersburg, FL
+
+Mold Assessor #MRSA5454 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3730)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Nicholas Elsworth Barron
+
+Licensed individual
+
+4921 1st Ave North, Saint Petersburg, FL
+
+Mold Assessor #MRSA2684 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1515)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Peter A Katny
+
+Licensed individual
+
+3360 74th Ave N Unit A, Saint Petersburg, FL
+
+Mold Remediator #MRSR259 (exp. 2028-07-31)  
+Mold Assessor #MRSA308 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0100)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Randal Lee Ripley
+
+Licensed individual
+
+8389 Macoma Dr NE, Saint Petersburg, FL
+
+Mold Assessor #MRSA4877 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3083)
+
+Show all 40 listings
 
 ### Licensed mold remediators (16)
 
@@ -625,9 +723,9 @@ Mold Remediator #MRSR5730 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL4019)
 
-## Which other licensed mold pros are in Pinellas County, FL? (135)
+## Which other licensed mold pros are in Pinellas County, FL? (127)
 
-135 more DBPR-licensed listings are elsewhere in Pinellas County.
+127 more DBPR-licensed listings are elsewhere in Pinellas County.
 
 [See all 183 Pinellas County listings →](https://moldroster.com/fl/county/pinellas/)
 
@@ -643,7 +741,7 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## More Pinellas County cities with licensed mold pros
 
-[Saint Petersburg](https://moldroster.com/fl/city/saint-petersburg/) (8) · [Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
+[Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
 
 ## Which counties are near St. Petersburg?
 

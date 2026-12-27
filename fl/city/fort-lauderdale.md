@@ -1,6 +1,6 @@
 ---
 title: "Mold Inspection & Remediation in Fort Lauderdale, FL"
-description: "60 DBPR-licensed mold assessors and remediators based in Fort Lauderdale, Florida, plus 529 more in Broward County. Licence numbers and expiry dates."
+description: "66 DBPR-licensed mold assessors and remediators based in Fort Lauderdale, Florida, plus 523 more in Broward County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/fl/city/fort-lauderdale/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/city/fort-lauderdale/
 
 # Licensed mold assessors & remediators in Fort Lauderdale, FL
 
-**Quick answer:** 60 DBPR-licensed listings give an address in Fort Lauderdale (45 mold assessment, 42 mold remediation), and 529 more are elsewhere in Broward County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 66 DBPR-licensed listings give an address in Fort Lauderdale (48 mold assessment, 47 mold remediation), and 523 more are elsewhere in Broward County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the Fort Lauderdale hiring guide →**](https://moldroster.com/fl/city/fort-lauderdale/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -16,9 +16,9 @@ canonical: https://moldroster.com/fl/city/fort-lauderdale/
 
 ## Which licensed mold assessors and remediators are based in Fort Lauderdale, FL?
 
-Listed below: 45 licensed mold assessors (inspection and testing) and 15 licensed mold remediators with an address in Fort Lauderdale. Listings holding more than one licence type are shown once.
+Listed below: 48 licensed mold assessors (inspection and testing) and 18 licensed mold remediators with an address in Fort Lauderdale. Listings holding more than one licence type are shown once.
 
-### Licensed mold assessors (inspection & testing) (45)
+### Licensed mold assessors (inspection & testing) (48)
 
 ✔ Licensed by FL DBPR Mold assessment
 
@@ -603,9 +603,47 @@ Mold Remediator #MRSR187 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0161)
 
-Show all 45 listings
+✔ Licensed by FL DBPR Mold assessmentMold remediation
 
-### Licensed mold remediators (15)
+### Adam Alexander Valiente
+
+Licensed individual
+
+1033 NE 17th Way Unit 306, Ft. Lauderdale, FL
+
+Mold Remediator #MRSR3405 (exp. 2028-07-31)  
+Mold Assessor #MRSA3281 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1952)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Maisha Ayanna Reed
+
+Licensed individual
+
+115 S Andrews Ave 218, Ft. Lauderdale, FL
+
+Mold Assessor #MRSA3177 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1926)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### John Calvin Thomas Jr
+
+Licensed individual
+
+2200 W State Rd 84, Ft.lauderdale, FL
+
+Mold Assessor #MRSA1746 (exp. 2028-07-31)  
+Mold Remediator #MRSR1417 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0925)
+
+Show all 48 listings
+
+### Licensed mold remediators (18)
 
 ✔ Licensed by FL DBPR Mold remediation
 
@@ -787,9 +825,45 @@ Mold Remediator #MRSR398 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0274)
 
-## Which other licensed mold pros are in Broward County, FL? (529)
+✔ Licensed by FL DBPR Mold remediation
 
-529 more DBPR-licensed listings are elsewhere in Broward County.
+### Jason George Klein
+
+Licensed individual
+
+1440 SW 13th Ct, Ft Lauderdale, FL
+
+Mold Remediator #MRSR88 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0036)
+
+✔ Licensed by FL DBPR Mold remediation
+
+### Scott Edward Ness
+
+Licensed individual
+
+2440 NE 27 Ter, Ft. Lauderdale, FL
+
+Mold Remediator #MRSR119 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0091)
+
+✔ Licensed by FL DBPR Mold remediation
+
+### Wilfredo Gonzalez
+
+Licensed individual
+
+19456 SW 65th St, Ft. Lauderdale, FL
+
+Mold Remediator #MRSR5306 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3542)
+
+## Which other licensed mold pros are in Broward County, FL? (523)
+
+523 more DBPR-licensed listings are elsewhere in Broward County.
 
 [See all 588 Broward County listings →](https://moldroster.com/fl/county/broward/)
 
@@ -805,7 +879,7 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## More Broward County cities with licensed mold pros
 
-[Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Ft. Lauderdale](https://moldroster.com/fl/city/ft-lauderdale/) (6) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Pompano](https://moldroster.com/fl/city/pompano/) (4)
+[Sunrise](https://moldroster.com/fl/city/sunrise/) (31) · [Plantation](https://moldroster.com/fl/city/plantation/) (26) · [Tamarac](https://moldroster.com/fl/city/tamarac/) (26) · [Weston](https://moldroster.com/fl/city/weston/) (24) · [Deerfield Beach](https://moldroster.com/fl/city/deerfield-beach/) (23) · [Margate](https://moldroster.com/fl/city/margate/) (20) · [Parkland](https://moldroster.com/fl/city/parkland/) (17) · [Coconut Creek](https://moldroster.com/fl/city/coconut-creek/) (12) · [Cooper City](https://moldroster.com/fl/city/cooper-city/) (12) · [Oakland Park](https://moldroster.com/fl/city/oakland-park/) (10) · [Lauderhill](https://moldroster.com/fl/city/lauderhill/) (7) · [Dania Beach](https://moldroster.com/fl/city/dania-beach/) (5) · [Lighthouse Point](https://moldroster.com/fl/city/lighthouse-point/) (5) · [Southwest Ranches](https://moldroster.com/fl/city/southwest-ranches/) (5) · [North Lauderdale](https://moldroster.com/fl/city/north-lauderdale/) (4) · [Pompano](https://moldroster.com/fl/city/pompano/) (4)
 
 ## Which counties are near Fort Lauderdale?
 

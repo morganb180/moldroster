@@ -199,7 +199,7 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## More Pinellas County cities with licensed mold pros
 
-[Saint Petersburg](https://moldroster.com/fl/city/saint-petersburg/) (8) · [Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
+[Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
 
 ## Which counties are near Palm Harbor?
 

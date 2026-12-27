@@ -39,7 +39,7 @@
   "counts": {
     "firms": 8202,
     "counties": 211,
-    "cities": 319,
+    "cities": 314,
     "states": 4
   },
   "services": [
@@ -2342,8 +2342,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/fort-lauderdale/",
       "feed": "https://moldroster.com/api/city/fl-fort-lauderdale.json",
-      "count": 60,
-      "local_count": 60
+      "count": 66,
+      "local_count": 66
     },
     {
       "slug": "fl-fort-myers",
@@ -2389,15 +2389,6 @@
       "feed": "https://moldroster.com/api/city/fl-fruitland-park.json",
       "count": 5,
       "local_count": 5
-    },
-    {
-      "slug": "fl-ft-lauderdale",
-      "name": "Licensed mold assessors & remediators in Ft. Lauderdale, FL",
-      "state": "FL",
-      "page": "https://moldroster.com/fl/city/ft-lauderdale/",
-      "feed": "https://moldroster.com/api/city/fl-ft-lauderdale.json",
-      "count": 6,
-      "local_count": 6
     },
     {
       "slug": "fl-gainesville",
@@ -3309,42 +3300,6 @@
       "local_count": 9
     },
     {
-      "slug": "fl-saint-augustine",
-      "name": "Licensed mold assessors & remediators in Saint Augustine, FL",
-      "state": "FL",
-      "page": "https://moldroster.com/fl/city/saint-augustine/",
-      "feed": "https://moldroster.com/api/city/fl-saint-augustine.json",
-      "count": 15,
-      "local_count": 15
-    },
-    {
-      "slug": "fl-saint-cloud",
-      "name": "Licensed mold assessors & remediators in Saint Cloud, FL",
-      "state": "FL",
-      "page": "https://moldroster.com/fl/city/saint-cloud/",
-      "feed": "https://moldroster.com/api/city/fl-saint-cloud.json",
-      "count": 5,
-      "local_count": 5
-    },
-    {
-      "slug": "fl-saint-johns",
-      "name": "Licensed mold assessors & remediators in Saint Johns, FL",
-      "state": "FL",
-      "page": "https://moldroster.com/fl/city/saint-johns/",
-      "feed": "https://moldroster.com/api/city/fl-saint-johns.json",
-      "count": 4,
-      "local_count": 4
-    },
-    {
-      "slug": "fl-saint-petersburg",
-      "name": "Licensed mold assessors & remediators in Saint Petersburg, FL",
-      "state": "FL",
-      "page": "https://moldroster.com/fl/city/saint-petersburg/",
-      "feed": "https://moldroster.com/api/city/fl-saint-petersburg.json",
-      "count": 8,
-      "local_count": 8
-    },
-    {
       "slug": "fl-san-antonio",
       "name": "Licensed mold assessors & remediators in San Antonio, FL",
       "state": "FL",
@@ -3458,8 +3413,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/st-augustine/",
       "feed": "https://moldroster.com/api/city/fl-st-augustine.json",
-      "count": 11,
-      "local_count": 11
+      "count": 26,
+      "local_count": 26
     },
     {
       "slug": "fl-st-cloud",
@@ -3467,8 +3422,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/st-cloud/",
       "feed": "https://moldroster.com/api/city/fl-st-cloud.json",
-      "count": 8,
-      "local_count": 8
+      "count": 13,
+      "local_count": 13
     },
     {
       "slug": "fl-st-johns",
@@ -3476,8 +3431,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/st-johns/",
       "feed": "https://moldroster.com/api/city/fl-st-johns.json",
-      "count": 9,
-      "local_count": 9
+      "count": 13,
+      "local_count": 13
     },
     {
       "slug": "fl-st-petersburg",
@@ -3485,8 +3440,8 @@
       "state": "FL",
       "page": "https://moldroster.com/fl/city/st-petersburg/",
       "feed": "https://moldroster.com/api/city/fl-st-petersburg.json",
-      "count": 48,
-      "local_count": 48
+      "count": 56,
+      "local_count": 56
     },
     {
       "slug": "fl-stuart",

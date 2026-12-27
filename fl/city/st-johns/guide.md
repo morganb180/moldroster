@@ -1,12 +1,12 @@
 ---
 title: "How to Hire a Licensed Mold Pro in St. Johns, FL"
-description: "St. Johns, FL has 9 licensed mold listings: 8 for assessment and 6 for remediation, including 5 for both. See who they are, how to check a license and what the work costs."
+description: "St. Johns, FL has 13 licensed mold listings: 11 for assessment and 9 for remediation, including 7 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/st-johns/guide/
 ---
 
 # Hiring a mold pro in St. Johns, FL
 
-St. Johns has **9 state-licensed mold listings**: 8 for assessment and 6 for remediation, including 5 for both. Another 43 are elsewhere in St. Johns County.
+St. Johns has **13 state-licensed mold listings**: 11 for assessment and 9 for remediation, including 7 for both. Another 39 are elsewhere in St. Johns County.
 
 Updated Dec 25, 2026
 
@@ -21,7 +21,7 @@ Paid mold work on more than 10 square feet needs a state license in Florida. In 
 | [David Warner Mosher](https://moldroster.com/fl/firms/david-warner-mosher-fl1639/) | Assessment |
 | [David Alan Macinnes Sr](https://moldroster.com/fl/firms/david-alan-macinnes-sr-fl1466/) | Remediation |
 
-4 of 9 St. Johns listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-johns/).
+4 of 13 St. Johns listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-johns/).
 
 ## How to hire
 

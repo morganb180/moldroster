@@ -1,12 +1,12 @@
 ---
 title: "How to Hire a Licensed Mold Pro in Fort Lauderdale, FL"
-description: "Fort Lauderdale, FL has 60 licensed mold listings: 45 for assessment and 42 for remediation, including 27 for both. See who they are, how to check a license and what the work costs."
+description: "Fort Lauderdale, FL has 66 licensed mold listings: 48 for assessment and 47 for remediation, including 29 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/fort-lauderdale/guide/
 ---
 
 # Hiring a mold pro in Fort Lauderdale, FL
 
-Fort Lauderdale has **60 state-licensed mold listings**: 45 for assessment and 42 for remediation, including 27 for both. Another 529 are elsewhere in Broward County.
+Fort Lauderdale has **66 state-licensed mold listings**: 48 for assessment and 47 for remediation, including 29 for both. Another 523 are elsewhere in Broward County.
 
 Updated Dec 25, 2026
 
@@ -21,7 +21,7 @@ Paid mold work on more than 10 square feet needs a state license in Florida. In 
 | [Shimon Peretz and colleagues](https://moldroster.com/fl/firms/shimon-peretz-and-colleagues-fl1984/) | Both |
 | [Abraham Benmergui](https://moldroster.com/fl/firms/abraham-benmergui-fl1514/) | Both |
 
-4 of 60 Fort Lauderdale listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/fort-lauderdale/).
+4 of 66 Fort Lauderdale listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/fort-lauderdale/).
 
 ## How to hire
 

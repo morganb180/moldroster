@@ -1,12 +1,12 @@
 ---
 title: "How to Hire a Licensed Mold Pro in St Cloud, FL"
-description: "St Cloud, FL has 8 licensed mold listings: 6 for assessment and 5 for remediation, including 3 for both. See who they are, how to check a license and what the work costs."
+description: "St Cloud, FL has 13 licensed mold listings: 9 for assessment and 9 for remediation, including 5 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/st-cloud/guide/
 ---
 
 # Hiring a mold pro in St Cloud, FL
 
-St Cloud has **8 state-licensed mold listings**: 6 for assessment and 5 for remediation, including 3 for both. Another 53 are elsewhere in Osceola County.
+St Cloud has **13 state-licensed mold listings**: 9 for assessment and 9 for remediation, including 5 for both. Another 48 are elsewhere in Osceola County.
 
 Updated Dec 25, 2026
 
@@ -20,7 +20,7 @@ Paid mold work on more than 10 square feet needs a state license in Florida. In 
 | [Eric Lee Rosario](https://moldroster.com/fl/firms/eric-lee-rosario-fl0283/) | Both |
 | [Gabriel Quijada](https://moldroster.com/fl/firms/gabriel-quijada-fl2649/) | Both |
 
-3 of 8 St Cloud listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-cloud/).
+3 of 13 St Cloud listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-cloud/).
 
 ## How to hire
 

@@ -1,12 +1,12 @@
 ---
 title: "How to Hire a Licensed Mold Pro in St Augustine, FL"
-description: "St Augustine, FL has 11 licensed mold listings: 9 for assessment and 7 for remediation, including 5 for both. See who they are, how to check a license and what the work costs."
+description: "St Augustine, FL has 26 licensed mold listings: 22 for assessment and 18 for remediation, including 14 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/st-augustine/guide/
 ---
 
 # Hiring a mold pro in St Augustine, FL
 
-St Augustine has **11 state-licensed mold listings**: 9 for assessment and 7 for remediation, including 5 for both. Another 41 are elsewhere in St. Johns County.
+St Augustine has **26 state-licensed mold listings**: 22 for assessment and 18 for remediation, including 14 for both. Another 26 are elsewhere in St. Johns County.
 
 Updated Dec 25, 2026
 
@@ -21,7 +21,7 @@ Paid mold work on more than 10 square feet needs a state license in Florida. In 
 | [Donald J Pires](https://moldroster.com/fl/firms/donald-j-pires-fl0836/) | Assessment |
 | [Amanda Woerner](https://moldroster.com/fl/firms/amanda-woerner-fl3126/) | Remediation |
 
-4 of 11 St Augustine listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-augustine/).
+4 of 26 St Augustine listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-augustine/).
 
 ## How to hire
 

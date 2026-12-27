@@ -12,7 +12,7 @@ canonical: https://moldroster.com/fl/county/pinellas/
 
 [How to get quotes](https://moldroster.com/quotes/?county=pinellas&st=fl)
 
-City pages: [Clearwater](https://moldroster.com/fl/city/clearwater/) · [Dunedin](https://moldroster.com/fl/city/dunedin/) · [Largo](https://moldroster.com/fl/city/largo/) · [Oldsmar](https://moldroster.com/fl/city/oldsmar/) · [Palm Harbor](https://moldroster.com/fl/city/palm-harbor/) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) · [Saint Petersburg](https://moldroster.com/fl/city/saint-petersburg/) · [Seminole](https://moldroster.com/fl/city/seminole/) · [St. Petersburg](https://moldroster.com/fl/city/st-petersburg/) · [Tarpon Springs](https://moldroster.com/fl/city/tarpon-springs/)
+City pages: [Clearwater](https://moldroster.com/fl/city/clearwater/) · [Dunedin](https://moldroster.com/fl/city/dunedin/) · [Largo](https://moldroster.com/fl/city/largo/) · [Oldsmar](https://moldroster.com/fl/city/oldsmar/) · [Palm Harbor](https://moldroster.com/fl/city/palm-harbor/) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) · [Seminole](https://moldroster.com/fl/city/seminole/) · [St. Petersburg](https://moldroster.com/fl/city/st-petersburg/) · [Tarpon Springs](https://moldroster.com/fl/city/tarpon-springs/)
 
 ## Which licensed mold assessors are in Pinellas County, FL? (124)
 
@@ -2346,4 +2346,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which Pinellas County cities have their own page?
 
-[St. Petersburg](https://moldroster.com/fl/city/st-petersburg/) (48) · [Clearwater](https://moldroster.com/fl/city/clearwater/) (37) · [Largo](https://moldroster.com/fl/city/largo/) (19) · [Palm Harbor](https://moldroster.com/fl/city/palm-harbor/) (13) · [Dunedin](https://moldroster.com/fl/city/dunedin/) (10) · [Oldsmar](https://moldroster.com/fl/city/oldsmar/) (9) · [Tarpon Springs](https://moldroster.com/fl/city/tarpon-springs/) (9) · [Saint Petersburg](https://moldroster.com/fl/city/saint-petersburg/) (8) · [Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
+[St. Petersburg](https://moldroster.com/fl/city/st-petersburg/) (56) · [Clearwater](https://moldroster.com/fl/city/clearwater/) (37) · [Largo](https://moldroster.com/fl/city/largo/) (19) · [Palm Harbor](https://moldroster.com/fl/city/palm-harbor/) (13) · [Dunedin](https://moldroster.com/fl/city/dunedin/) (10) · [Oldsmar](https://moldroster.com/fl/city/oldsmar/) (9) · [Tarpon Springs](https://moldroster.com/fl/city/tarpon-springs/) (9) · [Seminole](https://moldroster.com/fl/city/seminole/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)

@@ -12,7 +12,7 @@ canonical: https://moldroster.com/fl/county/osceola/
 
 [How to get quotes](https://moldroster.com/quotes/?county=osceola&st=fl)
 
-City pages: [Kissimmee](https://moldroster.com/fl/city/kissimmee/) · [Saint Cloud](https://moldroster.com/fl/city/saint-cloud/) · [St Cloud](https://moldroster.com/fl/city/st-cloud/)
+City pages: [Kissimmee](https://moldroster.com/fl/city/kissimmee/) · [St Cloud](https://moldroster.com/fl/city/st-cloud/)
 
 ## Which licensed mold assessors are in Osceola County, FL? (53)
 
@@ -837,4 +837,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which Osceola County cities have their own page?
 
-[Kissimmee](https://moldroster.com/fl/city/kissimmee/) (42) · [St Cloud](https://moldroster.com/fl/city/st-cloud/) (8) · [Saint Cloud](https://moldroster.com/fl/city/saint-cloud/) (5)
+[Kissimmee](https://moldroster.com/fl/city/kissimmee/) (42) · [St Cloud](https://moldroster.com/fl/city/st-cloud/) (13)

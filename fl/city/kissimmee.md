@@ -573,7 +573,7 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ## Which other Osceola County cities have licensed mold pros?
 
-[St Cloud](https://moldroster.com/fl/city/st-cloud/) · [Saint Cloud](https://moldroster.com/fl/city/saint-cloud/)
+[St Cloud](https://moldroster.com/fl/city/st-cloud/)
 
 ## Guides
 

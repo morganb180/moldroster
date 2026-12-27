@@ -142,7 +142,7 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## More Pinellas County cities with licensed mold pros
 
-[Oldsmar](https://moldroster.com/fl/city/oldsmar/) (9) · [Saint Petersburg](https://moldroster.com/fl/city/saint-petersburg/) (8) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
+[Oldsmar](https://moldroster.com/fl/city/oldsmar/) (9) · [Pinellas Park](https://moldroster.com/fl/city/pinellas-park/) (5)
 
 ## Which counties are near Seminole?
 

@@ -12,7 +12,7 @@ canonical: https://moldroster.com/fl/county/st-johns/
 
 [How to get quotes](https://moldroster.com/quotes/?county=st-johns&st=fl)
 
-City pages: [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/) · [Saint Augustine](https://moldroster.com/fl/city/saint-augustine/) · [Saint Johns](https://moldroster.com/fl/city/saint-johns/) · [St Augustine](https://moldroster.com/fl/city/st-augustine/) · [St. Johns](https://moldroster.com/fl/city/st-johns/)
+City pages: [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/) · [St Augustine](https://moldroster.com/fl/city/st-augustine/) · [St. Johns](https://moldroster.com/fl/city/st-johns/)
 
 ## Which licensed mold assessors are in St. Johns County, FL? (42)
 
@@ -713,4 +713,4 @@ Data last verified 2026-10-12 against DBPR licence records.
 
 ## Which St. Johns County cities have their own page?
 
-[Saint Augustine](https://moldroster.com/fl/city/saint-augustine/) (15) · [St Augustine](https://moldroster.com/fl/city/st-augustine/) (11) · [St. Johns](https://moldroster.com/fl/city/st-johns/) (9) · [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/) (5) · [Saint Johns](https://moldroster.com/fl/city/saint-johns/) (4)
+[St Augustine](https://moldroster.com/fl/city/st-augustine/) (26) · [St. Johns](https://moldroster.com/fl/city/st-johns/) (13) · [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/) (5)

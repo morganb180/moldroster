@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in St Augustine, FL"
-description: "11 DBPR-licensed mold assessors and remediators based in St Augustine, Florida, plus 41 more in St. Johns County. Licence numbers and expiry dates."
+description: "26 DBPR-licensed mold assessors and remediators based in St Augustine, Florida, plus 26 more in St. Johns County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/fl/city/st-augustine/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/city/st-augustine/
 
 # Licensed mold assessors & remediators in St Augustine, FL
 
-**Quick answer:** 11 DBPR-licensed listings give an address in St Augustine (9 mold assessment, 7 mold remediation), and 41 more are elsewhere in St. Johns County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 26 DBPR-licensed listings give an address in St Augustine (22 mold assessment, 18 mold remediation), and 26 more are elsewhere in St. Johns County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the St Augustine hiring guide →**](https://moldroster.com/fl/city/st-augustine/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -16,9 +16,9 @@ canonical: https://moldroster.com/fl/city/st-augustine/
 
 ## Which licensed mold assessors and remediators are based in St Augustine, FL?
 
-Listed below: 9 licensed mold assessors (inspection and testing) and 2 licensed mold remediators with an address in St Augustine. Listings holding more than one licence type are shown once.
+Listed below: 22 licensed mold assessors (inspection and testing) and 4 licensed mold remediators with an address in St Augustine. Listings holding more than one licence type are shown once.
 
-### Licensed mold assessors (inspection & testing) (9)
+### Licensed mold assessors (inspection & testing) (22)
 
 ✔ Licensed by FL DBPR Mold assessmentMold remediation
 
@@ -133,7 +133,178 @@ Mold Assessor #MRSA2795 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1652)
 
-### Licensed mold remediators (2)
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Alan Douglas Ehmke and colleagues
+
+Licensed firm
+
+418 Gentian Rd, Saint Augustine, FL
+
+2 licensed individuals
+
+* Alan Douglas Ehmke (Mold Remediator #MRSR4421 (exp. 2028-07-31))
+* Alan Douglas Ehmke Jr (Mold Assessor #MRSA4324 (exp. 2028-07-31))
+
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2729)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Christopher Troy Craig and colleagues
+
+Licensed firm
+
+2436 E Caparina Dr, Saint Augustine, FL
+
+2 licensed individuals
+
+* Christopher Troy Craig (Mold Assessor #MRSA3799 (exp. 2028-07-31); Mold Remediator #MRSR3933 (exp. 2028-07-31))
+* Shahzad Princeton Shaltouki (Mold Assessor #MRSA3884 (exp. 2028-07-31))
+
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2348)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Adam H Russo
+
+Licensed individual
+
+1785 Lakeside Ave, Saint Augustine, FL
+
+Mold Assessor #MRSA1000 (exp. 2028-07-31)  
+Mold Remediator #MRSR1173 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0664)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Joshua Sey Holstein
+
+Licensed individual
+
+6360 Old Dixie Dr, Saint Augustine, FL
+
+Mold Assessor #MRSA1695 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0680)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Kevin Allen Sorrels
+
+Licensed individual
+
+5378 Fourth St, Saint Augustine, FL
+
+Mold Assessor #MRSA3491 (exp. 2028-07-31)  
+Mold Remediator #MRSR3803 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2155)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Lelia Brooke Allen Hanson
+
+Licensed individual
+
+PO Box 2214, Saint Augustine, FL
+
+Mold Assessor #MRSA5602 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3849)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Mark Stephen Mongon
+
+Licensed individual
+
+3501 B N Ponce Deleon Blvd 255, Saint Augustine, FL
+
+Mold Assessor #MRSA55 (exp. 2028-07-31)  
+Mold Remediator #MRSR789 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0051)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Matthew Gregory Strump
+
+Licensed individual
+
+135 Jenkins St Suite 105B 326, Saint Augustine, FL
+
+Mold Assessor #MRSA3598 (exp. 2028-07-31)  
+Mold Remediator #MRSR3759 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2250)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Michael P Baker
+
+Licensed individual
+
+400 Heather Park Ln, Saint Augustine, FL
+
+Mold Assessor #MRSA5098 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3367)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Pasquale Joseph Calandro III
+
+Licensed individual
+
+470 Weathered Edge Dr, Saint Augustine, FL
+
+Mold Assessor #MRSA4165 (exp. 2028-07-31)  
+Mold Remediator #MRSR4279 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2655)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Paul F Ulloa-Jarrin
+
+Licensed individual
+
+765 Flowers St, Saint Augustine, FL
+
+Mold Assessor #MRSA4574 (exp. 2028-07-31)  
+Mold Remediator #MRSR4644 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2948)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Sean J Cowing
+
+Licensed individual
+
+974 Windley Dr, Saint Augustine, FL
+
+Mold Assessor #MRSA3810 (exp. 2028-07-31)  
+Mold Remediator #MRSR3950 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2397)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### William Frank Woodall
+
+Licensed individual
+
+101 Fonseca Dr, Saint Augustine, FL
+
+Mold Assessor #MRSA3196 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1950)
+
+### Licensed mold remediators (4)
 
 ✔ Licensed by FL DBPR Mold remediation
 
@@ -159,15 +330,39 @@ Mold Remediator #MRSR4895 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3126)
 
-## Which other licensed mold pros are in St. Johns County, FL? (41)
+✔ Licensed by FL DBPR Mold remediation
 
-41 more DBPR-licensed listings are elsewhere in St.
+### Frank Bernard Santagato
+
+Licensed individual
+
+133 Ashton Oaks Dr, Saint Augustine, FL
+
+Mold Remediator #MRSR3233 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1839)
+
+✔ Licensed by FL DBPR Mold remediation
+
+### John William Buening
+
+Licensed individual
+
+2050 Dobbs Rd, Saint Augustine, FL
+
+Mold Remediator #MRSR874 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0719)
+
+## Which other licensed mold pros are in St. Johns County, FL? (26)
+
+26 more DBPR-licensed listings are elsewhere in St.
 
 [See all 52 St. Johns County listings →](https://moldroster.com/fl/county/st-johns/)
 
 ## Which other St. Johns County cities have licensed mold pros?
 
-[Saint Augustine](https://moldroster.com/fl/city/saint-augustine/) · [St. Johns](https://moldroster.com/fl/city/st-johns/) · [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/) · [Saint Johns](https://moldroster.com/fl/city/saint-johns/)
+[St. Johns](https://moldroster.com/fl/city/st-johns/) · [Ponte Vedra](https://moldroster.com/fl/city/ponte-vedra/)
 
 ## Guides
 

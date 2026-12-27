@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in St Cloud, FL"
-description: "8 DBPR-licensed mold assessors and remediators based in St Cloud, Florida, plus 53 more in Osceola County. Licence numbers and expiry dates."
+description: "13 DBPR-licensed mold assessors and remediators based in St Cloud, Florida, plus 48 more in Osceola County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/fl/city/st-cloud/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/fl/city/st-cloud/
 
 # Licensed mold assessors & remediators in St Cloud, FL
 
-**Quick answer:** 8 DBPR-licensed listings give an address in St Cloud (6 mold assessment, 5 mold remediation), and 53 more are elsewhere in Osceola County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 13 DBPR-licensed listings give an address in St Cloud (9 mold assessment, 9 mold remediation), and 48 more are elsewhere in Osceola County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the St Cloud hiring guide →**](https://moldroster.com/fl/city/st-cloud/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -16,9 +16,9 @@ canonical: https://moldroster.com/fl/city/st-cloud/
 
 ## Which licensed mold assessors and remediators are based in St Cloud, FL?
 
-Listed below: 6 licensed mold assessors (inspection and testing) and 2 licensed mold remediators with an address in St Cloud. Listings holding more than one licence type are shown once.
+Listed below: 9 licensed mold assessors (inspection and testing) and 4 licensed mold remediators with an address in St Cloud. Listings holding more than one licence type are shown once.
 
-### Licensed mold assessors (inspection & testing) (6)
+### Licensed mold assessors (inspection & testing) (9)
 
 ✔ Licensed by FL DBPR Mold assessmentMold remediation
 
@@ -95,7 +95,45 @@ Mold Assessor #MRSA2098 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL0283)
 
-### Licensed mold remediators (2)
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Erica Medina
+
+Licensed individual
+
+2295 Underwood Ave, Saint Cloud, FL
+
+Mold Assessor #MRSA2426 (exp. 2028-07-31)  
+Mold Remediator #MRSR2599 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1338)
+
+✔ Licensed by FL DBPR Mold assessmentMold remediation
+
+### Jose Ramon Camacho Mendoza
+
+Licensed individual
+
+401 Whistling Duck Trail, Saint Cloud, FL
+
+Mold Assessor #MRSA3903 (exp. 2028-07-31)  
+Mold Remediator #MRSR4029 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2474)
+
+✔ Licensed by FL DBPR Mold assessment
+
+### Venestina Cuevas
+
+Licensed individual
+
+1833 Castleton Dr, Saint Cloud, FL
+
+Mold Assessor #MRSA5647 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL3938)
+
+### Licensed mold remediators (4)
 
 ✔ Licensed by FL DBPR Mold remediation
 
@@ -121,15 +159,39 @@ Mold Remediator #MRSR3311 (exp. 2028-07-31)
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1901)
 
-## Which other licensed mold pros are in Osceola County, FL? (53)
+✔ Licensed by FL DBPR Mold remediation
 
-53 more DBPR-licensed listings are elsewhere in Osceola County.
+### Ross Mitchell Bellovin
+
+Licensed individual
+
+4879 Grand Vista Ln, Saint Cloud, FL
+
+Mold Remediator #MRSR3565 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL2106)
+
+✔ Licensed by FL DBPR Mold remediation
+
+### Wendell Merritt Taylor
+
+Licensed individual
+
+5021 Rhea Dr, Saint Cloud, FL
+
+Mold Remediator #MRSR2986 (exp. 2028-07-31)  
+Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=FL1643)
+
+## Which other licensed mold pros are in Osceola County, FL? (48)
+
+48 more DBPR-licensed listings are elsewhere in Osceola County.
 
 [See all 61 Osceola County listings →](https://moldroster.com/fl/county/osceola/)
 
 ## Which other Osceola County cities have licensed mold pros?
 
-[Kissimmee](https://moldroster.com/fl/city/kissimmee/) · [Saint Cloud](https://moldroster.com/fl/city/saint-cloud/)
+[Kissimmee](https://moldroster.com/fl/city/kissimmee/)
 
 ## Guides
 

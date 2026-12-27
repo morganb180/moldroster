@@ -1,12 +1,12 @@
 ---
 title: "How to Hire a Licensed Mold Pro in St. Petersburg, FL"
-description: "St. Petersburg, FL has 48 licensed mold listings: 32 for assessment and 34 for remediation, including 18 for both. See who they are, how to check a license and what the work costs."
+description: "St. Petersburg, FL has 56 licensed mold listings: 40 for assessment and 36 for remediation, including 20 for both. See who they are, how to check a license and what the work costs."
 canonical: https://moldroster.com/fl/city/st-petersburg/guide/
 ---
 
 # Hiring a mold pro in St. Petersburg, FL
 
-St. Petersburg has **48 state-licensed mold listings**: 32 for assessment and 34 for remediation, including 18 for both. Another 135 are elsewhere in Pinellas County.
+St. Petersburg has **56 state-licensed mold listings**: 40 for assessment and 36 for remediation, including 20 for both. Another 127 are elsewhere in Pinellas County.
 
 Updated Dec 25, 2026
 
@@ -22,7 +22,7 @@ Paid mold work on more than 10 square feet needs a state license in Florida. In 
 | [Aaron Conaway](https://moldroster.com/fl/firms/aaron-conaway-fl3082/) | Remediation |
 | [Arthur Gerald Knox](https://moldroster.com/fl/firms/arthur-gerald-knox-fl0338/) | Remediation |
 
-5 of 48 St. Petersburg listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-petersburg/).
+5 of 56 St. Petersburg listings in [DBPR](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv) records retrieved October 12, 2026. Every Florida license here expires July 31, 2028. [See them all](https://moldroster.com/fl/city/st-petersburg/).
 
 ## How to hire
 
