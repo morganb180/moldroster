@@ -140,9 +140,11 @@ Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts
 
 ### Carlos Alvarez
 
+C-Los Restoration & Cleaning
+
 Licensed individual
 
-201 20th St Ocean, Marathon, FL
+Marathon, FL
 
 Mold Remediator #MRSR5717 (exp. 2028-07-31)  
 Source: [DBPR list](https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv), retrieved 2026-10-12  
