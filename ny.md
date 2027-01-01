@@ -12,7 +12,7 @@ canonical: https://moldroster.com/ny/
 
 **947**Mold remediation listings
 
-**1540**firms
+**1541**firms
 
 **0**licensed individuals
 
