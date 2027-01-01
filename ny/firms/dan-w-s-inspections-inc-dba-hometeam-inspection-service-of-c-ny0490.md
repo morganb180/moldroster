@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 17 of them, including Dan W's Inspections, INC. (dba HomeTeam Inspection Service of Central Long Island), are in Ronkonkoma.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 17 of them, including Dan W's Inspections, INC. (dba HomeTeam Inspection Service of Central Long Island), are in Ronkonkoma.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -29,7 +29,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Raymond A Matejunas III (dba Grade A Certified Inspections)](https://moldroster.com/ny/firms/raymond-a-matejunas-iii-dba-grade-a-certified-inspections-ny1052/) · Ronkonkoma · Mold assessment
 * [Restorations Experts of NY Inc](https://moldroster.com/ny/firms/restorations-experts-of-ny-inc-ny1360/) · Ronkonkoma · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

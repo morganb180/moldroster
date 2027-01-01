@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in New York"
-description: "Find NYS DOL-licensed mold assessors and remediators in New York: 1540 listings by county and city, with licence numbers, expiry dates and source links."
+description: "Find NYS DOL-licensed mold assessors and remediators in New York: 1541 listings by county and city, with licence numbers, expiry dates and source links."
 canonical: https://moldroster.com/ny/
 ---
 
@@ -8,9 +8,9 @@ canonical: https://moldroster.com/ny/
 
 # Licensed mold assessors & remediators in New York
 
-**802**Mold assessment listings
+**803**Mold assessment listings
 
-**946**Mold remediation listings
+**947**Mold remediation listings
 
 **1540**firms
 
@@ -101,7 +101,7 @@ Summary of New York Labor Law Article 32 and 12 NYCRR Part 60. See the agency: [
 * [Schoharie](https://moldroster.com/ny/county/schoharie/) (2)
 * [St. Lawrence](https://moldroster.com/ny/county/st-lawrence/) (4)
 * [Steuben](https://moldroster.com/ny/county/steuben/) (2)
-* [Suffolk](https://moldroster.com/ny/county/suffolk/) (185)
+* [Suffolk](https://moldroster.com/ny/county/suffolk/) (186)
 * [Sullivan](https://moldroster.com/ny/county/sullivan/) (2)
 * [Tioga](https://moldroster.com/ny/county/tioga/) (1)
 * [Tompkins](https://moldroster.com/ny/county/tompkins/) (3)
@@ -130,7 +130,7 @@ A NYS DOL licence is required for mold assessment or remediation of areas over 1
 
 **How many licensed mold pros are in New York?**
 
-Mold Roster lists 1,540 NYS DOL-licensed listings in New York: 802 with an assessment licence and 946 with a remediation licence (records retrieved 2026-10-12).
+Mold Roster lists 1,541 NYS DOL-licensed listings in New York: 803 with an assessment licence and 947 with a remediation licence (records retrieved 2026-10-12).
 
 **Can the same company test and remove the mold?**
 

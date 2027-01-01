@@ -284,6 +284,7 @@ canonical: https://moldroster.com/ny/firms/
 * [BreathePure LLC](https://moldroster.com/ny/firms/breathepure-llc-ny0398/)
 * [Bright Light Star Corp](https://moldroster.com/ny/firms/bright-light-star-corp-ny0455/)
 * [Bright Painting & Interiors Corp](https://moldroster.com/ny/firms/bright-painting-interiors-corp-ny0266/)
+* [Brightwaters Indoor Environmental](https://moldroster.com/ny/firms/brightwaters-indoor-environmental-ny1541/)
 * [Bristol Environmental, LLC](https://moldroster.com/ny/firms/bristol-environmental-llc-ny0456/)
 * [Broadway Design and Build LLC](https://moldroster.com/ny/firms/broadway-design-and-build-llc-ny0334/)
 * [Brooklyn Essential Services LLC (dba Paul Davis Restoration of Brooklyn West)](https://moldroster.com/ny/firms/brooklyn-essential-services-llc-dba-paul-davis-restoration-o-ny0267/)

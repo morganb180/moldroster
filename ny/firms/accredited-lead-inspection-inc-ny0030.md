@@ -39,4 +39,4 @@ All 153 listings in Nassau County: https://moldroster.com/ny/county/nassau/
 
 ## Licensed mold pros in counties near Nassau County
 
-[Bronx County](https://moldroster.com/ny/county/bronx/) (52) · [Queens County](https://moldroster.com/ny/county/queens/) (154) · [Suffolk County](https://moldroster.com/ny/county/suffolk/) (185) · [Westchester County](https://moldroster.com/ny/county/westchester/) (102)
+[Bronx County](https://moldroster.com/ny/county/bronx/) (52) · [Queens County](https://moldroster.com/ny/county/queens/) (154) · [Suffolk County](https://moldroster.com/ny/county/suffolk/) (186) · [Westchester County](https://moldroster.com/ny/county/westchester/) (102)

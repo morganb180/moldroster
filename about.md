@@ -17,7 +17,7 @@ Mold Roster is for homeowners, tenants, landlords, buyers and insurance claimant
 * **New York:** New York State Department of Labor ([official list](https://dol.ny.gov/mold-program))
 * **Washington, DC:** DC Department of Energy & Environment ([official list](https://doee.dc.gov/service/mold-professional-licensing))
 
-8,203 listings, grouped by state, county and city. Guides: [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/), [Mold inspection & remediation cost + estimate tool](https://moldroster.com/mold-remediation-cost/), [Mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/), [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/).
+8,204 listings, grouped by state, county and city. Guides: [Mold assessment vs remediation](https://moldroster.com/mold-assessment-vs-remediation/), [Mold inspection & remediation cost + estimate tool](https://moldroster.com/mold-remediation-cost/), [Mold licensing rules by state](https://moldroster.com/mold-licensing-by-state/), [How to hire a mold pro](https://moldroster.com/hiring-a-mold-pro/).
 
 ## How it's built
 

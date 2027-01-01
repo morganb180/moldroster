@@ -97,4 +97,4 @@ Data last verified 2026-10-12 against NYS DOL licence records.
 
 ## Which counties are near Cedarhurst?
 
-Cedarhurst is in [Nassau County](https://moldroster.com/ny/county/nassau/). Neighboring counties: [Bronx County](https://moldroster.com/ny/county/bronx/) (52) · [Queens County](https://moldroster.com/ny/county/queens/) (154) · [Suffolk County](https://moldroster.com/ny/county/suffolk/) (185) · [Westchester County](https://moldroster.com/ny/county/westchester/) (102).
+Cedarhurst is in [Nassau County](https://moldroster.com/ny/county/nassau/). Neighboring counties: [Bronx County](https://moldroster.com/ny/county/bronx/) (52) · [Queens County](https://moldroster.com/ny/county/queens/) (154) · [Suffolk County](https://moldroster.com/ny/county/suffolk/) (186) · [Westchester County](https://moldroster.com/ny/county/westchester/) (102).

@@ -169,7 +169,7 @@
       ],
       "get": {
         "operationId": "listAllFirms",
-        "summary": "All 8203 listed firms",
+        "summary": "All 8204 listed firms",
         "responses": {
           "200": {
             "description": "All firms",

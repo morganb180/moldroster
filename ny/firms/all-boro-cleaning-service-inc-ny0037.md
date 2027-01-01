@@ -21,7 +21,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 4 of them, including All Boro Cleaning Service Inc, are in Amityville.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 4 of them, including All Boro Cleaning Service Inc, are in Amityville.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -34,7 +34,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Sav-On Sewer & Drain Inc.](https://moldroster.com/ny/firms/sav-on-sewer-drain-inc-ny1315/) · Babylon · Mold assessment
 * [South Star Consulting, LLC](https://moldroster.com/ny/firms/south-star-consulting-llc-ny1370/) · Babylon · Mold assessment & Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

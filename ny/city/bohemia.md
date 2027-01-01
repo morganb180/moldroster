@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in Bohemia, NY"
-description: "14 NYS DOL-licensed mold assessors and remediators based in Bohemia, New York, plus 171 more in Suffolk County. Licence numbers and expiry dates."
+description: "14 NYS DOL-licensed mold assessors and remediators based in Bohemia, New York, plus 172 more in Suffolk County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/ny/city/bohemia/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/ny/city/bohemia/
 
 # Licensed mold assessors & remediators in Bohemia, NY
 
-**Quick answer:** 14 NYS DOL-licensed listings give an address in Bohemia (5 mold assessment, 10 mold remediation), and 171 more are elsewhere in Suffolk County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 14 NYS DOL-licensed listings give an address in Bohemia (5 mold assessment, 10 mold remediation), and 172 more are elsewhere in Suffolk County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the Bohemia hiring guide →**](https://moldroster.com/ny/city/bohemia/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -215,11 +215,11 @@ Mold Remediation Contractor License (SH126) #26-66KRQ-SHMO (exp. 2028-03-31)
 Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1535)
 
-## Which other licensed mold pros are in Suffolk County, NY? (171)
+## Which other licensed mold pros are in Suffolk County, NY? (172)
 
-171 more NYS DOL-licensed listings are elsewhere in Suffolk County.
+172 more NYS DOL-licensed listings are elsewhere in Suffolk County.
 
-[See all 185 Suffolk County listings →](https://moldroster.com/ny/county/suffolk/)
+[See all 186 Suffolk County listings →](https://moldroster.com/ny/county/suffolk/)
 
 ## Which other Suffolk County cities have licensed mold pros?
 

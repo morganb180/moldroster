@@ -19,7 +19,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 4 of them, including We-Do Windows, Inc., are in Yaphank.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 4 of them, including We-Do Windows, Inc., are in Yaphank.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -32,7 +32,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Long Island Mold Testing LLC](https://moldroster.com/ny/firms/long-island-mold-testing-llc-ny0850/) · Babylon · Mold assessment
 * [Sav-On Sewer & Drain Inc.](https://moldroster.com/ny/firms/sav-on-sewer-drain-inc-ny1315/) · Babylon · Mold assessment
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

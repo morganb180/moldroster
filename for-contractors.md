@@ -6,7 +6,7 @@ canonical: https://moldroster.com/for-contractors/
 
 [Home](https://moldroster.com/)›For contractors# For mold contractors
 
-Every licensed mold assessor and remediator in the records we use already has a free listing here: 8,203 listings built from the public licence files of TDLR (Texas), DBPR (Florida), the NYS Department of Labor (New York) and DOEE (DC). Free listings are ordered by location and name, never by payment.
+Every licensed mold assessor and remediator in the records we use already has a free listing here: 8,204 listings built from the public licence files of TDLR (Texas), DBPR (Florida), the NYS Department of Labor (New York) and DOEE (DC). Free listings are ordered by location and name, never by payment.
 
 ## What you can do now
 

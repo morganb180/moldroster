@@ -2064,7 +2064,7 @@ Show all 79 listings
 
 ## Which counties border Nassau County, NY?
 
-[Bronx](https://moldroster.com/ny/county/bronx/) (52) · [Queens](https://moldroster.com/ny/county/queens/) (154) · [Suffolk](https://moldroster.com/ny/county/suffolk/) (185) · [Westchester](https://moldroster.com/ny/county/westchester/) (102)
+[Bronx](https://moldroster.com/ny/county/bronx/) (52) · [Queens](https://moldroster.com/ny/county/queens/) (154) · [Suffolk](https://moldroster.com/ny/county/suffolk/) (186) · [Westchester](https://moldroster.com/ny/county/westchester/) (102)
 
 Adjacency from the U.S. Census Bureau county adjacency file.
 

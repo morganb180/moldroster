@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in Suffolk County, NY"
-description: "185 NYS DOL-licensed mold assessors and remediators in Suffolk County, New York, with licence numbers, expiry dates and source links."
+description: "186 NYS DOL-licensed mold assessors and remediators in Suffolk County, New York, with licence numbers, expiry dates and source links."
 canonical: https://moldroster.com/ny/county/suffolk/
 ---
 
@@ -8,15 +8,15 @@ canonical: https://moldroster.com/ny/county/suffolk/
 
 # Licensed mold assessors & remediators in Suffolk County, NY
 
-**Quick answer:** 185 NYS DOL-licensed listings with an address of record in Suffolk County (84 mold assessment, 121 mold remediation): 185 firms and 0 individual licensees. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 186 NYS DOL-licensed listings with an address of record in Suffolk County (85 mold assessment, 122 mold remediation): 186 firms and 0 individual licensees. Licensed pros often travel, so ask whether they cover your address.
 
 [How to get quotes](https://moldroster.com/quotes/?county=suffolk&st=ny)
 
 City pages: [Amityville](https://moldroster.com/ny/city/amityville/) · [Babylon](https://moldroster.com/ny/city/babylon/) · [Bohemia](https://moldroster.com/ny/city/bohemia/) · [Brentwood](https://moldroster.com/ny/city/brentwood/) · [Centereach](https://moldroster.com/ny/city/centereach/) · [Commack](https://moldroster.com/ny/city/commack/) · [Deer Park](https://moldroster.com/ny/city/deer-park/) · [East Northport](https://moldroster.com/ny/city/east-northport/) · [Holbrook](https://moldroster.com/ny/city/holbrook/) · [Islandia](https://moldroster.com/ny/city/islandia/) · [Lindenhurst](https://moldroster.com/ny/city/lindenhurst/) · [Medford](https://moldroster.com/ny/city/medford/) · [Melville](https://moldroster.com/ny/city/melville/) · [Nesconset](https://moldroster.com/ny/city/nesconset/) · [Patchogue](https://moldroster.com/ny/city/patchogue/) · [Ronkonkoma](https://moldroster.com/ny/city/ronkonkoma/) · [West Babylon](https://moldroster.com/ny/city/west-babylon/) · [Yaphank](https://moldroster.com/ny/city/yaphank/)
 
-## Which licensed mold assessors are in Suffolk County, NY? (84)
+## Which licensed mold assessors are in Suffolk County, NY? (85)
 
-84 listings are shown in this section with an address of record in Suffolk County. Listings holding more than one licence type appear once, in the first matching section.
+85 listings are shown in this section with an address of record in Suffolk County. Listings holding more than one licence type appear once, in the first matching section.
 
 ✔ Licensed by NYS DOL Mold assessment
 
@@ -178,6 +178,19 @@ Mold Remediation Contractor License (SH126) #26-661PT-SHMO (exp. 2028-04-30)
 Mold Assessment Contractor License (SH125) #26-661PX-SHMO (exp. 2028-04-30)  
 Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1040)
+
+✔ Licensed by NYS DOL Mold assessmentMold remediation
+
+### Brightwaters Indoor Environmental
+
+Licensed firm
+
+Brightwaters, NY  
+
+Mold Assessment Contractor License (SH125) #26-9BYGJ-SHMO (exp. 2028-12-31)  
+Mold Remediation Contractor License (SH126) #26-9BY3F-SHMO (exp. 2028-12-31)  
+Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2027-01-01  
+[Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1541)
 
 ✔ Licensed by NYS DOL Mold assessment
 
@@ -1154,7 +1167,7 @@ Mold Remediation Contractor License (SH126) #25-6UJHK-SHMO (exp. 2027-08-31)
 Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY0387)
 
-Show all 84 listings
+Show all 85 listings
 
 ## Which licensed mold remediators are in Suffolk County, NY? (101)
 
@@ -2545,7 +2558,7 @@ Adjacency from the U.S. Census Bureau county adjacency file.
 
 **How many licensed mold assessors are in Suffolk County?**
 
-84 listings with a NYS DOL mold assessment licence and 121 with a remediation licence have an address of record in Suffolk County. Pros from neighboring counties may also serve the area.
+85 listings with a NYS DOL mold assessment licence and 122 with a remediation licence have an address of record in Suffolk County. Pros from neighboring counties may also serve the area.
 
 **How do I check a Suffolk County mold company's licence?**
 

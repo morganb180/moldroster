@@ -17,7 +17,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 6 of them, including Category 3 LLC, are in Centereach.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 6 of them, including Category 3 LLC, are in Centereach.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -30,7 +30,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Quality Air Testing LLC](https://moldroster.com/ny/firms/quality-air-testing-llc-ny1217/) · Commack · Mold assessment
 * [Qualtec Environmental Inc.](https://moldroster.com/ny/firms/qualtec-environmental-inc-ny1168/) · Commack · Mold assessment & Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

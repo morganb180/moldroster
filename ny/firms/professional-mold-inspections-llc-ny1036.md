@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 2 of them, including Professional Mold Inspections LLC, are in East Setauket.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 2 of them, including Professional Mold Inspections LLC, are in East Setauket.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -29,7 +29,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [RE Building Corp. (dba Dutton Restoration)](https://moldroster.com/ny/firms/re-building-corp-dba-dutton-restoration-ny1171/) · Hauppauge · Mold assessment & Mold remediation
 * [Sanitech Services Inc.](https://moldroster.com/ny/firms/sanitech-services-inc-ny1373/) · Hauppauge · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

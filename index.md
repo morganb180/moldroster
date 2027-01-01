@@ -8,7 +8,7 @@ canonical: https://moldroster.com/
 
 Mold Roster is a free directory of state-licensed mold assessors and remediators in Texas, Florida, New York and Washington DC, built from official licence records.
 
-8,203 listings from official licence records (5003 mold assessment, 5232 mold remediation), covering 2,545 firms and 6,254 licensed individuals. Every listing shows its licence numbers and links the source.
+8,204 listings from official licence records (5004 mold assessment, 5233 mold remediation), covering 2,546 firms and 6,254 licensed individuals. Every listing shows its licence numbers and links the source.
 
 Only a few states license mold work. Texas, Florida, New York and DC do. In Texas, Florida and New York, the company that assesses your mold can't also remove it on the same job. Every listing here comes from the state's own licence records.
 
@@ -26,7 +26,7 @@ Only a few states license mold work. Texas, Florida, New York and DC do. In Texa
 
 ### New York
 
-1,540 listings · NYS DOL](https://moldroster.com/ny/)[DOEE
+1,541 listings · NYS DOL](https://moldroster.com/ny/)[DOEE
 
 ### Washington, DC
 

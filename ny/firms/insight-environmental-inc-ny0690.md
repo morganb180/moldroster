@@ -19,7 +19,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 5 of them, including Insight Environmental, Inc., are in Patchogue.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 5 of them, including Insight Environmental, Inc., are in Patchogue.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -32,7 +32,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Ace Cleaning & Restoration Services, Inc.](https://moldroster.com/ny/firms/ace-cleaning-restoration-services-inc-ny0160/) · Ronkonkoma · Mold remediation
 * [All Fire and Water Restoration Inc. (dba Servpro of Ronkonkoma)](https://moldroster.com/ny/firms/all-fire-and-water-restoration-inc-dba-servpro-of-ronkonkoma-ny0167/) · Ronkonkoma · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

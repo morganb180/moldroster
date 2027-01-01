@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 3 of them, including Sunshine Restoration Services, Inc., are in Bay Shore.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 3 of them, including Sunshine Restoration Services, Inc., are in Bay Shore.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -29,7 +29,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [G-Tech Restoration Inc](https://moldroster.com/ny/firms/g-tech-restoration-inc-ny0658/) · Bohemia · Mold remediation
 * [Green Island Group Corporative Inc.](https://moldroster.com/ny/firms/green-island-group-corporative-inc-ny0537/) · Bohemia · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

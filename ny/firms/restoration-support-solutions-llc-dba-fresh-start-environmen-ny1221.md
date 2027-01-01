@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 2 of them, including Restoration Support Solutions LLC (dba Fresh Start Environmental), are in Mastic.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 2 of them, including Restoration Support Solutions LLC (dba Fresh Start Environmental), are in Mastic.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -29,7 +29,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Restoration Services of Medford LLC (dba Servpro of Medford)](https://moldroster.com/ny/firms/restoration-services-of-medford-llc-dba-servpro-of-medford-ny1421/) · Medford · Mold remediation
 * [Restoration Services of Southwest Brooklyn LLC (dba Servpro of Southwest Brooklyn)](https://moldroster.com/ny/firms/restoration-services-of-southwest-brooklyn-llc-dba-servpro-o-ny1230/) · Medford · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

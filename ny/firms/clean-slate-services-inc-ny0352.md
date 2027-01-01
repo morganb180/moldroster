@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in Suffolk County?
 
-In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address of record in Suffolk County: 84 with a mold assessment licence and 121 with a mold remediation licence (20 hold both). 9 of them, including Clean Slate Services, Inc, are in Medford.
+Mold Roster currently has 186 listings with an address of record in Suffolk County: 85 with a mold assessment licence and 122 with a mold remediation licence (21 hold both). 9 of them, including Clean Slate Services, Inc, are in Medford.
 
 ## Other licensed mold pros in Suffolk County
 
@@ -29,7 +29,7 @@ In our 2026-10-12 copy of the NYS DOL licence list, 185 listings have an address
 * [Aqua-Pro Restoration LLC](https://moldroster.com/ny/firms/aqua-pro-restoration-llc-ny0118/) · Melville · Mold remediation
 * [Around the Clock Restoration, Inc.](https://moldroster.com/ny/firms/around-the-clock-restoration-inc-ny0057/) · Melville · Mold remediation
 
-All 185 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
+All 186 listings in Suffolk County: https://moldroster.com/ny/county/suffolk/
 
 ## Licensed mold pros in counties near Suffolk County
 

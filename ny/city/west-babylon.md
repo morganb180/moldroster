@@ -1,6 +1,6 @@
 ---
 title: "Licensed Mold Inspection & Remediation in West Babylon, NY"
-description: "6 NYS DOL-licensed mold assessors and remediators based in West Babylon, New York, plus 179 more in Suffolk County. Licence numbers and expiry dates."
+description: "6 NYS DOL-licensed mold assessors and remediators based in West Babylon, New York, plus 180 more in Suffolk County. Licence numbers and expiry dates."
 canonical: https://moldroster.com/ny/city/west-babylon/
 ---
 
@@ -8,7 +8,7 @@ canonical: https://moldroster.com/ny/city/west-babylon/
 
 # Licensed mold assessors & remediators in West Babylon, NY
 
-**Quick answer:** 6 NYS DOL-licensed listings give an address in West Babylon (2 mold assessment, 5 mold remediation), and 179 more are elsewhere in Suffolk County. Licensed pros often travel, so ask whether they cover your address.
+**Quick answer:** 6 NYS DOL-licensed listings give an address in West Babylon (2 mold assessment, 5 mold remediation), and 180 more are elsewhere in Suffolk County. Licensed pros often travel, so ask whether they cover your address.
 
 [**Read the West Babylon hiring guide →**](https://moldroster.com/ny/city/west-babylon/guide/) (licence checks, questions to ask, costs, FAQ)
 
@@ -101,11 +101,11 @@ Mold Remediation Contractor License (SH126) #24-63A9U-SHMO (exp. 2026-12-31)
 Source: [NYS DOL list](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved 2026-10-12  
 [Claim, correct or remove this listing](https://moldroster.com/claim-listing/?id=NY1416)
 
-## Which other licensed mold pros are in Suffolk County, NY? (179)
+## Which other licensed mold pros are in Suffolk County, NY? (180)
 
-179 more NYS DOL-licensed listings are elsewhere in Suffolk County.
+180 more NYS DOL-licensed listings are elsewhere in Suffolk County.
 
-[See all 185 Suffolk County listings →](https://moldroster.com/ny/county/suffolk/)
+[See all 186 Suffolk County listings →](https://moldroster.com/ny/county/suffolk/)
 
 ## Which other Suffolk County cities have licensed mold pros?
 

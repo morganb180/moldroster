@@ -16,7 +16,7 @@ Source: https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Yea
 
 ## How many licensed mold pros are in New York?
 
-In our 2026-10-12 copy of the NYS DOL licence list, New York has 1540 listings: 802 with a mold assessment licence and 946 with a mold remediation licence.
+Mold Roster currently has 1541 listings in New York: 803 with a mold assessment licence and 947 with a mold remediation licence.
 
 ## Other licensed mold pros in New York
 

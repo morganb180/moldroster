@@ -1,6 +1,6 @@
 ---
 title: "Mold remediation in New York: license rules | Mold Roster"
-description: "How mold assessment and remediation work in New York: NYS DOL licenses under Labor Law Article 32, the 10 sq ft rule, separate assessor and remediator, clearance, and 1,540 licensed businesses."
+description: "How mold assessment and remediation work in New York: NYS DOL licenses under Labor Law Article 32, the 10 sq ft rule, separate assessor and remediator, clearance, and 1,541 licensed businesses."
 canonical: https://moldroster.com/mold-remediation-new-york/
 ---
 
@@ -36,7 +36,7 @@ One licensee can't do both jobs on the same property, or own a stake in the comp
 
 Search the licensed contractor list on the [NYS DOL Mold Program page](https://dol.ny.gov/mold-program). Licenses last 2 years, and holders must carry at least $50,000 in liability insurance.
 
-You can also [browse 1,540 licensed New York businesses](https://moldroster.com/ny/) from the [state's records](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved October 12, 2026.
+You can also [browse 1,541 licensed New York businesses](https://moldroster.com/ny/) from the [state's records](https://data.ny.gov/Government-Finance/Mold-Contractor-Licenses-Four-Year-Window/ikqx-ispy), retrieved October 12, 2026.
 
 **Need a licensed mold pro?** In Texas, New York or Washington, DC, we connect you with up to 3 nearby licensed firms. They contact you directly. [Get free quotes](https://moldroster.com/quotes/)
 
